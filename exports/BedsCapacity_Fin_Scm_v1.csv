@@ -1,0 +1,760 @@
+label,fiscal_year,month,year,locationName,date,bedscapacity_nos
+BedsCapacity_Fin_Scm_v1,FY21,4,2020,"Max Super Speciality Hospital, Bathinda",2020-04-28,61
+BedsCapacity_Fin_Scm_v1,FY21,5,2020,"Max Super Speciality Hospital, Bathinda",2020-05-28,61
+BedsCapacity_Fin_Scm_v1,FY21,6,2020,"Max Super Speciality Hospital, Bathinda",2020-06-28,68
+BedsCapacity_Fin_Scm_v1,FY21,7,2020,"Max Super Speciality Hospital, Bathinda",2020-07-28,80
+BedsCapacity_Fin_Scm_v1,FY21,8,2020,"Max Super Speciality Hospital, Bathinda",2020-08-28,68
+BedsCapacity_Fin_Scm_v1,FY21,9,2020,"Max Super Speciality Hospital, Bathinda",2020-09-28,70
+BedsCapacity_Fin_Scm_v1,FY21,10,2020,"Max Super Speciality Hospital, Bathinda",2020-10-28,72
+BedsCapacity_Fin_Scm_v1,FY21,11,2020,"Max Super Speciality Hospital, Bathinda",2020-11-28,57
+BedsCapacity_Fin_Scm_v1,FY21,12,2020,"Max Super Speciality Hospital, Bathinda",2020-12-28,54
+BedsCapacity_Fin_Scm_v1,FY21,1,2021,"Max Super Speciality Hospital, Bathinda",2021-01-28,78
+BedsCapacity_Fin_Scm_v1,FY21,2,2021,"Max Super Speciality Hospital, Bathinda",2021-02-28,74
+BedsCapacity_Fin_Scm_v1,FY21,3,2021,"Max Super Speciality Hospital, Bathinda",2021-03-28,78
+BedsCapacity_Fin_Scm_v1,FY22,4,2021,"Max Super Speciality Hospital, Bathinda",2021-04-28,68
+BedsCapacity_Fin_Scm_v1,FY22,5,2021,"Max Super Speciality Hospital, Bathinda",2021-05-28,65
+BedsCapacity_Fin_Scm_v1,FY22,6,2021,"Max Super Speciality Hospital, Bathinda",2021-06-28,72
+BedsCapacity_Fin_Scm_v1,FY22,7,2021,"Max Super Speciality Hospital, Bathinda",2021-07-28,76
+BedsCapacity_Fin_Scm_v1,FY22,8,2021,"Max Super Speciality Hospital, Bathinda",2021-08-28,86
+BedsCapacity_Fin_Scm_v1,FY22,9,2021,"Max Super Speciality Hospital, Bathinda",2021-09-28,74
+BedsCapacity_Fin_Scm_v1,FY22,10,2021,"Max Super Speciality Hospital, Bathinda",2021-10-28,72
+BedsCapacity_Fin_Scm_v1,FY22,11,2021,"Max Super Speciality Hospital, Bathinda",2021-11-28,69
+BedsCapacity_Fin_Scm_v1,FY22,12,2021,"Max Super Speciality Hospital, Bathinda",2021-12-28,64
+BedsCapacity_Fin_Scm_v1,FY22,1,2022,"Max Super Speciality Hospital, Bathinda",2022-01-28,85
+BedsCapacity_Fin_Scm_v1,FY22,2,2022,"Max Super Speciality Hospital, Bathinda",2022-02-28,85
+BedsCapacity_Fin_Scm_v1,FY22,3,2022,"Max Super Speciality Hospital, Bathinda",2022-03-28,84
+BedsCapacity_Fin_Scm_v1,FY23,4,2022,"Max Super Speciality Hospital, Bathinda",2022-04-28,74
+BedsCapacity_Fin_Scm_v1,FY23,5,2022,"Max Super Speciality Hospital, Bathinda",2022-05-28,79
+BedsCapacity_Fin_Scm_v1,FY23,6,2022,"Max Super Speciality Hospital, Bathinda",2022-06-28,79
+BedsCapacity_Fin_Scm_v1,FY23,7,2022,"Max Super Speciality Hospital, Bathinda",2022-07-28,96
+BedsCapacity_Fin_Scm_v1,FY23,8,2022,"Max Super Speciality Hospital, Bathinda",2022-08-28,97
+BedsCapacity_Fin_Scm_v1,FY23,9,2022,"Max Super Speciality Hospital, Bathinda",2022-09-28,84
+BedsCapacity_Fin_Scm_v1,FY23,10,2022,"Max Super Speciality Hospital, Bathinda",2022-10-28,82
+BedsCapacity_Fin_Scm_v1,FY23,11,2022,"Max Super Speciality Hospital, Bathinda",2022-11-28,80
+BedsCapacity_Fin_Scm_v1,FY23,12,2022,"Max Super Speciality Hospital, Bathinda",2022-12-28,68
+BedsCapacity_Fin_Scm_v1,FY23,1,2023,"Max Super Speciality Hospital, Bathinda",2023-01-28,96
+BedsCapacity_Fin_Scm_v1,FY23,2,2023,"Max Super Speciality Hospital, Bathinda",2023-02-28,86
+BedsCapacity_Fin_Scm_v1,FY23,3,2023,"Max Super Speciality Hospital, Bathinda",2023-03-28,101
+BedsCapacity_Fin_Scm_v1,FY24,4,2023,"Max Super Speciality Hospital, Bathinda",2023-04-28,76
+BedsCapacity_Fin_Scm_v1,FY24,5,2023,"Max Super Speciality Hospital, Bathinda",2023-05-28,85
+BedsCapacity_Fin_Scm_v1,FY24,6,2023,"Max Super Speciality Hospital, Bathinda",2023-06-28,91
+BedsCapacity_Fin_Scm_v1,FY24,7,2023,"Max Super Speciality Hospital, Bathinda",2023-07-28,100
+BedsCapacity_Fin_Scm_v1,FY24,8,2023,"Max Super Speciality Hospital, Bathinda",2023-08-28,103
+BedsCapacity_Fin_Scm_v1,FY24,9,2023,"Max Super Speciality Hospital, Bathinda",2023-09-28,99
+BedsCapacity_Fin_Scm_v1,FY24,10,2023,"Max Super Speciality Hospital, Bathinda",2023-10-28,85
+BedsCapacity_Fin_Scm_v1,FY24,11,2023,"Max Super Speciality Hospital, Bathinda",2023-11-28,78
+BedsCapacity_Fin_Scm_v1,FY24,12,2023,"Max Super Speciality Hospital, Bathinda",2023-12-28,81
+BedsCapacity_Fin_Scm_v1,FY24,1,2024,"Max Super Speciality Hospital, Bathinda",2024-01-28,97
+BedsCapacity_Fin_Scm_v1,FY24,2,2024,"Max Super Speciality Hospital, Bathinda",2024-02-28,95
+BedsCapacity_Fin_Scm_v1,FY24,3,2024,"Max Super Speciality Hospital, Bathinda",2024-03-28,95
+BedsCapacity_Fin_Scm_v1,FY25,4,2024,"Max Super Speciality Hospital, Bathinda",2024-04-28,89
+BedsCapacity_Fin_Scm_v1,FY25,5,2024,"Max Super Speciality Hospital, Bathinda",2024-05-28,95
+BedsCapacity_Fin_Scm_v1,FY25,6,2024,"Max Super Speciality Hospital, Bathinda",2024-06-28,96
+BedsCapacity_Fin_Scm_v1,FY25,7,2024,"Max Super Speciality Hospital, Bathinda",2024-07-28,98
+BedsCapacity_Fin_Scm_v1,FY25,8,2024,"Max Super Speciality Hospital, Bathinda",2024-08-28,100
+BedsCapacity_Fin_Scm_v1,FY25,9,2024,"Max Super Speciality Hospital, Bathinda",2024-09-28,106
+BedsCapacity_Fin_Scm_v1,FY25,10,2024,"Max Super Speciality Hospital, Bathinda",2024-10-28,93
+BedsCapacity_Fin_Scm_v1,FY25,11,2024,"Max Super Speciality Hospital, Bathinda",2024-11-28,93
+BedsCapacity_Fin_Scm_v1,FY25,12,2024,"Max Super Speciality Hospital, Bathinda",2024-12-28,79
+BedsCapacity_Fin_Scm_v1,FY25,1,2025,"Max Super Speciality Hospital, Bathinda",2025-01-28,105
+BedsCapacity_Fin_Scm_v1,FY25,2,2025,"Max Super Speciality Hospital, Bathinda",2025-02-28,101
+BedsCapacity_Fin_Scm_v1,FY25,3,2025,"Max Super Speciality Hospital, Bathinda",2025-03-28,113
+BedsCapacity_Fin_Scm_v1,FY26,4,2025,"Max Super Speciality Hospital, Bathinda",2025-04-28,98
+BedsCapacity_Fin_Scm_v1,FY26,5,2025,"Max Super Speciality Hospital, Bathinda",2025-05-28,99
+BedsCapacity_Fin_Scm_v1,FY26,6,2025,"Max Super Speciality Hospital, Bathinda",2025-06-28,96
+BedsCapacity_Fin_Scm_v1,FY26,7,2025,"Max Super Speciality Hospital, Bathinda",2025-07-28,121
+BedsCapacity_Fin_Scm_v1,FY26,8,2025,"Max Super Speciality Hospital, Bathinda",2025-08-28,104
+BedsCapacity_Fin_Scm_v1,FY26,9,2025,"Max Super Speciality Hospital, Bathinda",2025-09-28,113
+BedsCapacity_Fin_Scm_v1,FY26,10,2025,"Max Super Speciality Hospital, Bathinda",2025-10-28,103
+BedsCapacity_Fin_Scm_v1,FY26,11,2025,"Max Super Speciality Hospital, Bathinda",2025-11-28,94
+BedsCapacity_Fin_Scm_v1,FY26,12,2025,"Max Super Speciality Hospital, Bathinda",2025-12-28,88
+BedsCapacity_Fin_Scm_v1,FY21,4,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-04-28,333
+BedsCapacity_Fin_Scm_v1,FY21,5,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-05-28,344
+BedsCapacity_Fin_Scm_v1,FY21,6,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-06-28,343
+BedsCapacity_Fin_Scm_v1,FY21,7,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-07-28,407
+BedsCapacity_Fin_Scm_v1,FY21,8,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-08-28,385
+BedsCapacity_Fin_Scm_v1,FY21,9,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-09-28,352
+BedsCapacity_Fin_Scm_v1,FY21,10,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-10-28,337
+BedsCapacity_Fin_Scm_v1,FY21,11,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-11-28,312
+BedsCapacity_Fin_Scm_v1,FY21,12,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-12-28,287
+BedsCapacity_Fin_Scm_v1,FY21,1,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-01-28,359
+BedsCapacity_Fin_Scm_v1,FY21,2,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-02-28,344
+BedsCapacity_Fin_Scm_v1,FY21,3,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-03-28,420
+BedsCapacity_Fin_Scm_v1,FY22,4,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-04-28,356
+BedsCapacity_Fin_Scm_v1,FY22,5,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-05-28,367
+BedsCapacity_Fin_Scm_v1,FY22,6,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-06-28,367
+BedsCapacity_Fin_Scm_v1,FY22,7,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-07-28,400
+BedsCapacity_Fin_Scm_v1,FY22,8,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-08-28,394
+BedsCapacity_Fin_Scm_v1,FY22,9,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-09-28,390
+BedsCapacity_Fin_Scm_v1,FY22,10,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-10-28,350
+BedsCapacity_Fin_Scm_v1,FY22,11,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-11-28,347
+BedsCapacity_Fin_Scm_v1,FY22,12,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-12-28,318
+BedsCapacity_Fin_Scm_v1,FY22,1,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-01-28,435
+BedsCapacity_Fin_Scm_v1,FY22,2,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-02-28,434
+BedsCapacity_Fin_Scm_v1,FY22,3,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-03-28,442
+BedsCapacity_Fin_Scm_v1,FY23,4,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-04-28,398
+BedsCapacity_Fin_Scm_v1,FY23,5,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-05-28,400
+BedsCapacity_Fin_Scm_v1,FY23,6,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-06-28,394
+BedsCapacity_Fin_Scm_v1,FY23,7,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-07-28,476
+BedsCapacity_Fin_Scm_v1,FY23,8,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-08-28,461
+BedsCapacity_Fin_Scm_v1,FY23,9,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-09-28,415
+BedsCapacity_Fin_Scm_v1,FY23,10,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-10-28,444
+BedsCapacity_Fin_Scm_v1,FY23,11,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-11-28,371
+BedsCapacity_Fin_Scm_v1,FY23,12,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-12-28,386
+BedsCapacity_Fin_Scm_v1,FY23,1,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-01-28,474
+BedsCapacity_Fin_Scm_v1,FY23,2,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-02-28,471
+BedsCapacity_Fin_Scm_v1,FY23,3,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-03-28,517
+BedsCapacity_Fin_Scm_v1,FY24,4,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-04-28,445
+BedsCapacity_Fin_Scm_v1,FY24,5,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-05-28,413
+BedsCapacity_Fin_Scm_v1,FY24,6,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-06-28,419
+BedsCapacity_Fin_Scm_v1,FY24,7,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-07-28,561
+BedsCapacity_Fin_Scm_v1,FY24,8,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-08-28,544
+BedsCapacity_Fin_Scm_v1,FY24,9,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-09-28,515
+BedsCapacity_Fin_Scm_v1,FY24,10,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-10-28,424
+BedsCapacity_Fin_Scm_v1,FY24,11,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-11-28,432
+BedsCapacity_Fin_Scm_v1,FY24,12,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-12-28,430
+BedsCapacity_Fin_Scm_v1,FY24,1,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-01-28,513
+BedsCapacity_Fin_Scm_v1,FY24,2,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-02-28,494
+BedsCapacity_Fin_Scm_v1,FY24,3,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-03-28,574
+BedsCapacity_Fin_Scm_v1,FY25,4,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-04-28,448
+BedsCapacity_Fin_Scm_v1,FY25,5,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-05-28,475
+BedsCapacity_Fin_Scm_v1,FY25,6,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-06-28,486
+BedsCapacity_Fin_Scm_v1,FY25,7,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-07-28,538
+BedsCapacity_Fin_Scm_v1,FY25,8,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-08-28,565
+BedsCapacity_Fin_Scm_v1,FY25,9,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-09-28,515
+BedsCapacity_Fin_Scm_v1,FY25,10,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-10-28,459
+BedsCapacity_Fin_Scm_v1,FY25,11,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-11-28,477
+BedsCapacity_Fin_Scm_v1,FY25,12,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-12-28,442
+BedsCapacity_Fin_Scm_v1,FY25,1,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-01-28,538
+BedsCapacity_Fin_Scm_v1,FY25,2,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-02-28,534
+BedsCapacity_Fin_Scm_v1,FY25,3,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-03-28,563
+BedsCapacity_Fin_Scm_v1,FY26,4,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-04-28,521
+BedsCapacity_Fin_Scm_v1,FY26,5,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-05-28,484
+BedsCapacity_Fin_Scm_v1,FY26,6,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-06-28,519
+BedsCapacity_Fin_Scm_v1,FY26,7,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-07-28,604
+BedsCapacity_Fin_Scm_v1,FY26,8,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-08-28,624
+BedsCapacity_Fin_Scm_v1,FY26,9,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-09-28,558
+BedsCapacity_Fin_Scm_v1,FY26,10,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-10-28,522
+BedsCapacity_Fin_Scm_v1,FY26,11,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-11-28,504
+BedsCapacity_Fin_Scm_v1,FY26,12,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-12-28,487
+BedsCapacity_Fin_Scm_v1,FY21,4,2020,"Max Super Speciality Hospital, Dehradun",2020-04-28,143
+BedsCapacity_Fin_Scm_v1,FY21,5,2020,"Max Super Speciality Hospital, Dehradun",2020-05-28,145
+BedsCapacity_Fin_Scm_v1,FY21,6,2020,"Max Super Speciality Hospital, Dehradun",2020-06-28,152
+BedsCapacity_Fin_Scm_v1,FY21,7,2020,"Max Super Speciality Hospital, Dehradun",2020-07-28,158
+BedsCapacity_Fin_Scm_v1,FY21,8,2020,"Max Super Speciality Hospital, Dehradun",2020-08-28,153
+BedsCapacity_Fin_Scm_v1,FY21,9,2020,"Max Super Speciality Hospital, Dehradun",2020-09-28,147
+BedsCapacity_Fin_Scm_v1,FY21,10,2020,"Max Super Speciality Hospital, Dehradun",2020-10-28,136
+BedsCapacity_Fin_Scm_v1,FY21,11,2020,"Max Super Speciality Hospital, Dehradun",2020-11-28,135
+BedsCapacity_Fin_Scm_v1,FY21,12,2020,"Max Super Speciality Hospital, Dehradun",2020-12-28,128
+BedsCapacity_Fin_Scm_v1,FY21,1,2021,"Max Super Speciality Hospital, Dehradun",2021-01-28,163
+BedsCapacity_Fin_Scm_v1,FY21,2,2021,"Max Super Speciality Hospital, Dehradun",2021-02-28,166
+BedsCapacity_Fin_Scm_v1,FY21,3,2021,"Max Super Speciality Hospital, Dehradun",2021-03-28,179
+BedsCapacity_Fin_Scm_v1,FY22,4,2021,"Max Super Speciality Hospital, Dehradun",2021-04-28,150
+BedsCapacity_Fin_Scm_v1,FY22,5,2021,"Max Super Speciality Hospital, Dehradun",2021-05-28,154
+BedsCapacity_Fin_Scm_v1,FY22,6,2021,"Max Super Speciality Hospital, Dehradun",2021-06-28,164
+BedsCapacity_Fin_Scm_v1,FY22,7,2021,"Max Super Speciality Hospital, Dehradun",2021-07-28,179
+BedsCapacity_Fin_Scm_v1,FY22,8,2021,"Max Super Speciality Hospital, Dehradun",2021-08-28,165
+BedsCapacity_Fin_Scm_v1,FY22,9,2021,"Max Super Speciality Hospital, Dehradun",2021-09-28,155
+BedsCapacity_Fin_Scm_v1,FY22,10,2021,"Max Super Speciality Hospital, Dehradun",2021-10-28,144
+BedsCapacity_Fin_Scm_v1,FY22,11,2021,"Max Super Speciality Hospital, Dehradun",2021-11-28,160
+BedsCapacity_Fin_Scm_v1,FY22,12,2021,"Max Super Speciality Hospital, Dehradun",2021-12-28,142
+BedsCapacity_Fin_Scm_v1,FY22,1,2022,"Max Super Speciality Hospital, Dehradun",2022-01-28,190
+BedsCapacity_Fin_Scm_v1,FY22,2,2022,"Max Super Speciality Hospital, Dehradun",2022-02-28,191
+BedsCapacity_Fin_Scm_v1,FY22,3,2022,"Max Super Speciality Hospital, Dehradun",2022-03-28,184
+BedsCapacity_Fin_Scm_v1,FY23,4,2022,"Max Super Speciality Hospital, Dehradun",2022-04-28,169
+BedsCapacity_Fin_Scm_v1,FY23,5,2022,"Max Super Speciality Hospital, Dehradun",2022-05-28,167
+BedsCapacity_Fin_Scm_v1,FY23,6,2022,"Max Super Speciality Hospital, Dehradun",2022-06-28,173
+BedsCapacity_Fin_Scm_v1,FY23,7,2022,"Max Super Speciality Hospital, Dehradun",2022-07-28,202
+BedsCapacity_Fin_Scm_v1,FY23,8,2022,"Max Super Speciality Hospital, Dehradun",2022-08-28,201
+BedsCapacity_Fin_Scm_v1,FY23,9,2022,"Max Super Speciality Hospital, Dehradun",2022-09-28,197
+BedsCapacity_Fin_Scm_v1,FY23,10,2022,"Max Super Speciality Hospital, Dehradun",2022-10-28,176
+BedsCapacity_Fin_Scm_v1,FY23,11,2022,"Max Super Speciality Hospital, Dehradun",2022-11-28,168
+BedsCapacity_Fin_Scm_v1,FY23,12,2022,"Max Super Speciality Hospital, Dehradun",2022-12-28,156
+BedsCapacity_Fin_Scm_v1,FY23,1,2023,"Max Super Speciality Hospital, Dehradun",2023-01-28,223
+BedsCapacity_Fin_Scm_v1,FY23,2,2023,"Max Super Speciality Hospital, Dehradun",2023-02-28,200
+BedsCapacity_Fin_Scm_v1,FY23,3,2023,"Max Super Speciality Hospital, Dehradun",2023-03-28,200
+BedsCapacity_Fin_Scm_v1,FY24,4,2023,"Max Super Speciality Hospital, Dehradun",2023-04-28,185
+BedsCapacity_Fin_Scm_v1,FY24,5,2023,"Max Super Speciality Hospital, Dehradun",2023-05-28,186
+BedsCapacity_Fin_Scm_v1,FY24,6,2023,"Max Super Speciality Hospital, Dehradun",2023-06-28,194
+BedsCapacity_Fin_Scm_v1,FY24,7,2023,"Max Super Speciality Hospital, Dehradun",2023-07-28,214
+BedsCapacity_Fin_Scm_v1,FY24,8,2023,"Max Super Speciality Hospital, Dehradun",2023-08-28,222
+BedsCapacity_Fin_Scm_v1,FY24,9,2023,"Max Super Speciality Hospital, Dehradun",2023-09-28,189
+BedsCapacity_Fin_Scm_v1,FY24,10,2023,"Max Super Speciality Hospital, Dehradun",2023-10-28,209
+BedsCapacity_Fin_Scm_v1,FY24,11,2023,"Max Super Speciality Hospital, Dehradun",2023-11-28,178
+BedsCapacity_Fin_Scm_v1,FY24,12,2023,"Max Super Speciality Hospital, Dehradun",2023-12-28,177
+BedsCapacity_Fin_Scm_v1,FY24,1,2024,"Max Super Speciality Hospital, Dehradun",2024-01-28,224
+BedsCapacity_Fin_Scm_v1,FY24,2,2024,"Max Super Speciality Hospital, Dehradun",2024-02-28,201
+BedsCapacity_Fin_Scm_v1,FY24,3,2024,"Max Super Speciality Hospital, Dehradun",2024-03-28,226
+BedsCapacity_Fin_Scm_v1,FY25,4,2024,"Max Super Speciality Hospital, Dehradun",2024-04-28,189
+BedsCapacity_Fin_Scm_v1,FY25,5,2024,"Max Super Speciality Hospital, Dehradun",2024-05-28,200
+BedsCapacity_Fin_Scm_v1,FY25,6,2024,"Max Super Speciality Hospital, Dehradun",2024-06-28,215
+BedsCapacity_Fin_Scm_v1,FY25,7,2024,"Max Super Speciality Hospital, Dehradun",2024-07-28,242
+BedsCapacity_Fin_Scm_v1,FY25,8,2024,"Max Super Speciality Hospital, Dehradun",2024-08-28,232
+BedsCapacity_Fin_Scm_v1,FY25,9,2024,"Max Super Speciality Hospital, Dehradun",2024-09-28,255
+BedsCapacity_Fin_Scm_v1,FY25,10,2024,"Max Super Speciality Hospital, Dehradun",2024-10-28,205
+BedsCapacity_Fin_Scm_v1,FY25,11,2024,"Max Super Speciality Hospital, Dehradun",2024-11-28,193
+BedsCapacity_Fin_Scm_v1,FY25,12,2024,"Max Super Speciality Hospital, Dehradun",2024-12-28,181
+BedsCapacity_Fin_Scm_v1,FY25,1,2025,"Max Super Speciality Hospital, Dehradun",2025-01-28,257
+BedsCapacity_Fin_Scm_v1,FY25,2,2025,"Max Super Speciality Hospital, Dehradun",2025-02-28,211
+BedsCapacity_Fin_Scm_v1,FY25,3,2025,"Max Super Speciality Hospital, Dehradun",2025-03-28,238
+BedsCapacity_Fin_Scm_v1,FY26,4,2025,"Max Super Speciality Hospital, Dehradun",2025-04-28,207
+BedsCapacity_Fin_Scm_v1,FY26,5,2025,"Max Super Speciality Hospital, Dehradun",2025-05-28,226
+BedsCapacity_Fin_Scm_v1,FY26,6,2025,"Max Super Speciality Hospital, Dehradun",2025-06-28,210
+BedsCapacity_Fin_Scm_v1,FY26,7,2025,"Max Super Speciality Hospital, Dehradun",2025-07-28,248
+BedsCapacity_Fin_Scm_v1,FY26,8,2025,"Max Super Speciality Hospital, Dehradun",2025-08-28,252
+BedsCapacity_Fin_Scm_v1,FY26,9,2025,"Max Super Speciality Hospital, Dehradun",2025-09-28,241
+BedsCapacity_Fin_Scm_v1,FY26,10,2025,"Max Super Speciality Hospital, Dehradun",2025-10-28,211
+BedsCapacity_Fin_Scm_v1,FY26,11,2025,"Max Super Speciality Hospital, Dehradun",2025-11-28,196
+BedsCapacity_Fin_Scm_v1,FY26,12,2025,"Max Super Speciality Hospital, Dehradun",2025-12-28,181
+BedsCapacity_Fin_Scm_v1,FY21,4,2020,"Max Hospital, Gurgaon",2020-04-28,61
+BedsCapacity_Fin_Scm_v1,FY21,5,2020,"Max Hospital, Gurgaon",2020-05-28,63
+BedsCapacity_Fin_Scm_v1,FY21,6,2020,"Max Hospital, Gurgaon",2020-06-28,68
+BedsCapacity_Fin_Scm_v1,FY21,7,2020,"Max Hospital, Gurgaon",2020-07-28,72
+BedsCapacity_Fin_Scm_v1,FY21,8,2020,"Max Hospital, Gurgaon",2020-08-28,74
+BedsCapacity_Fin_Scm_v1,FY21,9,2020,"Max Hospital, Gurgaon",2020-09-28,75
+BedsCapacity_Fin_Scm_v1,FY21,10,2020,"Max Hospital, Gurgaon",2020-10-28,69
+BedsCapacity_Fin_Scm_v1,FY21,11,2020,"Max Hospital, Gurgaon",2020-11-28,72
+BedsCapacity_Fin_Scm_v1,FY21,12,2020,"Max Hospital, Gurgaon",2020-12-28,55
+BedsCapacity_Fin_Scm_v1,FY21,1,2021,"Max Hospital, Gurgaon",2021-01-28,88
+BedsCapacity_Fin_Scm_v1,FY21,2,2021,"Max Hospital, Gurgaon",2021-02-28,76
+BedsCapacity_Fin_Scm_v1,FY21,3,2021,"Max Hospital, Gurgaon",2021-03-28,86
+BedsCapacity_Fin_Scm_v1,FY22,4,2021,"Max Hospital, Gurgaon",2021-04-28,71
+BedsCapacity_Fin_Scm_v1,FY22,5,2021,"Max Hospital, Gurgaon",2021-05-28,72
+BedsCapacity_Fin_Scm_v1,FY22,6,2021,"Max Hospital, Gurgaon",2021-06-28,81
+BedsCapacity_Fin_Scm_v1,FY22,7,2021,"Max Hospital, Gurgaon",2021-07-28,88
+BedsCapacity_Fin_Scm_v1,FY22,8,2021,"Max Hospital, Gurgaon",2021-08-28,85
+BedsCapacity_Fin_Scm_v1,FY22,9,2021,"Max Hospital, Gurgaon",2021-09-28,78
+BedsCapacity_Fin_Scm_v1,FY22,10,2021,"Max Hospital, Gurgaon",2021-10-28,80
+BedsCapacity_Fin_Scm_v1,FY22,11,2021,"Max Hospital, Gurgaon",2021-11-28,76
+BedsCapacity_Fin_Scm_v1,FY22,12,2021,"Max Hospital, Gurgaon",2021-12-28,64
+BedsCapacity_Fin_Scm_v1,FY22,1,2022,"Max Hospital, Gurgaon",2022-01-28,80
+BedsCapacity_Fin_Scm_v1,FY22,2,2022,"Max Hospital, Gurgaon",2022-02-28,83
+BedsCapacity_Fin_Scm_v1,FY22,3,2022,"Max Hospital, Gurgaon",2022-03-28,103
+BedsCapacity_Fin_Scm_v1,FY23,4,2022,"Max Hospital, Gurgaon",2022-04-28,85
+BedsCapacity_Fin_Scm_v1,FY23,5,2022,"Max Hospital, Gurgaon",2022-05-28,79
+BedsCapacity_Fin_Scm_v1,FY23,6,2022,"Max Hospital, Gurgaon",2022-06-28,79
+BedsCapacity_Fin_Scm_v1,FY23,7,2022,"Max Hospital, Gurgaon",2022-07-28,94
+BedsCapacity_Fin_Scm_v1,FY23,8,2022,"Max Hospital, Gurgaon",2022-08-28,93
+BedsCapacity_Fin_Scm_v1,FY23,9,2022,"Max Hospital, Gurgaon",2022-09-28,98
+BedsCapacity_Fin_Scm_v1,FY23,10,2022,"Max Hospital, Gurgaon",2022-10-28,83
+BedsCapacity_Fin_Scm_v1,FY23,11,2022,"Max Hospital, Gurgaon",2022-11-28,77
+BedsCapacity_Fin_Scm_v1,FY23,12,2022,"Max Hospital, Gurgaon",2022-12-28,74
+BedsCapacity_Fin_Scm_v1,FY23,1,2023,"Max Hospital, Gurgaon",2023-01-28,102
+BedsCapacity_Fin_Scm_v1,FY23,2,2023,"Max Hospital, Gurgaon",2023-02-28,99
+BedsCapacity_Fin_Scm_v1,FY23,3,2023,"Max Hospital, Gurgaon",2023-03-28,100
+BedsCapacity_Fin_Scm_v1,FY24,4,2023,"Max Hospital, Gurgaon",2023-04-28,82
+BedsCapacity_Fin_Scm_v1,FY24,5,2023,"Max Hospital, Gurgaon",2023-05-28,86
+BedsCapacity_Fin_Scm_v1,FY24,6,2023,"Max Hospital, Gurgaon",2023-06-28,91
+BedsCapacity_Fin_Scm_v1,FY24,7,2023,"Max Hospital, Gurgaon",2023-07-28,101
+BedsCapacity_Fin_Scm_v1,FY24,8,2023,"Max Hospital, Gurgaon",2023-08-28,92
+BedsCapacity_Fin_Scm_v1,FY24,9,2023,"Max Hospital, Gurgaon",2023-09-28,113
+BedsCapacity_Fin_Scm_v1,FY24,10,2023,"Max Hospital, Gurgaon",2023-10-28,99
+BedsCapacity_Fin_Scm_v1,FY24,11,2023,"Max Hospital, Gurgaon",2023-11-28,85
+BedsCapacity_Fin_Scm_v1,FY24,12,2023,"Max Hospital, Gurgaon",2023-12-28,86
+BedsCapacity_Fin_Scm_v1,FY24,1,2024,"Max Hospital, Gurgaon",2024-01-28,105
+BedsCapacity_Fin_Scm_v1,FY24,2,2024,"Max Hospital, Gurgaon",2024-02-28,100
+BedsCapacity_Fin_Scm_v1,FY24,3,2024,"Max Hospital, Gurgaon",2024-03-28,104
+BedsCapacity_Fin_Scm_v1,FY25,4,2024,"Max Hospital, Gurgaon",2024-04-28,89
+BedsCapacity_Fin_Scm_v1,FY25,5,2024,"Max Hospital, Gurgaon",2024-05-28,92
+BedsCapacity_Fin_Scm_v1,FY25,6,2024,"Max Hospital, Gurgaon",2024-06-28,105
+BedsCapacity_Fin_Scm_v1,FY25,7,2024,"Max Hospital, Gurgaon",2024-07-28,107
+BedsCapacity_Fin_Scm_v1,FY25,8,2024,"Max Hospital, Gurgaon",2024-08-28,117
+BedsCapacity_Fin_Scm_v1,FY25,9,2024,"Max Hospital, Gurgaon",2024-09-28,96
+BedsCapacity_Fin_Scm_v1,FY25,10,2024,"Max Hospital, Gurgaon",2024-10-28,102
+BedsCapacity_Fin_Scm_v1,FY25,11,2024,"Max Hospital, Gurgaon",2024-11-28,88
+BedsCapacity_Fin_Scm_v1,FY25,12,2024,"Max Hospital, Gurgaon",2024-12-28,86
+BedsCapacity_Fin_Scm_v1,FY25,1,2025,"Max Hospital, Gurgaon",2025-01-28,108
+BedsCapacity_Fin_Scm_v1,FY25,2,2025,"Max Hospital, Gurgaon",2025-02-28,100
+BedsCapacity_Fin_Scm_v1,FY25,3,2025,"Max Hospital, Gurgaon",2025-03-28,98
+BedsCapacity_Fin_Scm_v1,FY26,4,2025,"Max Hospital, Gurgaon",2025-04-28,101
+BedsCapacity_Fin_Scm_v1,FY26,5,2025,"Max Hospital, Gurgaon",2025-05-28,95
+BedsCapacity_Fin_Scm_v1,FY26,6,2025,"Max Hospital, Gurgaon",2025-06-28,102
+BedsCapacity_Fin_Scm_v1,FY26,7,2025,"Max Hospital, Gurgaon",2025-07-28,113
+BedsCapacity_Fin_Scm_v1,FY26,8,2025,"Max Hospital, Gurgaon",2025-08-28,113
+BedsCapacity_Fin_Scm_v1,FY26,9,2025,"Max Hospital, Gurgaon",2025-09-28,119
+BedsCapacity_Fin_Scm_v1,FY26,10,2025,"Max Hospital, Gurgaon",2025-10-28,101
+BedsCapacity_Fin_Scm_v1,FY26,11,2025,"Max Hospital, Gurgaon",2025-11-28,94
+BedsCapacity_Fin_Scm_v1,FY26,12,2025,"Max Hospital, Gurgaon",2025-12-28,91
+BedsCapacity_Fin_Scm_v1,FY21,4,2020,"Max Smart Super Speciality Hospital, Saket",2020-04-28,154
+BedsCapacity_Fin_Scm_v1,FY21,5,2020,"Max Smart Super Speciality Hospital, Saket",2020-05-28,167
+BedsCapacity_Fin_Scm_v1,FY21,6,2020,"Max Smart Super Speciality Hospital, Saket",2020-06-28,160
+BedsCapacity_Fin_Scm_v1,FY21,7,2020,"Max Smart Super Speciality Hospital, Saket",2020-07-28,192
+BedsCapacity_Fin_Scm_v1,FY21,8,2020,"Max Smart Super Speciality Hospital, Saket",2020-08-28,179
+BedsCapacity_Fin_Scm_v1,FY21,9,2020,"Max Smart Super Speciality Hospital, Saket",2020-09-28,169
+BedsCapacity_Fin_Scm_v1,FY21,10,2020,"Max Smart Super Speciality Hospital, Saket",2020-10-28,164
+BedsCapacity_Fin_Scm_v1,FY21,11,2020,"Max Smart Super Speciality Hospital, Saket",2020-11-28,154
+BedsCapacity_Fin_Scm_v1,FY21,12,2020,"Max Smart Super Speciality Hospital, Saket",2020-12-28,144
+BedsCapacity_Fin_Scm_v1,FY21,1,2021,"Max Smart Super Speciality Hospital, Saket",2021-01-28,183
+BedsCapacity_Fin_Scm_v1,FY21,2,2021,"Max Smart Super Speciality Hospital, Saket",2021-02-28,182
+BedsCapacity_Fin_Scm_v1,FY21,3,2021,"Max Smart Super Speciality Hospital, Saket",2021-03-28,204
+BedsCapacity_Fin_Scm_v1,FY22,4,2021,"Max Smart Super Speciality Hospital, Saket",2021-04-28,153
+BedsCapacity_Fin_Scm_v1,FY22,5,2021,"Max Smart Super Speciality Hospital, Saket",2021-05-28,173
+BedsCapacity_Fin_Scm_v1,FY22,6,2021,"Max Smart Super Speciality Hospital, Saket",2021-06-28,180
+BedsCapacity_Fin_Scm_v1,FY22,7,2021,"Max Smart Super Speciality Hospital, Saket",2021-07-28,193
+BedsCapacity_Fin_Scm_v1,FY22,8,2021,"Max Smart Super Speciality Hospital, Saket",2021-08-28,201
+BedsCapacity_Fin_Scm_v1,FY22,9,2021,"Max Smart Super Speciality Hospital, Saket",2021-09-28,211
+BedsCapacity_Fin_Scm_v1,FY22,10,2021,"Max Smart Super Speciality Hospital, Saket",2021-10-28,172
+BedsCapacity_Fin_Scm_v1,FY22,11,2021,"Max Smart Super Speciality Hospital, Saket",2021-11-28,157
+BedsCapacity_Fin_Scm_v1,FY22,12,2021,"Max Smart Super Speciality Hospital, Saket",2021-12-28,160
+BedsCapacity_Fin_Scm_v1,FY22,1,2022,"Max Smart Super Speciality Hospital, Saket",2022-01-28,202
+BedsCapacity_Fin_Scm_v1,FY22,2,2022,"Max Smart Super Speciality Hospital, Saket",2022-02-28,227
+BedsCapacity_Fin_Scm_v1,FY22,3,2022,"Max Smart Super Speciality Hospital, Saket",2022-03-28,207
+BedsCapacity_Fin_Scm_v1,FY23,4,2022,"Max Smart Super Speciality Hospital, Saket",2022-04-28,202
+BedsCapacity_Fin_Scm_v1,FY23,5,2022,"Max Smart Super Speciality Hospital, Saket",2022-05-28,185
+BedsCapacity_Fin_Scm_v1,FY23,6,2022,"Max Smart Super Speciality Hospital, Saket",2022-06-28,220
+BedsCapacity_Fin_Scm_v1,FY23,7,2022,"Max Smart Super Speciality Hospital, Saket",2022-07-28,234
+BedsCapacity_Fin_Scm_v1,FY23,8,2022,"Max Smart Super Speciality Hospital, Saket",2022-08-28,232
+BedsCapacity_Fin_Scm_v1,FY23,9,2022,"Max Smart Super Speciality Hospital, Saket",2022-09-28,217
+BedsCapacity_Fin_Scm_v1,FY23,10,2022,"Max Smart Super Speciality Hospital, Saket",2022-10-28,202
+BedsCapacity_Fin_Scm_v1,FY23,11,2022,"Max Smart Super Speciality Hospital, Saket",2022-11-28,175
+BedsCapacity_Fin_Scm_v1,FY23,12,2022,"Max Smart Super Speciality Hospital, Saket",2022-12-28,171
+BedsCapacity_Fin_Scm_v1,FY23,1,2023,"Max Smart Super Speciality Hospital, Saket",2023-01-28,231
+BedsCapacity_Fin_Scm_v1,FY23,2,2023,"Max Smart Super Speciality Hospital, Saket",2023-02-28,233
+BedsCapacity_Fin_Scm_v1,FY23,3,2023,"Max Smart Super Speciality Hospital, Saket",2023-03-28,260
+BedsCapacity_Fin_Scm_v1,FY24,4,2023,"Max Smart Super Speciality Hospital, Saket",2023-04-28,205
+BedsCapacity_Fin_Scm_v1,FY24,5,2023,"Max Smart Super Speciality Hospital, Saket",2023-05-28,215
+BedsCapacity_Fin_Scm_v1,FY24,6,2023,"Max Smart Super Speciality Hospital, Saket",2023-06-28,212
+BedsCapacity_Fin_Scm_v1,FY24,7,2023,"Max Smart Super Speciality Hospital, Saket",2023-07-28,242
+BedsCapacity_Fin_Scm_v1,FY24,8,2023,"Max Smart Super Speciality Hospital, Saket",2023-08-28,249
+BedsCapacity_Fin_Scm_v1,FY24,9,2023,"Max Smart Super Speciality Hospital, Saket",2023-09-28,241
+BedsCapacity_Fin_Scm_v1,FY24,10,2023,"Max Smart Super Speciality Hospital, Saket",2023-10-28,225
+BedsCapacity_Fin_Scm_v1,FY24,11,2023,"Max Smart Super Speciality Hospital, Saket",2023-11-28,209
+BedsCapacity_Fin_Scm_v1,FY24,12,2023,"Max Smart Super Speciality Hospital, Saket",2023-12-28,193
+BedsCapacity_Fin_Scm_v1,FY24,1,2024,"Max Smart Super Speciality Hospital, Saket",2024-01-28,254
+BedsCapacity_Fin_Scm_v1,FY24,2,2024,"Max Smart Super Speciality Hospital, Saket",2024-02-28,245
+BedsCapacity_Fin_Scm_v1,FY24,3,2024,"Max Smart Super Speciality Hospital, Saket",2024-03-28,249
+BedsCapacity_Fin_Scm_v1,FY25,4,2024,"Max Smart Super Speciality Hospital, Saket",2024-04-28,221
+BedsCapacity_Fin_Scm_v1,FY25,5,2024,"Max Smart Super Speciality Hospital, Saket",2024-05-28,227
+BedsCapacity_Fin_Scm_v1,FY25,6,2024,"Max Smart Super Speciality Hospital, Saket",2024-06-28,260
+BedsCapacity_Fin_Scm_v1,FY25,7,2024,"Max Smart Super Speciality Hospital, Saket",2024-07-28,270
+BedsCapacity_Fin_Scm_v1,FY25,8,2024,"Max Smart Super Speciality Hospital, Saket",2024-08-28,246
+BedsCapacity_Fin_Scm_v1,FY25,9,2024,"Max Smart Super Speciality Hospital, Saket",2024-09-28,288
+BedsCapacity_Fin_Scm_v1,FY25,10,2024,"Max Smart Super Speciality Hospital, Saket",2024-10-28,208
+BedsCapacity_Fin_Scm_v1,FY25,11,2024,"Max Smart Super Speciality Hospital, Saket",2024-11-28,206
+BedsCapacity_Fin_Scm_v1,FY25,12,2024,"Max Smart Super Speciality Hospital, Saket",2024-12-28,205
+BedsCapacity_Fin_Scm_v1,FY25,1,2025,"Max Smart Super Speciality Hospital, Saket",2025-01-28,264
+BedsCapacity_Fin_Scm_v1,FY25,2,2025,"Max Smart Super Speciality Hospital, Saket",2025-02-28,263
+BedsCapacity_Fin_Scm_v1,FY25,3,2025,"Max Smart Super Speciality Hospital, Saket",2025-03-28,298
+BedsCapacity_Fin_Scm_v1,FY26,4,2025,"Max Smart Super Speciality Hospital, Saket",2025-04-28,262
+BedsCapacity_Fin_Scm_v1,FY26,5,2025,"Max Smart Super Speciality Hospital, Saket",2025-05-28,243
+BedsCapacity_Fin_Scm_v1,FY26,6,2025,"Max Smart Super Speciality Hospital, Saket",2025-06-28,256
+BedsCapacity_Fin_Scm_v1,FY26,7,2025,"Max Smart Super Speciality Hospital, Saket",2025-07-28,271
+BedsCapacity_Fin_Scm_v1,FY26,8,2025,"Max Smart Super Speciality Hospital, Saket",2025-08-28,272
+BedsCapacity_Fin_Scm_v1,FY26,9,2025,"Max Smart Super Speciality Hospital, Saket",2025-09-28,292
+BedsCapacity_Fin_Scm_v1,FY26,10,2025,"Max Smart Super Speciality Hospital, Saket",2025-10-28,256
+BedsCapacity_Fin_Scm_v1,FY26,11,2025,"Max Smart Super Speciality Hospital, Saket",2025-11-28,204
+BedsCapacity_Fin_Scm_v1,FY26,12,2025,"Max Smart Super Speciality Hospital, Saket",2025-12-28,227
+BedsCapacity_Fin_Scm_v1,FY21,4,2020,"Max Super Speciality Hospital, Mohali",2020-04-28,135
+BedsCapacity_Fin_Scm_v1,FY21,5,2020,"Max Super Speciality Hospital, Mohali",2020-05-28,125
+BedsCapacity_Fin_Scm_v1,FY21,6,2020,"Max Super Speciality Hospital, Mohali",2020-06-28,141
+BedsCapacity_Fin_Scm_v1,FY21,7,2020,"Max Super Speciality Hospital, Mohali",2020-07-28,155
+BedsCapacity_Fin_Scm_v1,FY21,8,2020,"Max Super Speciality Hospital, Mohali",2020-08-28,153
+BedsCapacity_Fin_Scm_v1,FY21,9,2020,"Max Super Speciality Hospital, Mohali",2020-09-28,146
+BedsCapacity_Fin_Scm_v1,FY21,10,2020,"Max Super Speciality Hospital, Mohali",2020-10-28,149
+BedsCapacity_Fin_Scm_v1,FY21,11,2020,"Max Super Speciality Hospital, Mohali",2020-11-28,115
+BedsCapacity_Fin_Scm_v1,FY21,12,2020,"Max Super Speciality Hospital, Mohali",2020-12-28,123
+BedsCapacity_Fin_Scm_v1,FY21,1,2021,"Max Super Speciality Hospital, Mohali",2021-01-28,162
+BedsCapacity_Fin_Scm_v1,FY21,2,2021,"Max Super Speciality Hospital, Mohali",2021-02-28,158
+BedsCapacity_Fin_Scm_v1,FY21,3,2021,"Max Super Speciality Hospital, Mohali",2021-03-28,160
+BedsCapacity_Fin_Scm_v1,FY22,4,2021,"Max Super Speciality Hospital, Mohali",2021-04-28,155
+BedsCapacity_Fin_Scm_v1,FY22,5,2021,"Max Super Speciality Hospital, Mohali",2021-05-28,164
+BedsCapacity_Fin_Scm_v1,FY22,6,2021,"Max Super Speciality Hospital, Mohali",2021-06-28,150
+BedsCapacity_Fin_Scm_v1,FY22,7,2021,"Max Super Speciality Hospital, Mohali",2021-07-28,169
+BedsCapacity_Fin_Scm_v1,FY22,8,2021,"Max Super Speciality Hospital, Mohali",2021-08-28,176
+BedsCapacity_Fin_Scm_v1,FY22,9,2021,"Max Super Speciality Hospital, Mohali",2021-09-28,154
+BedsCapacity_Fin_Scm_v1,FY22,10,2021,"Max Super Speciality Hospital, Mohali",2021-10-28,139
+BedsCapacity_Fin_Scm_v1,FY22,11,2021,"Max Super Speciality Hospital, Mohali",2021-11-28,141
+BedsCapacity_Fin_Scm_v1,FY22,12,2021,"Max Super Speciality Hospital, Mohali",2021-12-28,129
+BedsCapacity_Fin_Scm_v1,FY22,1,2022,"Max Super Speciality Hospital, Mohali",2022-01-28,170
+BedsCapacity_Fin_Scm_v1,FY22,2,2022,"Max Super Speciality Hospital, Mohali",2022-02-28,181
+BedsCapacity_Fin_Scm_v1,FY22,3,2022,"Max Super Speciality Hospital, Mohali",2022-03-28,197
+BedsCapacity_Fin_Scm_v1,FY23,4,2022,"Max Super Speciality Hospital, Mohali",2022-04-28,169
+BedsCapacity_Fin_Scm_v1,FY23,5,2022,"Max Super Speciality Hospital, Mohali",2022-05-28,163
+BedsCapacity_Fin_Scm_v1,FY23,6,2022,"Max Super Speciality Hospital, Mohali",2022-06-28,170
+BedsCapacity_Fin_Scm_v1,FY23,7,2022,"Max Super Speciality Hospital, Mohali",2022-07-28,179
+BedsCapacity_Fin_Scm_v1,FY23,8,2022,"Max Super Speciality Hospital, Mohali",2022-08-28,204
+BedsCapacity_Fin_Scm_v1,FY23,9,2022,"Max Super Speciality Hospital, Mohali",2022-09-28,189
+BedsCapacity_Fin_Scm_v1,FY23,10,2022,"Max Super Speciality Hospital, Mohali",2022-10-28,169
+BedsCapacity_Fin_Scm_v1,FY23,11,2022,"Max Super Speciality Hospital, Mohali",2022-11-28,155
+BedsCapacity_Fin_Scm_v1,FY23,12,2022,"Max Super Speciality Hospital, Mohali",2022-12-28,148
+BedsCapacity_Fin_Scm_v1,FY23,1,2023,"Max Super Speciality Hospital, Mohali",2023-01-28,206
+BedsCapacity_Fin_Scm_v1,FY23,2,2023,"Max Super Speciality Hospital, Mohali",2023-02-28,191
+BedsCapacity_Fin_Scm_v1,FY23,3,2023,"Max Super Speciality Hospital, Mohali",2023-03-28,209
+BedsCapacity_Fin_Scm_v1,FY24,4,2023,"Max Super Speciality Hospital, Mohali",2023-04-28,177
+BedsCapacity_Fin_Scm_v1,FY24,5,2023,"Max Super Speciality Hospital, Mohali",2023-05-28,187
+BedsCapacity_Fin_Scm_v1,FY24,6,2023,"Max Super Speciality Hospital, Mohali",2023-06-28,203
+BedsCapacity_Fin_Scm_v1,FY24,7,2023,"Max Super Speciality Hospital, Mohali",2023-07-28,215
+BedsCapacity_Fin_Scm_v1,FY24,8,2023,"Max Super Speciality Hospital, Mohali",2023-08-28,200
+BedsCapacity_Fin_Scm_v1,FY24,9,2023,"Max Super Speciality Hospital, Mohali",2023-09-28,198
+BedsCapacity_Fin_Scm_v1,FY24,10,2023,"Max Super Speciality Hospital, Mohali",2023-10-28,199
+BedsCapacity_Fin_Scm_v1,FY24,11,2023,"Max Super Speciality Hospital, Mohali",2023-11-28,176
+BedsCapacity_Fin_Scm_v1,FY24,12,2023,"Max Super Speciality Hospital, Mohali",2023-12-28,159
+BedsCapacity_Fin_Scm_v1,FY24,1,2024,"Max Super Speciality Hospital, Mohali",2024-01-28,191
+BedsCapacity_Fin_Scm_v1,FY24,2,2024,"Max Super Speciality Hospital, Mohali",2024-02-28,204
+BedsCapacity_Fin_Scm_v1,FY24,3,2024,"Max Super Speciality Hospital, Mohali",2024-03-28,215
+BedsCapacity_Fin_Scm_v1,FY25,4,2024,"Max Super Speciality Hospital, Mohali",2024-04-28,196
+BedsCapacity_Fin_Scm_v1,FY25,5,2024,"Max Super Speciality Hospital, Mohali",2024-05-28,200
+BedsCapacity_Fin_Scm_v1,FY25,6,2024,"Max Super Speciality Hospital, Mohali",2024-06-28,207
+BedsCapacity_Fin_Scm_v1,FY25,7,2024,"Max Super Speciality Hospital, Mohali",2024-07-28,238
+BedsCapacity_Fin_Scm_v1,FY25,8,2024,"Max Super Speciality Hospital, Mohali",2024-08-28,204
+BedsCapacity_Fin_Scm_v1,FY25,9,2024,"Max Super Speciality Hospital, Mohali",2024-09-28,218
+BedsCapacity_Fin_Scm_v1,FY25,10,2024,"Max Super Speciality Hospital, Mohali",2024-10-28,207
+BedsCapacity_Fin_Scm_v1,FY25,11,2024,"Max Super Speciality Hospital, Mohali",2024-11-28,185
+BedsCapacity_Fin_Scm_v1,FY25,12,2024,"Max Super Speciality Hospital, Mohali",2024-12-28,177
+BedsCapacity_Fin_Scm_v1,FY25,1,2025,"Max Super Speciality Hospital, Mohali",2025-01-28,212
+BedsCapacity_Fin_Scm_v1,FY25,2,2025,"Max Super Speciality Hospital, Mohali",2025-02-28,218
+BedsCapacity_Fin_Scm_v1,FY25,3,2025,"Max Super Speciality Hospital, Mohali",2025-03-28,229
+BedsCapacity_Fin_Scm_v1,FY26,4,2025,"Max Super Speciality Hospital, Mohali",2025-04-28,205
+BedsCapacity_Fin_Scm_v1,FY26,5,2025,"Max Super Speciality Hospital, Mohali",2025-05-28,216
+BedsCapacity_Fin_Scm_v1,FY26,6,2025,"Max Super Speciality Hospital, Mohali",2025-06-28,206
+BedsCapacity_Fin_Scm_v1,FY26,7,2025,"Max Super Speciality Hospital, Mohali",2025-07-28,235
+BedsCapacity_Fin_Scm_v1,FY26,8,2025,"Max Super Speciality Hospital, Mohali",2025-08-28,227
+BedsCapacity_Fin_Scm_v1,FY26,9,2025,"Max Super Speciality Hospital, Mohali",2025-09-28,241
+BedsCapacity_Fin_Scm_v1,FY26,10,2025,"Max Super Speciality Hospital, Mohali",2025-10-28,219
+BedsCapacity_Fin_Scm_v1,FY26,11,2025,"Max Super Speciality Hospital, Mohali",2025-11-28,195
+BedsCapacity_Fin_Scm_v1,FY26,12,2025,"Max Super Speciality Hospital, Mohali",2025-12-28,184
+BedsCapacity_Fin_Scm_v1,FY21,4,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-04-28,172
+BedsCapacity_Fin_Scm_v1,FY21,5,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-05-28,176
+BedsCapacity_Fin_Scm_v1,FY21,6,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-06-28,163
+BedsCapacity_Fin_Scm_v1,FY21,7,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-07-28,208
+BedsCapacity_Fin_Scm_v1,FY21,8,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-08-28,201
+BedsCapacity_Fin_Scm_v1,FY21,9,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-09-28,187
+BedsCapacity_Fin_Scm_v1,FY21,10,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-10-28,172
+BedsCapacity_Fin_Scm_v1,FY21,11,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-11-28,146
+BedsCapacity_Fin_Scm_v1,FY21,12,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-12-28,148
+BedsCapacity_Fin_Scm_v1,FY21,1,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-01-28,190
+BedsCapacity_Fin_Scm_v1,FY21,2,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-02-28,184
+BedsCapacity_Fin_Scm_v1,FY21,3,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-03-28,227
+BedsCapacity_Fin_Scm_v1,FY22,4,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-04-28,194
+BedsCapacity_Fin_Scm_v1,FY22,5,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-05-28,206
+BedsCapacity_Fin_Scm_v1,FY22,6,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-06-28,183
+BedsCapacity_Fin_Scm_v1,FY22,7,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-07-28,223
+BedsCapacity_Fin_Scm_v1,FY22,8,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-08-28,233
+BedsCapacity_Fin_Scm_v1,FY22,9,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-09-28,204
+BedsCapacity_Fin_Scm_v1,FY22,10,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-10-28,212
+BedsCapacity_Fin_Scm_v1,FY22,11,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-11-28,192
+BedsCapacity_Fin_Scm_v1,FY22,12,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-12-28,157
+BedsCapacity_Fin_Scm_v1,FY22,1,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-01-28,222
+BedsCapacity_Fin_Scm_v1,FY22,2,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-02-28,220
+BedsCapacity_Fin_Scm_v1,FY22,3,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-03-28,250
+BedsCapacity_Fin_Scm_v1,FY23,4,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-04-28,206
+BedsCapacity_Fin_Scm_v1,FY23,5,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-05-28,213
+BedsCapacity_Fin_Scm_v1,FY23,6,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-06-28,221
+BedsCapacity_Fin_Scm_v1,FY23,7,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-07-28,264
+BedsCapacity_Fin_Scm_v1,FY23,8,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-08-28,239
+BedsCapacity_Fin_Scm_v1,FY23,9,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-09-28,249
+BedsCapacity_Fin_Scm_v1,FY23,10,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-10-28,226
+BedsCapacity_Fin_Scm_v1,FY23,11,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-11-28,194
+BedsCapacity_Fin_Scm_v1,FY23,12,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-12-28,194
+BedsCapacity_Fin_Scm_v1,FY23,1,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-01-28,250
+BedsCapacity_Fin_Scm_v1,FY23,2,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-02-28,243
+BedsCapacity_Fin_Scm_v1,FY23,3,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-03-28,261
+BedsCapacity_Fin_Scm_v1,FY24,4,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-04-28,227
+BedsCapacity_Fin_Scm_v1,FY24,5,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-05-28,248
+BedsCapacity_Fin_Scm_v1,FY24,6,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-06-28,249
+BedsCapacity_Fin_Scm_v1,FY24,7,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-07-28,288
+BedsCapacity_Fin_Scm_v1,FY24,8,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-08-28,265
+BedsCapacity_Fin_Scm_v1,FY24,9,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-09-28,254
+BedsCapacity_Fin_Scm_v1,FY24,10,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-10-28,237
+BedsCapacity_Fin_Scm_v1,FY24,11,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-11-28,230
+BedsCapacity_Fin_Scm_v1,FY24,12,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-12-28,197
+BedsCapacity_Fin_Scm_v1,FY24,1,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-01-28,296
+BedsCapacity_Fin_Scm_v1,FY24,2,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-02-28,264
+BedsCapacity_Fin_Scm_v1,FY24,3,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-03-28,267
+BedsCapacity_Fin_Scm_v1,FY25,4,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-04-28,233
+BedsCapacity_Fin_Scm_v1,FY25,5,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-05-28,267
+BedsCapacity_Fin_Scm_v1,FY25,6,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-06-28,266
+BedsCapacity_Fin_Scm_v1,FY25,7,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-07-28,287
+BedsCapacity_Fin_Scm_v1,FY25,8,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-08-28,273
+BedsCapacity_Fin_Scm_v1,FY25,9,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-09-28,276
+BedsCapacity_Fin_Scm_v1,FY25,10,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-10-28,266
+BedsCapacity_Fin_Scm_v1,FY25,11,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-11-28,213
+BedsCapacity_Fin_Scm_v1,FY25,12,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-12-28,220
+BedsCapacity_Fin_Scm_v1,FY25,1,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-01-28,293
+BedsCapacity_Fin_Scm_v1,FY25,2,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-02-28,266
+BedsCapacity_Fin_Scm_v1,FY25,3,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-03-28,297
+BedsCapacity_Fin_Scm_v1,FY26,4,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-04-28,224
+BedsCapacity_Fin_Scm_v1,FY26,5,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-05-28,263
+BedsCapacity_Fin_Scm_v1,FY26,6,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-06-28,278
+BedsCapacity_Fin_Scm_v1,FY26,7,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-07-28,304
+BedsCapacity_Fin_Scm_v1,FY26,8,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-08-28,290
+BedsCapacity_Fin_Scm_v1,FY26,9,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-09-28,315
+BedsCapacity_Fin_Scm_v1,FY26,10,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-10-28,276
+BedsCapacity_Fin_Scm_v1,FY26,11,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-11-28,227
+BedsCapacity_Fin_Scm_v1,FY26,12,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-12-28,235
+BedsCapacity_Fin_Scm_v1,FY21,4,2020,"Max Super Speciality Hospital, Patparganj",2020-04-28,261
+BedsCapacity_Fin_Scm_v1,FY21,5,2020,"Max Super Speciality Hospital, Patparganj",2020-05-28,267
+BedsCapacity_Fin_Scm_v1,FY21,6,2020,"Max Super Speciality Hospital, Patparganj",2020-06-28,257
+BedsCapacity_Fin_Scm_v1,FY21,7,2020,"Max Super Speciality Hospital, Patparganj",2020-07-28,309
+BedsCapacity_Fin_Scm_v1,FY21,8,2020,"Max Super Speciality Hospital, Patparganj",2020-08-28,279
+BedsCapacity_Fin_Scm_v1,FY21,9,2020,"Max Super Speciality Hospital, Patparganj",2020-09-28,293
+BedsCapacity_Fin_Scm_v1,FY21,10,2020,"Max Super Speciality Hospital, Patparganj",2020-10-28,265
+BedsCapacity_Fin_Scm_v1,FY21,11,2020,"Max Super Speciality Hospital, Patparganj",2020-11-28,243
+BedsCapacity_Fin_Scm_v1,FY21,12,2020,"Max Super Speciality Hospital, Patparganj",2020-12-28,228
+BedsCapacity_Fin_Scm_v1,FY21,1,2021,"Max Super Speciality Hospital, Patparganj",2021-01-28,283
+BedsCapacity_Fin_Scm_v1,FY21,2,2021,"Max Super Speciality Hospital, Patparganj",2021-02-28,304
+BedsCapacity_Fin_Scm_v1,FY21,3,2021,"Max Super Speciality Hospital, Patparganj",2021-03-28,350
+BedsCapacity_Fin_Scm_v1,FY22,4,2021,"Max Super Speciality Hospital, Patparganj",2021-04-28,270
+BedsCapacity_Fin_Scm_v1,FY22,5,2021,"Max Super Speciality Hospital, Patparganj",2021-05-28,302
+BedsCapacity_Fin_Scm_v1,FY22,6,2021,"Max Super Speciality Hospital, Patparganj",2021-06-28,282
+BedsCapacity_Fin_Scm_v1,FY22,7,2021,"Max Super Speciality Hospital, Patparganj",2021-07-28,314
+BedsCapacity_Fin_Scm_v1,FY22,8,2021,"Max Super Speciality Hospital, Patparganj",2021-08-28,340
+BedsCapacity_Fin_Scm_v1,FY22,9,2021,"Max Super Speciality Hospital, Patparganj",2021-09-28,289
+BedsCapacity_Fin_Scm_v1,FY22,10,2021,"Max Super Speciality Hospital, Patparganj",2021-10-28,302
+BedsCapacity_Fin_Scm_v1,FY22,11,2021,"Max Super Speciality Hospital, Patparganj",2021-11-28,243
+BedsCapacity_Fin_Scm_v1,FY22,12,2021,"Max Super Speciality Hospital, Patparganj",2021-12-28,240
+BedsCapacity_Fin_Scm_v1,FY22,1,2022,"Max Super Speciality Hospital, Patparganj",2022-01-28,342
+BedsCapacity_Fin_Scm_v1,FY22,2,2022,"Max Super Speciality Hospital, Patparganj",2022-02-28,352
+BedsCapacity_Fin_Scm_v1,FY22,3,2022,"Max Super Speciality Hospital, Patparganj",2022-03-28,337
+BedsCapacity_Fin_Scm_v1,FY23,4,2022,"Max Super Speciality Hospital, Patparganj",2022-04-28,315
+BedsCapacity_Fin_Scm_v1,FY23,5,2022,"Max Super Speciality Hospital, Patparganj",2022-05-28,320
+BedsCapacity_Fin_Scm_v1,FY23,6,2022,"Max Super Speciality Hospital, Patparganj",2022-06-28,342
+BedsCapacity_Fin_Scm_v1,FY23,7,2022,"Max Super Speciality Hospital, Patparganj",2022-07-28,386
+BedsCapacity_Fin_Scm_v1,FY23,8,2022,"Max Super Speciality Hospital, Patparganj",2022-08-28,376
+BedsCapacity_Fin_Scm_v1,FY23,9,2022,"Max Super Speciality Hospital, Patparganj",2022-09-28,377
+BedsCapacity_Fin_Scm_v1,FY23,10,2022,"Max Super Speciality Hospital, Patparganj",2022-10-28,339
+BedsCapacity_Fin_Scm_v1,FY23,11,2022,"Max Super Speciality Hospital, Patparganj",2022-11-28,311
+BedsCapacity_Fin_Scm_v1,FY23,12,2022,"Max Super Speciality Hospital, Patparganj",2022-12-28,283
+BedsCapacity_Fin_Scm_v1,FY23,1,2023,"Max Super Speciality Hospital, Patparganj",2023-01-28,390
+BedsCapacity_Fin_Scm_v1,FY23,2,2023,"Max Super Speciality Hospital, Patparganj",2023-02-28,352
+BedsCapacity_Fin_Scm_v1,FY23,3,2023,"Max Super Speciality Hospital, Patparganj",2023-03-28,395
+BedsCapacity_Fin_Scm_v1,FY24,4,2023,"Max Super Speciality Hospital, Patparganj",2023-04-28,325
+BedsCapacity_Fin_Scm_v1,FY24,5,2023,"Max Super Speciality Hospital, Patparganj",2023-05-28,345
+BedsCapacity_Fin_Scm_v1,FY24,6,2023,"Max Super Speciality Hospital, Patparganj",2023-06-28,363
+BedsCapacity_Fin_Scm_v1,FY24,7,2023,"Max Super Speciality Hospital, Patparganj",2023-07-28,415
+BedsCapacity_Fin_Scm_v1,FY24,8,2023,"Max Super Speciality Hospital, Patparganj",2023-08-28,392
+BedsCapacity_Fin_Scm_v1,FY24,9,2023,"Max Super Speciality Hospital, Patparganj",2023-09-28,387
+BedsCapacity_Fin_Scm_v1,FY24,10,2023,"Max Super Speciality Hospital, Patparganj",2023-10-28,346
+BedsCapacity_Fin_Scm_v1,FY24,11,2023,"Max Super Speciality Hospital, Patparganj",2023-11-28,348
+BedsCapacity_Fin_Scm_v1,FY24,12,2023,"Max Super Speciality Hospital, Patparganj",2023-12-28,261
+BedsCapacity_Fin_Scm_v1,FY24,1,2024,"Max Super Speciality Hospital, Patparganj",2024-01-28,411
+BedsCapacity_Fin_Scm_v1,FY24,2,2024,"Max Super Speciality Hospital, Patparganj",2024-02-28,383
+BedsCapacity_Fin_Scm_v1,FY24,3,2024,"Max Super Speciality Hospital, Patparganj",2024-03-28,416
+BedsCapacity_Fin_Scm_v1,FY25,4,2024,"Max Super Speciality Hospital, Patparganj",2024-04-28,377
+BedsCapacity_Fin_Scm_v1,FY25,5,2024,"Max Super Speciality Hospital, Patparganj",2024-05-28,331
+BedsCapacity_Fin_Scm_v1,FY25,6,2024,"Max Super Speciality Hospital, Patparganj",2024-06-28,371
+BedsCapacity_Fin_Scm_v1,FY25,7,2024,"Max Super Speciality Hospital, Patparganj",2024-07-28,416
+BedsCapacity_Fin_Scm_v1,FY25,8,2024,"Max Super Speciality Hospital, Patparganj",2024-08-28,416
+BedsCapacity_Fin_Scm_v1,FY25,9,2024,"Max Super Speciality Hospital, Patparganj",2024-09-28,405
+BedsCapacity_Fin_Scm_v1,FY25,10,2024,"Max Super Speciality Hospital, Patparganj",2024-10-28,396
+BedsCapacity_Fin_Scm_v1,FY25,11,2024,"Max Super Speciality Hospital, Patparganj",2024-11-28,352
+BedsCapacity_Fin_Scm_v1,FY25,12,2024,"Max Super Speciality Hospital, Patparganj",2024-12-28,326
+BedsCapacity_Fin_Scm_v1,FY25,1,2025,"Max Super Speciality Hospital, Patparganj",2025-01-28,415
+BedsCapacity_Fin_Scm_v1,FY25,2,2025,"Max Super Speciality Hospital, Patparganj",2025-02-28,383
+BedsCapacity_Fin_Scm_v1,FY25,3,2025,"Max Super Speciality Hospital, Patparganj",2025-03-28,475
+BedsCapacity_Fin_Scm_v1,FY26,4,2025,"Max Super Speciality Hospital, Patparganj",2025-04-28,395
+BedsCapacity_Fin_Scm_v1,FY26,5,2025,"Max Super Speciality Hospital, Patparganj",2025-05-28,361
+BedsCapacity_Fin_Scm_v1,FY26,6,2025,"Max Super Speciality Hospital, Patparganj",2025-06-28,407
+BedsCapacity_Fin_Scm_v1,FY26,7,2025,"Max Super Speciality Hospital, Patparganj",2025-07-28,458
+BedsCapacity_Fin_Scm_v1,FY26,8,2025,"Max Super Speciality Hospital, Patparganj",2025-08-28,494
+BedsCapacity_Fin_Scm_v1,FY26,9,2025,"Max Super Speciality Hospital, Patparganj",2025-09-28,436
+BedsCapacity_Fin_Scm_v1,FY26,10,2025,"Max Super Speciality Hospital, Patparganj",2025-10-28,395
+BedsCapacity_Fin_Scm_v1,FY26,11,2025,"Max Super Speciality Hospital, Patparganj",2025-11-28,401
+BedsCapacity_Fin_Scm_v1,FY26,12,2025,"Max Super Speciality Hospital, Patparganj",2025-12-28,342
+BedsCapacity_Fin_Scm_v1,FY21,4,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-04-28,318
+BedsCapacity_Fin_Scm_v1,FY21,5,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-05-28,329
+BedsCapacity_Fin_Scm_v1,FY21,6,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-06-28,331
+BedsCapacity_Fin_Scm_v1,FY21,7,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-07-28,357
+BedsCapacity_Fin_Scm_v1,FY21,8,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-08-28,393
+BedsCapacity_Fin_Scm_v1,FY21,9,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-09-28,371
+BedsCapacity_Fin_Scm_v1,FY21,10,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-10-28,346
+BedsCapacity_Fin_Scm_v1,FY21,11,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-11-28,272
+BedsCapacity_Fin_Scm_v1,FY21,12,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-12-28,293
+BedsCapacity_Fin_Scm_v1,FY21,1,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-01-28,396
+BedsCapacity_Fin_Scm_v1,FY21,2,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-02-28,365
+BedsCapacity_Fin_Scm_v1,FY21,3,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-03-28,399
+BedsCapacity_Fin_Scm_v1,FY22,4,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-04-28,350
+BedsCapacity_Fin_Scm_v1,FY22,5,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-05-28,368
+BedsCapacity_Fin_Scm_v1,FY22,6,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-06-28,354
+BedsCapacity_Fin_Scm_v1,FY22,7,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-07-28,402
+BedsCapacity_Fin_Scm_v1,FY22,8,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-08-28,392
+BedsCapacity_Fin_Scm_v1,FY22,9,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-09-28,387
+BedsCapacity_Fin_Scm_v1,FY22,10,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-10-28,362
+BedsCapacity_Fin_Scm_v1,FY22,11,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-11-28,358
+BedsCapacity_Fin_Scm_v1,FY22,12,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-12-28,305
+BedsCapacity_Fin_Scm_v1,FY22,1,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-01-28,419
+BedsCapacity_Fin_Scm_v1,FY22,2,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-02-28,410
+BedsCapacity_Fin_Scm_v1,FY22,3,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-03-28,453
+BedsCapacity_Fin_Scm_v1,FY23,4,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-04-28,399
+BedsCapacity_Fin_Scm_v1,FY23,5,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-05-28,421
+BedsCapacity_Fin_Scm_v1,FY23,6,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-06-28,389
+BedsCapacity_Fin_Scm_v1,FY23,7,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-07-28,435
+BedsCapacity_Fin_Scm_v1,FY23,8,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-08-28,461
+BedsCapacity_Fin_Scm_v1,FY23,9,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-09-28,445
+BedsCapacity_Fin_Scm_v1,FY23,10,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-10-28,427
+BedsCapacity_Fin_Scm_v1,FY23,11,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-11-28,330
+BedsCapacity_Fin_Scm_v1,FY23,12,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-12-28,298
+BedsCapacity_Fin_Scm_v1,FY23,1,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-01-28,477
+BedsCapacity_Fin_Scm_v1,FY23,2,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-02-28,433
+BedsCapacity_Fin_Scm_v1,FY23,3,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-03-28,483
+BedsCapacity_Fin_Scm_v1,FY24,4,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-04-28,429
+BedsCapacity_Fin_Scm_v1,FY24,5,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-05-28,419
+BedsCapacity_Fin_Scm_v1,FY24,6,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-06-28,437
+BedsCapacity_Fin_Scm_v1,FY24,7,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-07-28,496
+BedsCapacity_Fin_Scm_v1,FY24,8,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-08-28,492
+BedsCapacity_Fin_Scm_v1,FY24,9,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-09-28,458
+BedsCapacity_Fin_Scm_v1,FY24,10,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-10-28,460
+BedsCapacity_Fin_Scm_v1,FY24,11,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-11-28,395
+BedsCapacity_Fin_Scm_v1,FY24,12,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-12-28,435
+BedsCapacity_Fin_Scm_v1,FY24,1,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-01-28,529
+BedsCapacity_Fin_Scm_v1,FY24,2,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-02-28,484
+BedsCapacity_Fin_Scm_v1,FY24,3,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-03-28,519
+BedsCapacity_Fin_Scm_v1,FY25,4,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-04-28,482
+BedsCapacity_Fin_Scm_v1,FY25,5,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-05-28,484
+BedsCapacity_Fin_Scm_v1,FY25,6,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-06-28,486
+BedsCapacity_Fin_Scm_v1,FY25,7,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-07-28,523
+BedsCapacity_Fin_Scm_v1,FY25,8,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-08-28,540
+BedsCapacity_Fin_Scm_v1,FY25,9,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-09-28,542
+BedsCapacity_Fin_Scm_v1,FY25,10,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-10-28,535
+BedsCapacity_Fin_Scm_v1,FY25,11,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-11-28,405
+BedsCapacity_Fin_Scm_v1,FY25,12,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-12-28,427
+BedsCapacity_Fin_Scm_v1,FY25,1,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-01-28,613
+BedsCapacity_Fin_Scm_v1,FY25,2,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-02-28,520
+BedsCapacity_Fin_Scm_v1,FY25,3,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-03-28,578
+BedsCapacity_Fin_Scm_v1,FY26,4,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-04-28,522
+BedsCapacity_Fin_Scm_v1,FY26,5,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-05-28,467
+BedsCapacity_Fin_Scm_v1,FY26,6,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-06-28,512
+BedsCapacity_Fin_Scm_v1,FY26,7,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-07-28,536
+BedsCapacity_Fin_Scm_v1,FY26,8,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-08-28,584
+BedsCapacity_Fin_Scm_v1,FY26,9,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-09-28,521
+BedsCapacity_Fin_Scm_v1,FY26,10,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-10-28,445
+BedsCapacity_Fin_Scm_v1,FY26,11,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-11-28,481
+BedsCapacity_Fin_Scm_v1,FY26,12,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-12-28,469
+BedsCapacity_Fin_Scm_v1,FY21,4,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-04-28,242
+BedsCapacity_Fin_Scm_v1,FY21,5,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-05-28,265
+BedsCapacity_Fin_Scm_v1,FY21,6,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-06-28,236
+BedsCapacity_Fin_Scm_v1,FY21,7,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-07-28,306
+BedsCapacity_Fin_Scm_v1,FY21,8,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-08-28,273
+BedsCapacity_Fin_Scm_v1,FY21,9,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-09-28,267
+BedsCapacity_Fin_Scm_v1,FY21,10,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-10-28,255
+BedsCapacity_Fin_Scm_v1,FY21,11,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-11-28,242
+BedsCapacity_Fin_Scm_v1,FY21,12,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-12-28,233
+BedsCapacity_Fin_Scm_v1,FY21,1,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-01-28,292
+BedsCapacity_Fin_Scm_v1,FY21,2,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-02-28,286
+BedsCapacity_Fin_Scm_v1,FY21,3,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-03-28,290
+BedsCapacity_Fin_Scm_v1,FY22,4,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-04-28,278
+BedsCapacity_Fin_Scm_v1,FY22,5,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-05-28,281
+BedsCapacity_Fin_Scm_v1,FY22,6,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-06-28,286
+BedsCapacity_Fin_Scm_v1,FY22,7,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-07-28,327
+BedsCapacity_Fin_Scm_v1,FY22,8,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-08-28,307
+BedsCapacity_Fin_Scm_v1,FY22,9,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-09-28,314
+BedsCapacity_Fin_Scm_v1,FY22,10,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-10-28,295
+BedsCapacity_Fin_Scm_v1,FY22,11,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-11-28,252
+BedsCapacity_Fin_Scm_v1,FY22,12,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-12-28,260
+BedsCapacity_Fin_Scm_v1,FY22,1,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-01-28,335
+BedsCapacity_Fin_Scm_v1,FY22,2,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-02-28,336
+BedsCapacity_Fin_Scm_v1,FY22,3,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-03-28,339
+BedsCapacity_Fin_Scm_v1,FY23,4,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-04-28,318
+BedsCapacity_Fin_Scm_v1,FY23,5,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-05-28,310
+BedsCapacity_Fin_Scm_v1,FY23,6,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-06-28,314
+BedsCapacity_Fin_Scm_v1,FY23,7,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-07-28,374
+BedsCapacity_Fin_Scm_v1,FY23,8,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-08-28,337
+BedsCapacity_Fin_Scm_v1,FY23,9,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-09-28,369
+BedsCapacity_Fin_Scm_v1,FY23,10,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-10-28,304
+BedsCapacity_Fin_Scm_v1,FY23,11,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-11-28,291
+BedsCapacity_Fin_Scm_v1,FY23,12,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-12-28,268
+BedsCapacity_Fin_Scm_v1,FY23,1,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-01-28,346
+BedsCapacity_Fin_Scm_v1,FY23,2,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-02-28,351
+BedsCapacity_Fin_Scm_v1,FY23,3,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-03-28,357
+BedsCapacity_Fin_Scm_v1,FY24,4,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-04-28,319
+BedsCapacity_Fin_Scm_v1,FY24,5,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-05-28,341
+BedsCapacity_Fin_Scm_v1,FY24,6,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-06-28,357
+BedsCapacity_Fin_Scm_v1,FY24,7,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-07-28,383
+BedsCapacity_Fin_Scm_v1,FY24,8,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-08-28,450
+BedsCapacity_Fin_Scm_v1,FY24,9,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-09-28,370
+BedsCapacity_Fin_Scm_v1,FY24,10,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-10-28,371
+BedsCapacity_Fin_Scm_v1,FY24,11,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-11-28,331
+BedsCapacity_Fin_Scm_v1,FY24,12,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-12-28,319
+BedsCapacity_Fin_Scm_v1,FY24,1,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-01-28,407
+BedsCapacity_Fin_Scm_v1,FY24,2,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-02-28,361
+BedsCapacity_Fin_Scm_v1,FY24,3,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-03-28,423
+BedsCapacity_Fin_Scm_v1,FY25,4,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-04-28,357
+BedsCapacity_Fin_Scm_v1,FY25,5,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-05-28,399
+BedsCapacity_Fin_Scm_v1,FY25,6,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-06-28,366
+BedsCapacity_Fin_Scm_v1,FY25,7,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-07-28,387
+BedsCapacity_Fin_Scm_v1,FY25,8,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-08-28,418
+BedsCapacity_Fin_Scm_v1,FY25,9,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-09-28,402
+BedsCapacity_Fin_Scm_v1,FY25,10,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-10-28,366
+BedsCapacity_Fin_Scm_v1,FY25,11,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-11-28,362
+BedsCapacity_Fin_Scm_v1,FY25,12,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-12-28,325
+BedsCapacity_Fin_Scm_v1,FY25,1,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-01-28,448
+BedsCapacity_Fin_Scm_v1,FY25,2,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-02-28,421
+BedsCapacity_Fin_Scm_v1,FY25,3,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-03-28,471
+BedsCapacity_Fin_Scm_v1,FY26,4,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-04-28,404
+BedsCapacity_Fin_Scm_v1,FY26,5,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-05-28,389
+BedsCapacity_Fin_Scm_v1,FY26,6,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-06-28,392
+BedsCapacity_Fin_Scm_v1,FY26,7,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-07-28,438
+BedsCapacity_Fin_Scm_v1,FY26,8,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-08-28,463
+BedsCapacity_Fin_Scm_v1,FY26,9,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-09-28,406
+BedsCapacity_Fin_Scm_v1,FY26,10,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-10-28,388
+BedsCapacity_Fin_Scm_v1,FY26,11,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-11-28,394
+BedsCapacity_Fin_Scm_v1,FY26,12,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-12-28,350
+BedsCapacity_Fin_Scm_v1,FY21,4,2020,"Max Super Speciality Hospital, Vaishali",2020-04-28,266
+BedsCapacity_Fin_Scm_v1,FY21,5,2020,"Max Super Speciality Hospital, Vaishali",2020-05-28,240
+BedsCapacity_Fin_Scm_v1,FY21,6,2020,"Max Super Speciality Hospital, Vaishali",2020-06-28,251
+BedsCapacity_Fin_Scm_v1,FY21,7,2020,"Max Super Speciality Hospital, Vaishali",2020-07-28,287
+BedsCapacity_Fin_Scm_v1,FY21,8,2020,"Max Super Speciality Hospital, Vaishali",2020-08-28,291
+BedsCapacity_Fin_Scm_v1,FY21,9,2020,"Max Super Speciality Hospital, Vaishali",2020-09-28,280
+BedsCapacity_Fin_Scm_v1,FY21,10,2020,"Max Super Speciality Hospital, Vaishali",2020-10-28,253
+BedsCapacity_Fin_Scm_v1,FY21,11,2020,"Max Super Speciality Hospital, Vaishali",2020-11-28,243
+BedsCapacity_Fin_Scm_v1,FY21,12,2020,"Max Super Speciality Hospital, Vaishali",2020-12-28,218
+BedsCapacity_Fin_Scm_v1,FY21,1,2021,"Max Super Speciality Hospital, Vaishali",2021-01-28,246
+BedsCapacity_Fin_Scm_v1,FY21,2,2021,"Max Super Speciality Hospital, Vaishali",2021-02-28,299
+BedsCapacity_Fin_Scm_v1,FY21,3,2021,"Max Super Speciality Hospital, Vaishali",2021-03-28,324
+BedsCapacity_Fin_Scm_v1,FY22,4,2021,"Max Super Speciality Hospital, Vaishali",2021-04-28,257
+BedsCapacity_Fin_Scm_v1,FY22,5,2021,"Max Super Speciality Hospital, Vaishali",2021-05-28,264
+BedsCapacity_Fin_Scm_v1,FY22,6,2021,"Max Super Speciality Hospital, Vaishali",2021-06-28,286
+BedsCapacity_Fin_Scm_v1,FY22,7,2021,"Max Super Speciality Hospital, Vaishali",2021-07-28,327
+BedsCapacity_Fin_Scm_v1,FY22,8,2021,"Max Super Speciality Hospital, Vaishali",2021-08-28,324
+BedsCapacity_Fin_Scm_v1,FY22,9,2021,"Max Super Speciality Hospital, Vaishali",2021-09-28,318
+BedsCapacity_Fin_Scm_v1,FY22,10,2021,"Max Super Speciality Hospital, Vaishali",2021-10-28,272
+BedsCapacity_Fin_Scm_v1,FY22,11,2021,"Max Super Speciality Hospital, Vaishali",2021-11-28,277
+BedsCapacity_Fin_Scm_v1,FY22,12,2021,"Max Super Speciality Hospital, Vaishali",2021-12-28,252
+BedsCapacity_Fin_Scm_v1,FY22,1,2022,"Max Super Speciality Hospital, Vaishali",2022-01-28,323
+BedsCapacity_Fin_Scm_v1,FY22,2,2022,"Max Super Speciality Hospital, Vaishali",2022-02-28,313
+BedsCapacity_Fin_Scm_v1,FY22,3,2022,"Max Super Speciality Hospital, Vaishali",2022-03-28,349
+BedsCapacity_Fin_Scm_v1,FY23,4,2022,"Max Super Speciality Hospital, Vaishali",2022-04-28,298
+BedsCapacity_Fin_Scm_v1,FY23,5,2022,"Max Super Speciality Hospital, Vaishali",2022-05-28,316
+BedsCapacity_Fin_Scm_v1,FY23,6,2022,"Max Super Speciality Hospital, Vaishali",2022-06-28,297
+BedsCapacity_Fin_Scm_v1,FY23,7,2022,"Max Super Speciality Hospital, Vaishali",2022-07-28,376
+BedsCapacity_Fin_Scm_v1,FY23,8,2022,"Max Super Speciality Hospital, Vaishali",2022-08-28,348
+BedsCapacity_Fin_Scm_v1,FY23,9,2022,"Max Super Speciality Hospital, Vaishali",2022-09-28,332
+BedsCapacity_Fin_Scm_v1,FY23,10,2022,"Max Super Speciality Hospital, Vaishali",2022-10-28,308
+BedsCapacity_Fin_Scm_v1,FY23,11,2022,"Max Super Speciality Hospital, Vaishali",2022-11-28,256
+BedsCapacity_Fin_Scm_v1,FY23,12,2022,"Max Super Speciality Hospital, Vaishali",2022-12-28,290
+BedsCapacity_Fin_Scm_v1,FY23,1,2023,"Max Super Speciality Hospital, Vaishali",2023-01-28,371
+BedsCapacity_Fin_Scm_v1,FY23,2,2023,"Max Super Speciality Hospital, Vaishali",2023-02-28,347
+BedsCapacity_Fin_Scm_v1,FY23,3,2023,"Max Super Speciality Hospital, Vaishali",2023-03-28,422
+BedsCapacity_Fin_Scm_v1,FY24,4,2023,"Max Super Speciality Hospital, Vaishali",2023-04-28,326
+BedsCapacity_Fin_Scm_v1,FY24,5,2023,"Max Super Speciality Hospital, Vaishali",2023-05-28,322
+BedsCapacity_Fin_Scm_v1,FY24,6,2023,"Max Super Speciality Hospital, Vaishali",2023-06-28,335
+BedsCapacity_Fin_Scm_v1,FY24,7,2023,"Max Super Speciality Hospital, Vaishali",2023-07-28,418
+BedsCapacity_Fin_Scm_v1,FY24,8,2023,"Max Super Speciality Hospital, Vaishali",2023-08-28,392
+BedsCapacity_Fin_Scm_v1,FY24,9,2023,"Max Super Speciality Hospital, Vaishali",2023-09-28,386
+BedsCapacity_Fin_Scm_v1,FY24,10,2023,"Max Super Speciality Hospital, Vaishali",2023-10-28,351
+BedsCapacity_Fin_Scm_v1,FY24,11,2023,"Max Super Speciality Hospital, Vaishali",2023-11-28,316
+BedsCapacity_Fin_Scm_v1,FY24,12,2023,"Max Super Speciality Hospital, Vaishali",2023-12-28,295
+BedsCapacity_Fin_Scm_v1,FY24,1,2024,"Max Super Speciality Hospital, Vaishali",2024-01-28,375
+BedsCapacity_Fin_Scm_v1,FY24,2,2024,"Max Super Speciality Hospital, Vaishali",2024-02-28,370
+BedsCapacity_Fin_Scm_v1,FY24,3,2024,"Max Super Speciality Hospital, Vaishali",2024-03-28,338
+BedsCapacity_Fin_Scm_v1,FY25,4,2024,"Max Super Speciality Hospital, Vaishali",2024-04-28,351
+BedsCapacity_Fin_Scm_v1,FY25,5,2024,"Max Super Speciality Hospital, Vaishali",2024-05-28,352
+BedsCapacity_Fin_Scm_v1,FY25,6,2024,"Max Super Speciality Hospital, Vaishali",2024-06-28,396
+BedsCapacity_Fin_Scm_v1,FY25,7,2024,"Max Super Speciality Hospital, Vaishali",2024-07-28,411
+BedsCapacity_Fin_Scm_v1,FY25,8,2024,"Max Super Speciality Hospital, Vaishali",2024-08-28,375
+BedsCapacity_Fin_Scm_v1,FY25,9,2024,"Max Super Speciality Hospital, Vaishali",2024-09-28,383
+BedsCapacity_Fin_Scm_v1,FY25,10,2024,"Max Super Speciality Hospital, Vaishali",2024-10-28,355
+BedsCapacity_Fin_Scm_v1,FY25,11,2024,"Max Super Speciality Hospital, Vaishali",2024-11-28,315
+BedsCapacity_Fin_Scm_v1,FY25,12,2024,"Max Super Speciality Hospital, Vaishali",2024-12-28,283
+BedsCapacity_Fin_Scm_v1,FY25,1,2025,"Max Super Speciality Hospital, Vaishali",2025-01-28,413
+BedsCapacity_Fin_Scm_v1,FY25,2,2025,"Max Super Speciality Hospital, Vaishali",2025-02-28,393
+BedsCapacity_Fin_Scm_v1,FY25,3,2025,"Max Super Speciality Hospital, Vaishali",2025-03-28,421
+BedsCapacity_Fin_Scm_v1,FY26,4,2025,"Max Super Speciality Hospital, Vaishali",2025-04-28,366
+BedsCapacity_Fin_Scm_v1,FY26,5,2025,"Max Super Speciality Hospital, Vaishali",2025-05-28,405
+BedsCapacity_Fin_Scm_v1,FY26,6,2025,"Max Super Speciality Hospital, Vaishali",2025-06-28,401
+BedsCapacity_Fin_Scm_v1,FY26,7,2025,"Max Super Speciality Hospital, Vaishali",2025-07-28,420
+BedsCapacity_Fin_Scm_v1,FY26,8,2025,"Max Super Speciality Hospital, Vaishali",2025-08-28,430
+BedsCapacity_Fin_Scm_v1,FY26,9,2025,"Max Super Speciality Hospital, Vaishali",2025-09-28,398
+BedsCapacity_Fin_Scm_v1,FY26,10,2025,"Max Super Speciality Hospital, Vaishali",2025-10-28,395
+BedsCapacity_Fin_Scm_v1,FY26,11,2025,"Max Super Speciality Hospital, Vaishali",2025-11-28,375
+BedsCapacity_Fin_Scm_v1,FY26,12,2025,"Max Super Speciality Hospital, Vaishali",2025-12-28,303

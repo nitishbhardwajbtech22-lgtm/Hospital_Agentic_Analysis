@@ -1,0 +1,1657 @@
+label,fiscal_year,totalGrossRevenue,netOperatingRevenue,month,year,locationName,date,type
+Revenue_Fin_Scm_v1,FY21,714906034.17,673969506.07,4,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-04-28,Actual
+Revenue_Fin_Scm_v1,FY21,742069000.13,699577082.28,5,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-05-28,Actual
+Revenue_Fin_Scm_v1,FY21,782449955.56,737645767.24,6,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-06-28,Actual
+Revenue_Fin_Scm_v1,FY21,855144001.91,806177249.93,7,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-07-28,Actual
+Revenue_Fin_Scm_v1,FY21,829474898.97,781977996.04,8,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-08-28,Actual
+Revenue_Fin_Scm_v1,FY21,948407613.64,894100455.68,9,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-09-28,Actual
+Revenue_Fin_Scm_v1,FY21,787240838.06,742162317.05,10,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-10-28,Actual
+Revenue_Fin_Scm_v1,FY21,624021585.45,588289229.1,11,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-11-28,Actual
+Revenue_Fin_Scm_v1,FY21,667782799.73,629544614.52,12,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,928418598.59,875256039.83,1,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-01-28,Actual
+Revenue_Fin_Scm_v1,FY21,906130910.27,854244575.99,2,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-02-28,Actual
+Revenue_Fin_Scm_v1,FY21,917680141.96,865132482.37,3,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-03-28,Actual
+Revenue_Fin_Scm_v1,FY22,857724373.26,808609865.58,4,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-04-28,Actual
+Revenue_Fin_Scm_v1,FY22,799739567.41,753945351.52,5,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-05-28,Actual
+Revenue_Fin_Scm_v1,FY22,891819389.96,840752553.52,6,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-06-28,Actual
+Revenue_Fin_Scm_v1,FY22,960983727.17,905956443.2,7,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-07-28,Actual
+Revenue_Fin_Scm_v1,FY22,962154031.79,907059734.53,8,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-08-28,Actual
+Revenue_Fin_Scm_v1,FY22,896071543.67,844761222.91,9,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-09-28,Actual
+Revenue_Fin_Scm_v1,FY22,869832987.14,820025123.15,10,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-10-28,Actual
+Revenue_Fin_Scm_v1,FY22,802350741.88,756407006.46,11,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-11-28,Actual
+Revenue_Fin_Scm_v1,FY22,718679621.54,677527012.5,12,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-12-28,Actual
+Revenue_Fin_Scm_v1,FY22,1036304227.23,976963985.17,1,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-01-28,Actual
+Revenue_Fin_Scm_v1,FY22,1057082780.96,996552729.61,2,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-02-28,Actual
+Revenue_Fin_Scm_v1,FY22,1020699730.53,962253023.97,3,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-03-28,Actual
+Revenue_Fin_Scm_v1,FY23,894756548.7,843521526.41,4,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-04-28,Actual
+Revenue_Fin_Scm_v1,FY23,941870195.09,887937378.94,5,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-05-28,Actual
+Revenue_Fin_Scm_v1,FY23,913551651.23,861240394.85,6,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-06-28,Actual
+Revenue_Fin_Scm_v1,FY23,1059824031.88,999137012.62,7,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-07-28,Actual
+Revenue_Fin_Scm_v1,FY23,1023810015.99,965185210.09,8,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-08-28,Actual
+Revenue_Fin_Scm_v1,FY23,1076876034.64,1015212593.65,9,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-09-28,Actual
+Revenue_Fin_Scm_v1,FY23,931383216.31,878050899.36,10,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-10-28,Actual
+Revenue_Fin_Scm_v1,FY23,900890707.6,849304434.72,11,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-11-28,Actual
+Revenue_Fin_Scm_v1,FY23,807316436.06,761088357.98,12,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-12-28,Actual
+Revenue_Fin_Scm_v1,FY23,1159834697.06,1093420926.03,1,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-01-28,Actual
+Revenue_Fin_Scm_v1,FY23,1010932488.19,953045067.7,2,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-02-28,Actual
+Revenue_Fin_Scm_v1,FY23,1155099312.69,1088956696.44,3,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-03-28,Actual
+Revenue_Fin_Scm_v1,FY24,1029607087.34,970650332.96,4,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-04-28,Actual
+Revenue_Fin_Scm_v1,FY24,1030134677.06,971147712.15,5,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-05-28,Actual
+Revenue_Fin_Scm_v1,FY24,1014772263.11,956664971.7,6,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-06-28,Actual
+Revenue_Fin_Scm_v1,FY24,1210812107.54,1141479298.07,7,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-07-28,Actual
+Revenue_Fin_Scm_v1,FY24,985376556.58,928952504.79,8,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-08-28,Actual
+Revenue_Fin_Scm_v1,FY24,1123846638.21,1059493594.2,9,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-09-28,Actual
+Revenue_Fin_Scm_v1,FY24,1032570772.67,973444313.49,10,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-10-28,Actual
+Revenue_Fin_Scm_v1,FY24,966722435.41,911366544.91,11,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-11-28,Actual
+Revenue_Fin_Scm_v1,FY24,921120226.25,868375582.59,12,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-12-28,Actual
+Revenue_Fin_Scm_v1,FY24,1076319616.64,1014688036.93,1,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-01-28,Actual
+Revenue_Fin_Scm_v1,FY24,1183344536.25,1115584558.66,2,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-02-28,Actual
+Revenue_Fin_Scm_v1,FY24,1299186597.51,1224793340.06,3,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-03-28,Actual
+Revenue_Fin_Scm_v1,FY25,1143322127.87,1077853889.84,4,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-04-28,Actual
+Revenue_Fin_Scm_v1,FY25,1129281537.12,1064617283.13,5,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-05-28,Actual
+Revenue_Fin_Scm_v1,FY25,1143267231.21,1077802136.64,6,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-06-28,Actual
+Revenue_Fin_Scm_v1,FY25,1233525013.29,1162891630.79,7,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-07-28,Actual
+Revenue_Fin_Scm_v1,FY25,1129855208.56,1065158105.33,8,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-08-28,Actual
+Revenue_Fin_Scm_v1,FY25,1163687077.31,1097052713.55,9,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-09-28,Actual
+Revenue_Fin_Scm_v1,FY25,1091877566.09,1029355116.24,10,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-10-28,Actual
+Revenue_Fin_Scm_v1,FY25,1058564959.86,997950036.84,11,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-11-28,Actual
+Revenue_Fin_Scm_v1,FY25,950622098.23,896188135.76,12,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-12-28,Actual
+Revenue_Fin_Scm_v1,FY25,1133493005.93,1068587597.29,1,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-01-28,Actual
+Revenue_Fin_Scm_v1,FY25,1274309885.39,1201341103.57,2,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-02-28,Actual
+Revenue_Fin_Scm_v1,FY25,1381099450.21,1302015747.25,3,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-03-28,Actual
+Revenue_Fin_Scm_v1,FY26,1109407817.74,1045881560.95,4,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-04-28,Actual
+Revenue_Fin_Scm_v1,FY26,1309752007.38,1234753759.65,5,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-05-28,Actual
+Revenue_Fin_Scm_v1,FY26,1175635539.88,1108316990.29,6,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-06-28,Actual
+Revenue_Fin_Scm_v1,FY26,1373067883.47,1294444079.36,7,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-07-28,Actual
+Revenue_Fin_Scm_v1,FY26,1317417776.87,1241980576.37,8,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-08-28,Actual
+Revenue_Fin_Scm_v1,FY26,1294814748.49,1220671829.28,9,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-09-28,Actual
+Revenue_Fin_Scm_v1,FY26,1102002235.48,1038900032.78,10,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-10-28,Actual
+Revenue_Fin_Scm_v1,FY26,1253579744.01,1181797999.33,11,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-11-28,Actual
+Revenue_Fin_Scm_v1,FY26,1090405127.36,1027966991.43,12,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,745249012.24,692775485.82,4,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-04-28,Budget
+Revenue_Fin_Scm_v1,FY21,804358537.55,747723066.34,5,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-05-28,Budget
+Revenue_Fin_Scm_v1,FY21,781226387.64,726219667.98,6,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-06-28,Budget
+Revenue_Fin_Scm_v1,FY21,930416059.83,864904786.54,7,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-07-28,Budget
+Revenue_Fin_Scm_v1,FY21,939918920.35,873738543.72,8,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-08-28,Budget
+Revenue_Fin_Scm_v1,FY21,761894481.14,708248935.11,9,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-09-28,Budget
+Revenue_Fin_Scm_v1,FY21,787963030.26,732481978.68,10,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-10-28,Budget
+Revenue_Fin_Scm_v1,FY21,744280937.38,691875573.81,11,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-11-28,Budget
+Revenue_Fin_Scm_v1,FY21,710923104.93,660866490.67,12,2020,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2020-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,963160744.99,895343894.55,1,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-01-28,Budget
+Revenue_Fin_Scm_v1,FY21,764278047.5,710464672.82,2,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-02-28,Budget
+Revenue_Fin_Scm_v1,FY21,962460284.35,894692753.85,3,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-03-28,Budget
+Revenue_Fin_Scm_v1,FY22,829290225.52,770899295.98,4,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-04-28,Budget
+Revenue_Fin_Scm_v1,FY22,857947306.33,797538610.83,5,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-05-28,Budget
+Revenue_Fin_Scm_v1,FY22,854960646.86,794762244.23,6,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-06-28,Budget
+Revenue_Fin_Scm_v1,FY22,948302849.3,881532154.13,7,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-07-28,Budget
+Revenue_Fin_Scm_v1,FY22,889194751.66,826585900.75,8,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-08-28,Budget
+Revenue_Fin_Scm_v1,FY22,883919444.55,821682031.85,9,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-09-28,Budget
+Revenue_Fin_Scm_v1,FY22,887149801.67,824684937.18,10,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-10-28,Budget
+Revenue_Fin_Scm_v1,FY22,813974147.56,756661634.24,11,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-11-28,Budget
+Revenue_Fin_Scm_v1,FY22,739431316.07,687367417.87,12,2021,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2021-12-28,Budget
+Revenue_Fin_Scm_v1,FY22,1044682013.07,971125190.69,1,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-01-28,Budget
+Revenue_Fin_Scm_v1,FY22,990056171.87,920345594.81,2,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-02-28,Budget
+Revenue_Fin_Scm_v1,FY22,996138019.88,925999215.47,3,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-03-28,Budget
+Revenue_Fin_Scm_v1,FY23,936443259.47,870507606.66,4,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-04-28,Budget
+Revenue_Fin_Scm_v1,FY23,962131413.96,894387039.46,5,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-05-28,Budget
+Revenue_Fin_Scm_v1,FY23,973912558.47,905338665.0,6,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-06-28,Budget
+Revenue_Fin_Scm_v1,FY23,1004456603.17,933732081.23,7,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-07-28,Budget
+Revenue_Fin_Scm_v1,FY23,1052773799.53,978647228.57,8,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-08-28,Budget
+Revenue_Fin_Scm_v1,FY23,1027606169.87,955251670.06,9,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-09-28,Budget
+Revenue_Fin_Scm_v1,FY23,947238113.6,880542387.24,10,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-10-28,Budget
+Revenue_Fin_Scm_v1,FY23,862250417.08,801538736.42,11,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-11-28,Budget
+Revenue_Fin_Scm_v1,FY23,844407177.65,784951852.49,12,2022,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2022-12-28,Budget
+Revenue_Fin_Scm_v1,FY23,1040936152.74,967643079.12,1,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-01-28,Budget
+Revenue_Fin_Scm_v1,FY23,1041432462.29,968104443.15,2,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-02-28,Budget
+Revenue_Fin_Scm_v1,FY23,1130830622.28,1051208013.5,3,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-03-28,Budget
+Revenue_Fin_Scm_v1,FY24,1030041761.36,957515769.78,4,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-04-28,Budget
+Revenue_Fin_Scm_v1,FY24,932262556.82,866621270.34,5,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-05-28,Budget
+Revenue_Fin_Scm_v1,FY24,1064355663.27,989413604.83,6,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-06-28,Budget
+Revenue_Fin_Scm_v1,FY24,1195848908.47,1111648314.74,7,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-07-28,Budget
+Revenue_Fin_Scm_v1,FY24,1179923628.4,1096844345.26,8,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-08-28,Budget
+Revenue_Fin_Scm_v1,FY24,1147510603.5,1066713545.08,9,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-09-28,Budget
+Revenue_Fin_Scm_v1,FY24,1138310873.47,1058161574.76,10,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-10-28,Budget
+Revenue_Fin_Scm_v1,FY24,921500920.76,856617368.92,11,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-11-28,Budget
+Revenue_Fin_Scm_v1,FY24,842341865.77,783031960.72,12,2023,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2023-12-28,Budget
+Revenue_Fin_Scm_v1,FY24,1196538127.56,1112289005.41,1,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-01-28,Budget
+Revenue_Fin_Scm_v1,FY24,1132526195.97,1052784200.61,2,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-02-28,Budget
+Revenue_Fin_Scm_v1,FY24,1174936946.64,1092208779.4,3,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-03-28,Budget
+Revenue_Fin_Scm_v1,FY25,1075829757.56,1000079799.78,4,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-04-28,Budget
+Revenue_Fin_Scm_v1,FY25,1009541542.34,938458986.13,5,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-05-28,Budget
+Revenue_Fin_Scm_v1,FY25,1112417584.54,1034091451.18,6,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-06-28,Budget
+Revenue_Fin_Scm_v1,FY25,1252685211.96,1164482732.66,7,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-07-28,Budget
+Revenue_Fin_Scm_v1,FY25,1269033291.51,1179679732.0,8,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-08-28,Budget
+Revenue_Fin_Scm_v1,FY25,1207286117.43,1122280221.48,9,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-09-28,Budget
+Revenue_Fin_Scm_v1,FY25,1067200043.53,992057710.2,10,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-10-28,Budget
+Revenue_Fin_Scm_v1,FY25,1089577942.34,1012859964.84,11,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-11-28,Budget
+Revenue_Fin_Scm_v1,FY25,1009167722.31,938111487.04,12,2024,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2024-12-28,Budget
+Revenue_Fin_Scm_v1,FY25,1243404118.21,1155855127.49,1,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-01-28,Budget
+Revenue_Fin_Scm_v1,FY25,1225465006.33,1139179121.56,2,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-02-28,Budget
+Revenue_Fin_Scm_v1,FY25,1277285940.77,1187351306.22,3,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-03-28,Budget
+Revenue_Fin_Scm_v1,FY26,1114762057.53,1036270848.11,4,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-04-28,Budget
+Revenue_Fin_Scm_v1,FY26,1176435775.72,1093602074.83,5,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-05-28,Budget
+Revenue_Fin_Scm_v1,FY26,1122011525.48,1043009875.74,6,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-06-28,Budget
+Revenue_Fin_Scm_v1,FY26,1156134856.79,1074730558.4,7,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-07-28,Budget
+Revenue_Fin_Scm_v1,FY26,1338076562.12,1243861615.59,8,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-08-28,Budget
+Revenue_Fin_Scm_v1,FY26,1432904140.41,1332012314.93,9,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-09-28,Budget
+Revenue_Fin_Scm_v1,FY26,1142738292.47,1062277255.95,10,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-10-28,Budget
+Revenue_Fin_Scm_v1,FY26,999569821.11,929189381.07,11,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-11-28,Budget
+Revenue_Fin_Scm_v1,FY26,1071903194.52,996429708.9,12,2025,"BLK-Max Super Speciality Hospital, Pusa Road, New Delhi",2025-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,194556021.81,192703107.31,4,2020,"Max Hospital, Gurgaon",2020-04-28,Actual
+Revenue_Fin_Scm_v1,FY21,197983890.01,196098329.15,5,2020,"Max Hospital, Gurgaon",2020-05-28,Actual
+Revenue_Fin_Scm_v1,FY21,190471306.76,188657294.32,6,2020,"Max Hospital, Gurgaon",2020-06-28,Actual
+Revenue_Fin_Scm_v1,FY21,232947081.36,230728537.73,7,2020,"Max Hospital, Gurgaon",2020-07-28,Actual
+Revenue_Fin_Scm_v1,FY21,233865754.79,231638461.89,8,2020,"Max Hospital, Gurgaon",2020-08-28,Actual
+Revenue_Fin_Scm_v1,FY21,214074961.04,212036151.88,9,2020,"Max Hospital, Gurgaon",2020-09-28,Actual
+Revenue_Fin_Scm_v1,FY21,193192304.99,191352378.28,10,2020,"Max Hospital, Gurgaon",2020-10-28,Actual
+Revenue_Fin_Scm_v1,FY21,185746546.66,183977531.93,11,2020,"Max Hospital, Gurgaon",2020-11-28,Actual
+Revenue_Fin_Scm_v1,FY21,168838810.35,167230821.68,12,2020,"Max Hospital, Gurgaon",2020-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,249531545.69,247155054.78,1,2021,"Max Hospital, Gurgaon",2021-01-28,Actual
+Revenue_Fin_Scm_v1,FY21,235236049.15,232995705.82,2,2021,"Max Hospital, Gurgaon",2021-02-28,Actual
+Revenue_Fin_Scm_v1,FY21,254335060.22,251912821.55,3,2021,"Max Hospital, Gurgaon",2021-03-28,Actual
+Revenue_Fin_Scm_v1,FY22,206571272.36,204603926.91,4,2021,"Max Hospital, Gurgaon",2021-04-28,Actual
+Revenue_Fin_Scm_v1,FY22,209268641.82,207275607.13,5,2021,"Max Hospital, Gurgaon",2021-05-28,Actual
+Revenue_Fin_Scm_v1,FY22,228932392.3,226752083.8,6,2021,"Max Hospital, Gurgaon",2021-06-28,Actual
+Revenue_Fin_Scm_v1,FY22,242207518.39,239900780.12,7,2021,"Max Hospital, Gurgaon",2021-07-28,Actual
+Revenue_Fin_Scm_v1,FY22,240577108.44,238285897.88,8,2021,"Max Hospital, Gurgaon",2021-08-28,Actual
+Revenue_Fin_Scm_v1,FY22,263447510.27,260938486.36,9,2021,"Max Hospital, Gurgaon",2021-09-28,Actual
+Revenue_Fin_Scm_v1,FY22,237299045.18,235039054.28,10,2021,"Max Hospital, Gurgaon",2021-10-28,Actual
+Revenue_Fin_Scm_v1,FY22,200119665.09,198213763.52,11,2021,"Max Hospital, Gurgaon",2021-11-28,Actual
+Revenue_Fin_Scm_v1,FY22,212134286.81,210113960.27,12,2021,"Max Hospital, Gurgaon",2021-12-28,Actual
+Revenue_Fin_Scm_v1,FY22,270464991.57,267889134.51,1,2022,"Max Hospital, Gurgaon",2022-01-28,Actual
+Revenue_Fin_Scm_v1,FY22,252578121.31,250172615.39,2,2022,"Max Hospital, Gurgaon",2022-02-28,Actual
+Revenue_Fin_Scm_v1,FY22,264868317.84,262345762.43,3,2022,"Max Hospital, Gurgaon",2022-03-28,Actual
+Revenue_Fin_Scm_v1,FY23,228524240.63,226347819.3,4,2022,"Max Hospital, Gurgaon",2022-04-28,Actual
+Revenue_Fin_Scm_v1,FY23,242805645.03,240493210.32,5,2022,"Max Hospital, Gurgaon",2022-05-28,Actual
+Revenue_Fin_Scm_v1,FY23,258455481.49,255994000.71,6,2022,"Max Hospital, Gurgaon",2022-06-28,Actual
+Revenue_Fin_Scm_v1,FY23,291865116.75,289085448.97,7,2022,"Max Hospital, Gurgaon",2022-07-28,Actual
+Revenue_Fin_Scm_v1,FY23,284699359.04,281987936.58,8,2022,"Max Hospital, Gurgaon",2022-08-28,Actual
+Revenue_Fin_Scm_v1,FY23,280752741.14,278078905.51,9,2022,"Max Hospital, Gurgaon",2022-09-28,Actual
+Revenue_Fin_Scm_v1,FY23,255967671.9,253529884.55,10,2022,"Max Hospital, Gurgaon",2022-10-28,Actual
+Revenue_Fin_Scm_v1,FY23,234986965.48,232748994.38,11,2022,"Max Hospital, Gurgaon",2022-11-28,Actual
+Revenue_Fin_Scm_v1,FY23,223501954.25,221373364.21,12,2022,"Max Hospital, Gurgaon",2022-12-28,Actual
+Revenue_Fin_Scm_v1,FY23,300678004.01,297814403.98,1,2023,"Max Hospital, Gurgaon",2023-01-28,Actual
+Revenue_Fin_Scm_v1,FY23,275722264.38,273096338.06,2,2023,"Max Hospital, Gurgaon",2023-02-28,Actual
+Revenue_Fin_Scm_v1,FY23,311258903.02,308294532.52,3,2023,"Max Hospital, Gurgaon",2023-03-28,Actual
+Revenue_Fin_Scm_v1,FY24,249651424.39,247273791.77,4,2023,"Max Hospital, Gurgaon",2023-04-28,Actual
+Revenue_Fin_Scm_v1,FY24,274438479.21,271824779.4,5,2023,"Max Hospital, Gurgaon",2023-05-28,Actual
+Revenue_Fin_Scm_v1,FY24,288530736.72,285782824.94,6,2023,"Max Hospital, Gurgaon",2023-06-28,Actual
+Revenue_Fin_Scm_v1,FY24,317952653.76,314924533.25,7,2023,"Max Hospital, Gurgaon",2023-07-28,Actual
+Revenue_Fin_Scm_v1,FY24,317494046.39,314470293.56,8,2023,"Max Hospital, Gurgaon",2023-08-28,Actual
+Revenue_Fin_Scm_v1,FY24,294541412.67,291736256.36,9,2023,"Max Hospital, Gurgaon",2023-09-28,Actual
+Revenue_Fin_Scm_v1,FY24,280916683.57,278241286.59,10,2023,"Max Hospital, Gurgaon",2023-10-28,Actual
+Revenue_Fin_Scm_v1,FY24,284572204.84,281861993.37,11,2023,"Max Hospital, Gurgaon",2023-11-28,Actual
+Revenue_Fin_Scm_v1,FY24,244965256.17,242632253.73,12,2023,"Max Hospital, Gurgaon",2023-12-28,Actual
+Revenue_Fin_Scm_v1,FY24,325768379.55,322665823.56,1,2024,"Max Hospital, Gurgaon",2024-01-28,Actual
+Revenue_Fin_Scm_v1,FY24,323918342.77,320833406.17,2,2024,"Max Hospital, Gurgaon",2024-02-28,Actual
+Revenue_Fin_Scm_v1,FY24,312360228.56,309385369.24,3,2024,"Max Hospital, Gurgaon",2024-03-28,Actual
+Revenue_Fin_Scm_v1,FY25,277512682.27,274869704.34,4,2024,"Max Hospital, Gurgaon",2024-04-28,Actual
+Revenue_Fin_Scm_v1,FY25,310462107.63,307505325.66,5,2024,"Max Hospital, Gurgaon",2024-05-28,Actual
+Revenue_Fin_Scm_v1,FY25,303054738.62,300168503.01,6,2024,"Max Hospital, Gurgaon",2024-06-28,Actual
+Revenue_Fin_Scm_v1,FY25,344123459.05,340846092.77,7,2024,"Max Hospital, Gurgaon",2024-07-28,Actual
+Revenue_Fin_Scm_v1,FY25,355913668.44,352524014.45,8,2024,"Max Hospital, Gurgaon",2024-08-28,Actual
+Revenue_Fin_Scm_v1,FY25,313239642.57,310256407.88,9,2024,"Max Hospital, Gurgaon",2024-09-28,Actual
+Revenue_Fin_Scm_v1,FY25,331654916.22,328496297.97,10,2024,"Max Hospital, Gurgaon",2024-10-28,Actual
+Revenue_Fin_Scm_v1,FY25,277305848.65,274664840.57,11,2024,"Max Hospital, Gurgaon",2024-11-28,Actual
+Revenue_Fin_Scm_v1,FY25,289069646.02,286316601.77,12,2024,"Max Hospital, Gurgaon",2024-12-28,Actual
+Revenue_Fin_Scm_v1,FY25,314753519.15,311755866.59,1,2025,"Max Hospital, Gurgaon",2025-01-28,Actual
+Revenue_Fin_Scm_v1,FY25,301836594.71,298961960.48,2,2025,"Max Hospital, Gurgaon",2025-02-28,Actual
+Revenue_Fin_Scm_v1,FY25,353616823.32,350249044.05,3,2025,"Max Hospital, Gurgaon",2025-03-28,Actual
+Revenue_Fin_Scm_v1,FY26,293869728.47,291070969.15,4,2025,"Max Hospital, Gurgaon",2025-04-28,Actual
+Revenue_Fin_Scm_v1,FY26,297090721.57,294261286.12,5,2025,"Max Hospital, Gurgaon",2025-05-28,Actual
+Revenue_Fin_Scm_v1,FY26,322670413.77,319597362.21,6,2025,"Max Hospital, Gurgaon",2025-06-28,Actual
+Revenue_Fin_Scm_v1,FY26,341123071.66,337874280.5,7,2025,"Max Hospital, Gurgaon",2025-07-28,Actual
+Revenue_Fin_Scm_v1,FY26,326471498.1,323362245.74,8,2025,"Max Hospital, Gurgaon",2025-08-28,Actual
+Revenue_Fin_Scm_v1,FY26,339294565.94,336063189.12,9,2025,"Max Hospital, Gurgaon",2025-09-28,Actual
+Revenue_Fin_Scm_v1,FY26,283734578.88,281032344.8,10,2025,"Max Hospital, Gurgaon",2025-10-28,Actual
+Revenue_Fin_Scm_v1,FY26,279786505.56,277121872.17,11,2025,"Max Hospital, Gurgaon",2025-11-28,Actual
+Revenue_Fin_Scm_v1,FY26,300499363.73,297637465.03,12,2025,"Max Hospital, Gurgaon",2025-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,224100124.11,221408230.72,4,2020,"Max Hospital, Gurgaon",2020-04-28,Budget
+Revenue_Fin_Scm_v1,FY21,217176568.36,214567840.81,5,2020,"Max Hospital, Gurgaon",2020-05-28,Budget
+Revenue_Fin_Scm_v1,FY21,223599858.59,220913974.4,6,2020,"Max Hospital, Gurgaon",2020-06-28,Budget
+Revenue_Fin_Scm_v1,FY21,266859272.59,263653755.8,7,2020,"Max Hospital, Gurgaon",2020-07-28,Budget
+Revenue_Fin_Scm_v1,FY21,247964612.39,244986058.48,8,2020,"Max Hospital, Gurgaon",2020-08-28,Budget
+Revenue_Fin_Scm_v1,FY21,236756693.43,233912769.18,9,2020,"Max Hospital, Gurgaon",2020-09-28,Budget
+Revenue_Fin_Scm_v1,FY21,218176928.57,215556184.68,10,2020,"Max Hospital, Gurgaon",2020-10-28,Budget
+Revenue_Fin_Scm_v1,FY21,209742096.46,207222671.88,11,2020,"Max Hospital, Gurgaon",2020-11-28,Budget
+Revenue_Fin_Scm_v1,FY21,174771528.77,172672171.07,12,2020,"Max Hospital, Gurgaon",2020-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,259316445.88,256201533.62,1,2021,"Max Hospital, Gurgaon",2021-01-28,Budget
+Revenue_Fin_Scm_v1,FY21,237772026.76,234915906.31,2,2021,"Max Hospital, Gurgaon",2021-02-28,Budget
+Revenue_Fin_Scm_v1,FY21,256631489.24,253548828.71,3,2021,"Max Hospital, Gurgaon",2021-03-28,Budget
+Revenue_Fin_Scm_v1,FY22,227626950.3,224892692.64,4,2021,"Max Hospital, Gurgaon",2021-04-28,Budget
+Revenue_Fin_Scm_v1,FY22,229995970.45,227233256.1,5,2021,"Max Hospital, Gurgaon",2021-05-28,Budget
+Revenue_Fin_Scm_v1,FY22,227145010.1,224416541.51,6,2021,"Max Hospital, Gurgaon",2021-06-28,Budget
+Revenue_Fin_Scm_v1,FY22,276491850.51,273170627.08,7,2021,"Max Hospital, Gurgaon",2021-07-28,Budget
+Revenue_Fin_Scm_v1,FY22,275144420.92,271839382.83,8,2021,"Max Hospital, Gurgaon",2021-08-28,Budget
+Revenue_Fin_Scm_v1,FY22,269185641.08,265952179.93,9,2021,"Max Hospital, Gurgaon",2021-09-28,Budget
+Revenue_Fin_Scm_v1,FY22,248284270.66,245301877.02,10,2021,"Max Hospital, Gurgaon",2021-10-28,Budget
+Revenue_Fin_Scm_v1,FY22,214856663.68,212275802.86,11,2021,"Max Hospital, Gurgaon",2021-11-28,Budget
+Revenue_Fin_Scm_v1,FY22,191770151.24,189466605.88,12,2021,"Max Hospital, Gurgaon",2021-12-28,Budget
+Revenue_Fin_Scm_v1,FY22,268855713.91,265626215.85,1,2022,"Max Hospital, Gurgaon",2022-01-28,Budget
+Revenue_Fin_Scm_v1,FY22,268281175.11,265058578.41,2,2022,"Max Hospital, Gurgaon",2022-02-28,Budget
+Revenue_Fin_Scm_v1,FY22,274316397.54,271021305.68,3,2022,"Max Hospital, Gurgaon",2022-03-28,Budget
+Revenue_Fin_Scm_v1,FY23,259872867.93,256751271.92,4,2022,"Max Hospital, Gurgaon",2022-04-28,Budget
+Revenue_Fin_Scm_v1,FY23,256739954.32,253655990.9,5,2022,"Max Hospital, Gurgaon",2022-05-28,Budget
+Revenue_Fin_Scm_v1,FY23,265918232.73,262724019.73,6,2022,"Max Hospital, Gurgaon",2022-06-28,Budget
+Revenue_Fin_Scm_v1,FY23,292157047.04,288647653.08,7,2022,"Max Hospital, Gurgaon",2022-07-28,Budget
+Revenue_Fin_Scm_v1,FY23,292584041.69,289069518.66,8,2022,"Max Hospital, Gurgaon",2022-08-28,Budget
+Revenue_Fin_Scm_v1,FY23,308140125.12,304438742.24,9,2022,"Max Hospital, Gurgaon",2022-09-28,Budget
+Revenue_Fin_Scm_v1,FY23,247808401.85,244831724.35,10,2022,"Max Hospital, Gurgaon",2022-10-28,Budget
+Revenue_Fin_Scm_v1,FY23,261400340.29,258260396.26,11,2022,"Max Hospital, Gurgaon",2022-11-28,Budget
+Revenue_Fin_Scm_v1,FY23,240318316.95,237431610.44,12,2022,"Max Hospital, Gurgaon",2022-12-28,Budget
+Revenue_Fin_Scm_v1,FY23,299517871.21,295920058.94,1,2023,"Max Hospital, Gurgaon",2023-01-28,Budget
+Revenue_Fin_Scm_v1,FY23,320228751.22,316382159.61,2,2023,"Max Hospital, Gurgaon",2023-02-28,Budget
+Revenue_Fin_Scm_v1,FY23,345533934.05,341383376.28,3,2023,"Max Hospital, Gurgaon",2023-03-28,Budget
+Revenue_Fin_Scm_v1,FY24,246217904.62,243260332.2,4,2023,"Max Hospital, Gurgaon",2023-04-28,Budget
+Revenue_Fin_Scm_v1,FY24,297822681.26,294245231.64,5,2023,"Max Hospital, Gurgaon",2023-05-28,Budget
+Revenue_Fin_Scm_v1,FY24,296962896.82,293395774.93,6,2023,"Max Hospital, Gurgaon",2023-06-28,Budget
+Revenue_Fin_Scm_v1,FY24,371064840.48,366607605.16,7,2023,"Max Hospital, Gurgaon",2023-07-28,Budget
+Revenue_Fin_Scm_v1,FY24,326665772.69,322741859.5,8,2023,"Max Hospital, Gurgaon",2023-08-28,Budget
+Revenue_Fin_Scm_v1,FY24,319320153.23,315484475.72,9,2023,"Max Hospital, Gurgaon",2023-09-28,Budget
+Revenue_Fin_Scm_v1,FY24,297647639.84,294072292.82,10,2023,"Max Hospital, Gurgaon",2023-10-28,Budget
+Revenue_Fin_Scm_v1,FY24,264536373.51,261358759.42,11,2023,"Max Hospital, Gurgaon",2023-11-28,Budget
+Revenue_Fin_Scm_v1,FY24,258093900.24,254993673.21,12,2023,"Max Hospital, Gurgaon",2023-12-28,Budget
+Revenue_Fin_Scm_v1,FY24,355437388.13,351167869.96,1,2024,"Max Hospital, Gurgaon",2024-01-28,Budget
+Revenue_Fin_Scm_v1,FY24,317072878.55,313264195.33,2,2024,"Max Hospital, Gurgaon",2024-02-28,Budget
+Revenue_Fin_Scm_v1,FY24,314471693.17,310694255.42,3,2024,"Max Hospital, Gurgaon",2024-03-28,Budget
+Revenue_Fin_Scm_v1,FY25,252161328.18,249132363.28,4,2024,"Max Hospital, Gurgaon",2024-04-28,Budget
+Revenue_Fin_Scm_v1,FY25,314536606.14,310758388.65,5,2024,"Max Hospital, Gurgaon",2024-05-28,Budget
+Revenue_Fin_Scm_v1,FY25,301578911.74,297956342.23,6,2024,"Max Hospital, Gurgaon",2024-06-28,Budget
+Revenue_Fin_Scm_v1,FY25,373016543.92,368535864.71,7,2024,"Max Hospital, Gurgaon",2024-07-28,Budget
+Revenue_Fin_Scm_v1,FY25,340854807.97,336760455.92,8,2024,"Max Hospital, Gurgaon",2024-08-28,Budget
+Revenue_Fin_Scm_v1,FY25,365630617.45,361238658.08,9,2024,"Max Hospital, Gurgaon",2024-09-28,Budget
+Revenue_Fin_Scm_v1,FY25,293678679.09,290151007.27,10,2024,"Max Hospital, Gurgaon",2024-10-28,Budget
+Revenue_Fin_Scm_v1,FY25,287474600.37,284021452.01,11,2024,"Max Hospital, Gurgaon",2024-11-28,Budget
+Revenue_Fin_Scm_v1,FY25,277754573.89,274418182.62,12,2024,"Max Hospital, Gurgaon",2024-12-28,Budget
+Revenue_Fin_Scm_v1,FY25,356340536.04,352060169.24,1,2025,"Max Hospital, Gurgaon",2025-01-28,Budget
+Revenue_Fin_Scm_v1,FY25,319026032.18,315193887.65,2,2025,"Max Hospital, Gurgaon",2025-02-28,Budget
+Revenue_Fin_Scm_v1,FY25,357880427.66,353581563.66,3,2025,"Max Hospital, Gurgaon",2025-03-28,Budget
+Revenue_Fin_Scm_v1,FY26,317032457.58,313224259.89,4,2025,"Max Hospital, Gurgaon",2025-04-28,Budget
+Revenue_Fin_Scm_v1,FY26,279901272.81,276539095.36,5,2025,"Max Hospital, Gurgaon",2025-05-28,Budget
+Revenue_Fin_Scm_v1,FY26,337888336.37,333829617.61,6,2025,"Max Hospital, Gurgaon",2025-06-28,Budget
+Revenue_Fin_Scm_v1,FY26,408203028.47,403299688.79,7,2025,"Max Hospital, Gurgaon",2025-07-28,Budget
+Revenue_Fin_Scm_v1,FY26,368830425.8,364400030.29,8,2025,"Max Hospital, Gurgaon",2025-08-28,Budget
+Revenue_Fin_Scm_v1,FY26,365607542.64,361215860.45,9,2025,"Max Hospital, Gurgaon",2025-09-28,Budget
+Revenue_Fin_Scm_v1,FY26,361403869.18,357062681.56,10,2025,"Max Hospital, Gurgaon",2025-10-28,Budget
+Revenue_Fin_Scm_v1,FY26,290568309.09,287077999.07,11,2025,"Max Hospital, Gurgaon",2025-11-28,Budget
+Revenue_Fin_Scm_v1,FY26,289135266.53,285662170.24,12,2025,"Max Hospital, Gurgaon",2025-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,107677171.46,107068825.86,4,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-04-28,Actual
+Revenue_Fin_Scm_v1,FY21,123793381.88,123093984.24,5,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-05-28,Actual
+Revenue_Fin_Scm_v1,FY21,113971579.21,113327671.99,6,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-06-28,Actual
+Revenue_Fin_Scm_v1,FY21,128383526.69,127658196.03,7,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-07-28,Actual
+Revenue_Fin_Scm_v1,FY21,134982835.88,134220220.98,8,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-08-28,Actual
+Revenue_Fin_Scm_v1,FY21,124361967.01,123659357.03,9,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-09-28,Actual
+Revenue_Fin_Scm_v1,FY21,116262190.83,115605342.3,10,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-10-28,Actual
+Revenue_Fin_Scm_v1,FY21,112238082.23,111603968.77,11,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-11-28,Actual
+Revenue_Fin_Scm_v1,FY21,97601273.2,97049853.58,12,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,149263393.34,148420097.33,1,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-01-28,Actual
+Revenue_Fin_Scm_v1,FY21,140713422.07,139918430.98,2,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-02-28,Actual
+Revenue_Fin_Scm_v1,FY21,137204442.92,136429276.58,3,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-03-28,Actual
+Revenue_Fin_Scm_v1,FY22,118105207.64,117437946.58,4,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-04-28,Actual
+Revenue_Fin_Scm_v1,FY22,123256063.24,122559701.31,5,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-05-28,Actual
+Revenue_Fin_Scm_v1,FY22,126984607.98,126267180.81,6,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-06-28,Actual
+Revenue_Fin_Scm_v1,FY22,144221935.59,143407122.4,7,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-07-28,Actual
+Revenue_Fin_Scm_v1,FY22,145202451.8,144382098.97,8,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-08-28,Actual
+Revenue_Fin_Scm_v1,FY22,137721556.62,136943468.73,9,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-09-28,Actual
+Revenue_Fin_Scm_v1,FY22,137654537.63,136876828.38,10,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-10-28,Actual
+Revenue_Fin_Scm_v1,FY22,129864225.48,129130529.29,11,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-11-28,Actual
+Revenue_Fin_Scm_v1,FY22,110393975.2,109770280.42,12,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-12-28,Actual
+Revenue_Fin_Scm_v1,FY22,151469546.49,150613786.34,1,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-01-28,Actual
+Revenue_Fin_Scm_v1,FY22,141212386.97,140414576.88,2,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-02-28,Actual
+Revenue_Fin_Scm_v1,FY22,153940036.64,153070318.91,3,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-03-28,Actual
+Revenue_Fin_Scm_v1,FY23,141189931.06,140392247.83,4,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-04-28,Actual
+Revenue_Fin_Scm_v1,FY23,134417822.16,133658399.44,5,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-05-28,Actual
+Revenue_Fin_Scm_v1,FY23,133621439.77,132866516.38,6,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-06-28,Actual
+Revenue_Fin_Scm_v1,FY23,167481834.05,166535609.0,7,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-07-28,Actual
+Revenue_Fin_Scm_v1,FY23,164146183.42,163218803.85,8,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-08-28,Actual
+Revenue_Fin_Scm_v1,FY23,162731648.09,161812260.25,9,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-09-28,Actual
+Revenue_Fin_Scm_v1,FY23,133206523.17,132453943.95,10,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-10-28,Actual
+Revenue_Fin_Scm_v1,FY23,121018461.25,120334741.13,11,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-11-28,Actual
+Revenue_Fin_Scm_v1,FY23,121606542.43,120919499.82,12,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-12-28,Actual
+Revenue_Fin_Scm_v1,FY23,175902867.5,174909065.99,1,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-01-28,Actual
+Revenue_Fin_Scm_v1,FY23,160502006.59,159595215.59,2,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-02-28,Actual
+Revenue_Fin_Scm_v1,FY23,169415954.26,168458801.98,3,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-03-28,Actual
+Revenue_Fin_Scm_v1,FY24,143180851.37,142371920.0,4,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-04-28,Actual
+Revenue_Fin_Scm_v1,FY24,149317203.91,148473603.89,5,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-05-28,Actual
+Revenue_Fin_Scm_v1,FY24,140114116.77,139322511.59,6,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-06-28,Actual
+Revenue_Fin_Scm_v1,FY24,192868319.6,191778668.08,7,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-07-28,Actual
+Revenue_Fin_Scm_v1,FY24,173075094.86,172097269.47,8,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-08-28,Actual
+Revenue_Fin_Scm_v1,FY24,155272904.42,154395656.37,9,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-09-28,Actual
+Revenue_Fin_Scm_v1,FY24,159930718.96,159027155.57,10,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-10-28,Actual
+Revenue_Fin_Scm_v1,FY24,137328377.89,136552511.35,11,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-11-28,Actual
+Revenue_Fin_Scm_v1,FY24,134323546.57,133564656.48,12,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-12-28,Actual
+Revenue_Fin_Scm_v1,FY24,165364270.0,164430008.59,1,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-01-28,Actual
+Revenue_Fin_Scm_v1,FY24,170899920.15,169934383.88,2,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-02-28,Actual
+Revenue_Fin_Scm_v1,FY24,179390529.54,178377023.73,3,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-03-28,Actual
+Revenue_Fin_Scm_v1,FY25,157754679.39,156863410.02,4,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-04-28,Actual
+Revenue_Fin_Scm_v1,FY25,173359230.23,172379799.55,5,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-05-28,Actual
+Revenue_Fin_Scm_v1,FY25,166002575.81,165064708.15,6,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-06-28,Actual
+Revenue_Fin_Scm_v1,FY25,194334073.33,193236140.71,7,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-07-28,Actual
+Revenue_Fin_Scm_v1,FY25,170732537.73,169767947.12,8,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-08-28,Actual
+Revenue_Fin_Scm_v1,FY25,166937386.79,165994237.72,9,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-09-28,Actual
+Revenue_Fin_Scm_v1,FY25,156818289.81,155932310.77,10,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-10-28,Actual
+Revenue_Fin_Scm_v1,FY25,151873812.86,151015768.72,11,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-11-28,Actual
+Revenue_Fin_Scm_v1,FY25,145726374.22,144903061.38,12,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-12-28,Actual
+Revenue_Fin_Scm_v1,FY25,181472567.9,180447299.16,1,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-01-28,Actual
+Revenue_Fin_Scm_v1,FY25,173605779.49,172624955.88,2,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-02-28,Actual
+Revenue_Fin_Scm_v1,FY25,202581354.94,201436827.52,3,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-03-28,Actual
+Revenue_Fin_Scm_v1,FY26,168364062.9,167412853.51,4,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-04-28,Actual
+Revenue_Fin_Scm_v1,FY26,167059414.59,166115576.09,5,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-05-28,Actual
+Revenue_Fin_Scm_v1,FY26,178778062.69,177768017.13,6,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-06-28,Actual
+Revenue_Fin_Scm_v1,FY26,216488890.64,215265789.56,7,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-07-28,Actual
+Revenue_Fin_Scm_v1,FY26,208626576.0,207447894.78,8,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-08-28,Actual
+Revenue_Fin_Scm_v1,FY26,200215622.16,199084460.45,9,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-09-28,Actual
+Revenue_Fin_Scm_v1,FY26,153635571.67,152767574.09,10,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-10-28,Actual
+Revenue_Fin_Scm_v1,FY26,150727179.01,149875613.03,11,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-11-28,Actual
+Revenue_Fin_Scm_v1,FY26,162255250.11,161338553.79,12,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,117423160.25,116820990.2,4,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-04-28,Budget
+Revenue_Fin_Scm_v1,FY21,120131781.59,119515721.17,5,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-05-28,Budget
+Revenue_Fin_Scm_v1,FY21,126379614.62,125731514.03,6,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-06-28,Budget
+Revenue_Fin_Scm_v1,FY21,151278791.54,150503002.87,7,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-07-28,Budget
+Revenue_Fin_Scm_v1,FY21,148199535.63,147439538.01,8,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-08-28,Budget
+Revenue_Fin_Scm_v1,FY21,147464221.4,146707994.62,9,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-09-28,Budget
+Revenue_Fin_Scm_v1,FY21,136283668.91,135584778.3,10,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-10-28,Budget
+Revenue_Fin_Scm_v1,FY21,115584755.69,114992013.36,11,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-11-28,Budget
+Revenue_Fin_Scm_v1,FY21,108542158.68,107985532.23,12,2020,"Max Multi Speciality Centre, Panchsheel Park",2020-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,149981870.08,149212732.29,1,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-01-28,Budget
+Revenue_Fin_Scm_v1,FY21,144443444.49,143702708.88,2,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-02-28,Budget
+Revenue_Fin_Scm_v1,FY21,157561740.07,156753731.14,3,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-03-28,Budget
+Revenue_Fin_Scm_v1,FY22,129232212.2,128569482.91,4,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-04-28,Budget
+Revenue_Fin_Scm_v1,FY22,134928082.98,134236144.09,5,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-05-28,Budget
+Revenue_Fin_Scm_v1,FY22,146788894.73,146036131.16,6,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-06-28,Budget
+Revenue_Fin_Scm_v1,FY22,172769153.1,171883157.44,7,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-07-28,Budget
+Revenue_Fin_Scm_v1,FY22,154553947.7,153761363.35,8,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-08-28,Budget
+Revenue_Fin_Scm_v1,FY22,150333774.91,149562832.47,9,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-09-28,Budget
+Revenue_Fin_Scm_v1,FY22,142045966.46,141317525.61,10,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-10-28,Budget
+Revenue_Fin_Scm_v1,FY22,137687882.49,136981790.79,11,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-11-28,Budget
+Revenue_Fin_Scm_v1,FY22,120370310.67,119753027.02,12,2021,"Max Multi Speciality Centre, Panchsheel Park",2021-12-28,Budget
+Revenue_Fin_Scm_v1,FY22,154459017.1,153666919.58,1,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-01-28,Budget
+Revenue_Fin_Scm_v1,FY22,152441418.34,151659667.48,2,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-02-28,Budget
+Revenue_Fin_Scm_v1,FY22,177608434.44,176697621.96,3,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-03-28,Budget
+Revenue_Fin_Scm_v1,FY23,163486536.96,162648144.46,4,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-04-28,Budget
+Revenue_Fin_Scm_v1,FY23,157659345.34,156850835.87,5,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-05-28,Budget
+Revenue_Fin_Scm_v1,FY23,157380015.49,156572938.49,6,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-06-28,Budget
+Revenue_Fin_Scm_v1,FY23,187983227.84,187019211.29,7,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-07-28,Budget
+Revenue_Fin_Scm_v1,FY23,166275720.5,165423024.5,8,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-08-28,Budget
+Revenue_Fin_Scm_v1,FY23,170417799.71,169543862.28,9,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-09-28,Budget
+Revenue_Fin_Scm_v1,FY23,149140740.13,148375915.83,10,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-10-28,Budget
+Revenue_Fin_Scm_v1,FY23,153753791.75,152965310.77,11,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-11-28,Budget
+Revenue_Fin_Scm_v1,FY23,139327874.45,138613372.53,12,2022,"Max Multi Speciality Centre, Panchsheel Park",2022-12-28,Budget
+Revenue_Fin_Scm_v1,FY23,193985558.63,192990760.89,1,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-01-28,Budget
+Revenue_Fin_Scm_v1,FY23,167319450.86,166461402.39,2,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-02-28,Budget
+Revenue_Fin_Scm_v1,FY23,181299666.57,180369924.69,3,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-03-28,Budget
+Revenue_Fin_Scm_v1,FY24,176218151.98,175314469.15,4,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-04-28,Budget
+Revenue_Fin_Scm_v1,FY24,164376148.87,163533194.26,5,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-05-28,Budget
+Revenue_Fin_Scm_v1,FY24,186271500.93,185316262.47,6,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-06-28,Budget
+Revenue_Fin_Scm_v1,FY24,196224505.11,195218225.59,7,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-07-28,Budget
+Revenue_Fin_Scm_v1,FY24,191507228.98,190525140.63,8,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-08-28,Budget
+Revenue_Fin_Scm_v1,FY24,191675672.03,190692719.87,9,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-09-28,Budget
+Revenue_Fin_Scm_v1,FY24,171252392.03,170374174.63,10,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-10-28,Budget
+Revenue_Fin_Scm_v1,FY24,155997248.44,155197262.55,11,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-11-28,Budget
+Revenue_Fin_Scm_v1,FY24,150977563.47,150203319.55,12,2023,"Max Multi Speciality Centre, Panchsheel Park",2023-12-28,Budget
+Revenue_Fin_Scm_v1,FY24,195968397.37,194963431.23,1,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-01-28,Budget
+Revenue_Fin_Scm_v1,FY24,195289591.77,194288106.69,2,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-02-28,Budget
+Revenue_Fin_Scm_v1,FY24,186013662.59,185059746.37,3,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-03-28,Budget
+Revenue_Fin_Scm_v1,FY25,174910395.7,174013419.31,4,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-04-28,Budget
+Revenue_Fin_Scm_v1,FY25,198218737.37,197202231.03,5,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-05-28,Budget
+Revenue_Fin_Scm_v1,FY25,184941753.15,183993333.9,6,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-06-28,Budget
+Revenue_Fin_Scm_v1,FY25,210629401.55,209549250.78,7,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-07-28,Budget
+Revenue_Fin_Scm_v1,FY25,207102528.47,206040464.22,8,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-08-28,Budget
+Revenue_Fin_Scm_v1,FY25,186415617.9,185459640.38,9,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-09-28,Budget
+Revenue_Fin_Scm_v1,FY25,177324072.95,176414718.73,10,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-10-28,Budget
+Revenue_Fin_Scm_v1,FY25,166103005.22,165251194.94,11,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-11-28,Budget
+Revenue_Fin_Scm_v1,FY25,169102145.92,168234955.43,12,2024,"Max Multi Speciality Centre, Panchsheel Park",2024-12-28,Budget
+Revenue_Fin_Scm_v1,FY25,207073226.48,206011312.5,1,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-01-28,Budget
+Revenue_Fin_Scm_v1,FY25,202096141.91,201059751.44,2,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-02-28,Budget
+Revenue_Fin_Scm_v1,FY25,218944208.02,217821417.21,3,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-03-28,Budget
+Revenue_Fin_Scm_v1,FY26,184391003.78,183445408.88,4,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-04-28,Budget
+Revenue_Fin_Scm_v1,FY26,205012586.37,203961239.78,5,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-05-28,Budget
+Revenue_Fin_Scm_v1,FY26,189621581.22,188649162.86,6,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-06-28,Budget
+Revenue_Fin_Scm_v1,FY26,228406617.39,227235301.41,7,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-07-28,Budget
+Revenue_Fin_Scm_v1,FY26,225042667.82,223888602.86,8,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-08-28,Budget
+Revenue_Fin_Scm_v1,FY26,229977036.48,228797667.06,9,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-09-28,Budget
+Revenue_Fin_Scm_v1,FY26,191295281.75,190314280.3,10,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-10-28,Budget
+Revenue_Fin_Scm_v1,FY26,182111227.53,181177323.8,11,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-11-28,Budget
+Revenue_Fin_Scm_v1,FY26,180581844.16,179655783.42,12,2025,"Max Multi Speciality Centre, Panchsheel Park",2025-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,329069600.41,313459088.06,4,2020,"Max Smart Super Speciality Hospital, Saket",2020-04-28,Actual
+Revenue_Fin_Scm_v1,FY21,334782396.61,318900878.75,5,2020,"Max Smart Super Speciality Hospital, Saket",2020-05-28,Actual
+Revenue_Fin_Scm_v1,FY21,334333469.66,318473248.14,6,2020,"Max Smart Super Speciality Hospital, Saket",2020-06-28,Actual
+Revenue_Fin_Scm_v1,FY21,402049380.83,382976829.55,7,2020,"Max Smart Super Speciality Hospital, Saket",2020-07-28,Actual
+Revenue_Fin_Scm_v1,FY21,351990065.04,335292244.12,8,2020,"Max Smart Super Speciality Hospital, Saket",2020-08-28,Actual
+Revenue_Fin_Scm_v1,FY21,382509686.56,364364065.75,9,2020,"Max Smart Super Speciality Hospital, Saket",2020-09-28,Actual
+Revenue_Fin_Scm_v1,FY21,364186953.82,346910532.86,10,2020,"Max Smart Super Speciality Hospital, Saket",2020-10-28,Actual
+Revenue_Fin_Scm_v1,FY21,323273822.42,307938252.1,11,2020,"Max Smart Super Speciality Hospital, Saket",2020-11-28,Actual
+Revenue_Fin_Scm_v1,FY21,302549562.26,288197116.23,12,2020,"Max Smart Super Speciality Hospital, Saket",2020-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,380617426.55,362561571.4,1,2021,"Max Smart Super Speciality Hospital, Saket",2021-01-28,Actual
+Revenue_Fin_Scm_v1,FY21,381085223.69,363007177.02,2,2021,"Max Smart Super Speciality Hospital, Saket",2021-02-28,Actual
+Revenue_Fin_Scm_v1,FY21,391197365.96,372639616.15,3,2021,"Max Smart Super Speciality Hospital, Saket",2021-03-28,Actual
+Revenue_Fin_Scm_v1,FY22,373768954.07,356037979.01,4,2021,"Max Smart Super Speciality Hospital, Saket",2021-04-28,Actual
+Revenue_Fin_Scm_v1,FY22,365755167.99,348404353.57,5,2021,"Max Smart Super Speciality Hospital, Saket",2021-05-28,Actual
+Revenue_Fin_Scm_v1,FY22,380652658.69,362595132.19,6,2021,"Max Smart Super Speciality Hospital, Saket",2021-06-28,Actual
+Revenue_Fin_Scm_v1,FY22,412878057.95,393291812.32,7,2021,"Max Smart Super Speciality Hospital, Saket",2021-07-28,Actual
+Revenue_Fin_Scm_v1,FY22,421616271.96,401615500.04,8,2021,"Max Smart Super Speciality Hospital, Saket",2021-08-28,Actual
+Revenue_Fin_Scm_v1,FY22,413708763.24,394083110.33,9,2021,"Max Smart Super Speciality Hospital, Saket",2021-09-28,Actual
+Revenue_Fin_Scm_v1,FY22,380351200.2,362307974.38,10,2021,"Max Smart Super Speciality Hospital, Saket",2021-10-28,Actual
+Revenue_Fin_Scm_v1,FY22,344774996.38,328419446.26,11,2021,"Max Smart Super Speciality Hospital, Saket",2021-11-28,Actual
+Revenue_Fin_Scm_v1,FY22,361394572.32,344250617.27,12,2021,"Max Smart Super Speciality Hospital, Saket",2021-12-28,Actual
+Revenue_Fin_Scm_v1,FY22,442224169.9,421245793.72,1,2022,"Max Smart Super Speciality Hospital, Saket",2022-01-28,Actual
+Revenue_Fin_Scm_v1,FY22,410654890.35,391174108.08,2,2022,"Max Smart Super Speciality Hospital, Saket",2022-02-28,Actual
+Revenue_Fin_Scm_v1,FY22,463787815.72,441786496.19,3,2022,"Max Smart Super Speciality Hospital, Saket",2022-03-28,Actual
+Revenue_Fin_Scm_v1,FY23,365404769.86,348070577.74,4,2022,"Max Smart Super Speciality Hospital, Saket",2022-04-28,Actual
+Revenue_Fin_Scm_v1,FY23,386874653.82,368521966.26,5,2022,"Max Smart Super Speciality Hospital, Saket",2022-05-28,Actual
+Revenue_Fin_Scm_v1,FY23,404490536.92,385302181.27,6,2022,"Max Smart Super Speciality Hospital, Saket",2022-06-28,Actual
+Revenue_Fin_Scm_v1,FY23,507247714.91,483184730.33,7,2022,"Max Smart Super Speciality Hospital, Saket",2022-07-28,Actual
+Revenue_Fin_Scm_v1,FY23,470868176.0,448530976.0,8,2022,"Max Smart Super Speciality Hospital, Saket",2022-08-28,Actual
+Revenue_Fin_Scm_v1,FY23,487930361.65,464783760.06,9,2022,"Max Smart Super Speciality Hospital, Saket",2022-09-28,Actual
+Revenue_Fin_Scm_v1,FY23,452541367.17,431073560.38,10,2022,"Max Smart Super Speciality Hospital, Saket",2022-10-28,Actual
+Revenue_Fin_Scm_v1,FY23,415889287.62,396160194.28,11,2022,"Max Smart Super Speciality Hospital, Saket",2022-11-28,Actual
+Revenue_Fin_Scm_v1,FY23,362971625.69,345752857.87,12,2022,"Max Smart Super Speciality Hospital, Saket",2022-12-28,Actual
+Revenue_Fin_Scm_v1,FY23,497434103.84,473836660.59,1,2023,"Max Smart Super Speciality Hospital, Saket",2023-01-28,Actual
+Revenue_Fin_Scm_v1,FY23,474975494.42,452443450.09,2,2023,"Max Smart Super Speciality Hospital, Saket",2023-02-28,Actual
+Revenue_Fin_Scm_v1,FY23,522538524.12,497750169.09,3,2023,"Max Smart Super Speciality Hospital, Saket",2023-03-28,Actual
+Revenue_Fin_Scm_v1,FY24,460381619.1,438541883.84,4,2023,"Max Smart Super Speciality Hospital, Saket",2023-04-28,Actual
+Revenue_Fin_Scm_v1,FY24,443765849.62,422714338.73,5,2023,"Max Smart Super Speciality Hospital, Saket",2023-05-28,Actual
+Revenue_Fin_Scm_v1,FY24,480124037.81,457347755.18,6,2023,"Max Smart Super Speciality Hospital, Saket",2023-06-28,Actual
+Revenue_Fin_Scm_v1,FY24,594668451.42,566458373.08,7,2023,"Max Smart Super Speciality Hospital, Saket",2023-07-28,Actual
+Revenue_Fin_Scm_v1,FY24,499518888.61,475822546.65,8,2023,"Max Smart Super Speciality Hospital, Saket",2023-08-28,Actual
+Revenue_Fin_Scm_v1,FY24,503015256.99,479153053.14,9,2023,"Max Smart Super Speciality Hospital, Saket",2023-09-28,Actual
+Revenue_Fin_Scm_v1,FY24,462572490.53,440628824.0,10,2023,"Max Smart Super Speciality Hospital, Saket",2023-10-28,Actual
+Revenue_Fin_Scm_v1,FY24,388634820.77,370198633.83,11,2023,"Max Smart Super Speciality Hospital, Saket",2023-11-28,Actual
+Revenue_Fin_Scm_v1,FY24,403056642.2,383936308.13,12,2023,"Max Smart Super Speciality Hospital, Saket",2023-12-28,Actual
+Revenue_Fin_Scm_v1,FY24,518081651.98,493504723.52,1,2024,"Max Smart Super Speciality Hospital, Saket",2024-01-28,Actual
+Revenue_Fin_Scm_v1,FY24,499243580.4,475560298.6,2,2024,"Max Smart Super Speciality Hospital, Saket",2024-02-28,Actual
+Revenue_Fin_Scm_v1,FY24,534017668.26,508684761.8,3,2024,"Max Smart Super Speciality Hospital, Saket",2024-03-28,Actual
+Revenue_Fin_Scm_v1,FY25,455019192.7,433433842.0,4,2024,"Max Smart Super Speciality Hospital, Saket",2024-04-28,Actual
+Revenue_Fin_Scm_v1,FY25,503720994.86,479825311.99,5,2024,"Max Smart Super Speciality Hospital, Saket",2024-05-28,Actual
+Revenue_Fin_Scm_v1,FY25,470369764.55,448056208.36,6,2024,"Max Smart Super Speciality Hospital, Saket",2024-06-28,Actual
+Revenue_Fin_Scm_v1,FY25,555081677.95,528749530.04,7,2024,"Max Smart Super Speciality Hospital, Saket",2024-07-28,Actual
+Revenue_Fin_Scm_v1,FY25,557969261.68,531500131.62,8,2024,"Max Smart Super Speciality Hospital, Saket",2024-08-28,Actual
+Revenue_Fin_Scm_v1,FY25,546094343.23,520188539.47,9,2024,"Max Smart Super Speciality Hospital, Saket",2024-09-28,Actual
+Revenue_Fin_Scm_v1,FY25,492115152.67,468770031.57,10,2024,"Max Smart Super Speciality Hospital, Saket",2024-10-28,Actual
+Revenue_Fin_Scm_v1,FY25,508398509.72,484280933.35,11,2024,"Max Smart Super Speciality Hospital, Saket",2024-11-28,Actual
+Revenue_Fin_Scm_v1,FY25,454012998.17,432475379.66,12,2024,"Max Smart Super Speciality Hospital, Saket",2024-12-28,Actual
+Revenue_Fin_Scm_v1,FY25,555907847.6,529536507.58,1,2025,"Max Smart Super Speciality Hospital, Saket",2025-01-28,Actual
+Revenue_Fin_Scm_v1,FY25,502899140.54,479042445.07,2,2025,"Max Smart Super Speciality Hospital, Saket",2025-02-28,Actual
+Revenue_Fin_Scm_v1,FY25,538280156.21,512745044.43,3,2025,"Max Smart Super Speciality Hospital, Saket",2025-03-28,Actual
+Revenue_Fin_Scm_v1,FY26,513389411.41,489035075.0,4,2025,"Max Smart Super Speciality Hospital, Saket",2025-04-28,Actual
+Revenue_Fin_Scm_v1,FY26,492744631.94,469369649.4,5,2025,"Max Smart Super Speciality Hospital, Saket",2025-05-28,Actual
+Revenue_Fin_Scm_v1,FY26,528245311.2,503186235.72,6,2025,"Max Smart Super Speciality Hospital, Saket",2025-06-28,Actual
+Revenue_Fin_Scm_v1,FY26,586797137.73,558960461.36,7,2025,"Max Smart Super Speciality Hospital, Saket",2025-07-28,Actual
+Revenue_Fin_Scm_v1,FY26,604056785.18,575401339.96,8,2025,"Max Smart Super Speciality Hospital, Saket",2025-08-28,Actual
+Revenue_Fin_Scm_v1,FY26,571810474.08,544684740.02,9,2025,"Max Smart Super Speciality Hospital, Saket",2025-09-28,Actual
+Revenue_Fin_Scm_v1,FY26,520238508.69,495559262.55,10,2025,"Max Smart Super Speciality Hospital, Saket",2025-10-28,Actual
+Revenue_Fin_Scm_v1,FY26,490336209.57,467075478.56,11,2025,"Max Smart Super Speciality Hospital, Saket",2025-11-28,Actual
+Revenue_Fin_Scm_v1,FY26,460920448.11,439055151.71,12,2025,"Max Smart Super Speciality Hospital, Saket",2025-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,319170794.37,301578703.34,4,2020,"Max Smart Super Speciality Hospital, Saket",2020-04-28,Budget
+Revenue_Fin_Scm_v1,FY21,319241791.59,301645787.33,5,2020,"Max Smart Super Speciality Hospital, Saket",2020-05-28,Budget
+Revenue_Fin_Scm_v1,FY21,335840955.64,317330036.83,6,2020,"Max Smart Super Speciality Hospital, Saket",2020-06-28,Budget
+Revenue_Fin_Scm_v1,FY21,336315071.6,317778020.41,7,2020,"Max Smart Super Speciality Hospital, Saket",2020-07-28,Budget
+Revenue_Fin_Scm_v1,FY21,386752241.62,365435188.94,8,2020,"Max Smart Super Speciality Hospital, Saket",2020-08-28,Budget
+Revenue_Fin_Scm_v1,FY21,370525646.8,350102973.35,9,2020,"Max Smart Super Speciality Hospital, Saket",2020-09-28,Budget
+Revenue_Fin_Scm_v1,FY21,319590853.08,301975609.21,10,2020,"Max Smart Super Speciality Hospital, Saket",2020-10-28,Budget
+Revenue_Fin_Scm_v1,FY21,302195760.82,285539301.57,11,2020,"Max Smart Super Speciality Hospital, Saket",2020-11-28,Budget
+Revenue_Fin_Scm_v1,FY21,276771470.33,261516349.92,12,2020,"Max Smart Super Speciality Hospital, Saket",2020-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,397374084.06,375471575.49,1,2021,"Max Smart Super Speciality Hospital, Saket",2021-01-28,Budget
+Revenue_Fin_Scm_v1,FY21,361386136.7,341467215.78,2,2021,"Max Smart Super Speciality Hospital, Saket",2021-02-28,Budget
+Revenue_Fin_Scm_v1,FY21,399769387.46,377734854.29,3,2021,"Max Smart Super Speciality Hospital, Saket",2021-03-28,Budget
+Revenue_Fin_Scm_v1,FY22,345478347.83,326436234.17,4,2021,"Max Smart Super Speciality Hospital, Saket",2021-04-28,Budget
+Revenue_Fin_Scm_v1,FY22,350641995.56,331315271.4,5,2021,"Max Smart Super Speciality Hospital, Saket",2021-05-28,Budget
+Revenue_Fin_Scm_v1,FY22,386642300.67,365331307.72,6,2021,"Max Smart Super Speciality Hospital, Saket",2021-06-28,Budget
+Revenue_Fin_Scm_v1,FY22,441640587.5,417298192.91,7,2021,"Max Smart Super Speciality Hospital, Saket",2021-07-28,Budget
+Revenue_Fin_Scm_v1,FY22,363232866.89,343212157.69,8,2021,"Max Smart Super Speciality Hospital, Saket",2021-08-28,Budget
+Revenue_Fin_Scm_v1,FY22,401578021.86,379443800.18,9,2021,"Max Smart Super Speciality Hospital, Saket",2021-09-28,Budget
+Revenue_Fin_Scm_v1,FY22,362156236.38,342194869.02,10,2021,"Max Smart Super Speciality Hospital, Saket",2021-10-28,Budget
+Revenue_Fin_Scm_v1,FY22,333105045.71,314744925.08,11,2021,"Max Smart Super Speciality Hospital, Saket",2021-11-28,Budget
+Revenue_Fin_Scm_v1,FY22,357093886.1,337411545.92,12,2021,"Max Smart Super Speciality Hospital, Saket",2021-12-28,Budget
+Revenue_Fin_Scm_v1,FY22,434413497.25,410469446.22,1,2022,"Max Smart Super Speciality Hospital, Saket",2022-01-28,Budget
+Revenue_Fin_Scm_v1,FY22,374225596.97,353598989.27,2,2022,"Max Smart Super Speciality Hospital, Saket",2022-02-28,Budget
+Revenue_Fin_Scm_v1,FY22,407150476.52,384709111.67,3,2022,"Max Smart Super Speciality Hospital, Saket",2022-03-28,Budget
+Revenue_Fin_Scm_v1,FY23,383615680.19,362471508.84,4,2022,"Max Smart Super Speciality Hospital, Saket",2022-04-28,Budget
+Revenue_Fin_Scm_v1,FY23,425556349.39,402100487.62,5,2022,"Max Smart Super Speciality Hospital, Saket",2022-05-28,Budget
+Revenue_Fin_Scm_v1,FY23,391109482.96,369552267.37,6,2022,"Max Smart Super Speciality Hospital, Saket",2022-06-28,Budget
+Revenue_Fin_Scm_v1,FY23,519642339.94,491000636.16,7,2022,"Max Smart Super Speciality Hospital, Saket",2022-07-28,Budget
+Revenue_Fin_Scm_v1,FY23,405786773.9,383420573.76,8,2022,"Max Smart Super Speciality Hospital, Saket",2022-08-28,Budget
+Revenue_Fin_Scm_v1,FY23,454936944.71,429861680.04,9,2022,"Max Smart Super Speciality Hospital, Saket",2022-09-28,Budget
+Revenue_Fin_Scm_v1,FY23,432089364.35,408273415.13,10,2022,"Max Smart Super Speciality Hospital, Saket",2022-10-28,Budget
+Revenue_Fin_Scm_v1,FY23,364680037.63,344579563.12,11,2022,"Max Smart Super Speciality Hospital, Saket",2022-11-28,Budget
+Revenue_Fin_Scm_v1,FY23,352370051.63,332948080.28,12,2022,"Max Smart Super Speciality Hospital, Saket",2022-12-28,Budget
+Revenue_Fin_Scm_v1,FY23,481617331.03,455071493.88,1,2023,"Max Smart Super Speciality Hospital, Saket",2023-01-28,Budget
+Revenue_Fin_Scm_v1,FY23,477446349.83,451130409.29,2,2023,"Max Smart Super Speciality Hospital, Saket",2023-02-28,Budget
+Revenue_Fin_Scm_v1,FY23,479153173.03,452743155.62,3,2023,"Max Smart Super Speciality Hospital, Saket",2023-03-28,Budget
+Revenue_Fin_Scm_v1,FY24,437362162.48,413255586.6,4,2023,"Max Smart Super Speciality Hospital, Saket",2023-04-28,Budget
+Revenue_Fin_Scm_v1,FY24,456454667.74,431295749.05,5,2023,"Max Smart Super Speciality Hospital, Saket",2023-05-28,Budget
+Revenue_Fin_Scm_v1,FY24,445733300.09,421165322.92,6,2023,"Max Smart Super Speciality Hospital, Saket",2023-06-28,Budget
+Revenue_Fin_Scm_v1,FY24,539329095.59,509602295.04,7,2023,"Max Smart Super Speciality Hospital, Saket",2023-07-28,Budget
+Revenue_Fin_Scm_v1,FY24,518299402.85,489731719.23,8,2023,"Max Smart Super Speciality Hospital, Saket",2023-08-28,Budget
+Revenue_Fin_Scm_v1,FY24,453773607.2,428762463.5,9,2023,"Max Smart Super Speciality Hospital, Saket",2023-09-28,Budget
+Revenue_Fin_Scm_v1,FY24,458646951.72,433367198.48,10,2023,"Max Smart Super Speciality Hospital, Saket",2023-10-28,Budget
+Revenue_Fin_Scm_v1,FY24,432085979.44,408270216.79,11,2023,"Max Smart Super Speciality Hospital, Saket",2023-11-28,Budget
+Revenue_Fin_Scm_v1,FY24,394072367.74,372351843.53,12,2023,"Max Smart Super Speciality Hospital, Saket",2023-12-28,Budget
+Revenue_Fin_Scm_v1,FY24,506087258.2,478192684.91,1,2024,"Max Smart Super Speciality Hospital, Saket",2024-01-28,Budget
+Revenue_Fin_Scm_v1,FY24,454994777.49,429916325.19,2,2024,"Max Smart Super Speciality Hospital, Saket",2024-02-28,Budget
+Revenue_Fin_Scm_v1,FY24,553095064.04,522609509.33,3,2024,"Max Smart Super Speciality Hospital, Saket",2024-03-28,Budget
+Revenue_Fin_Scm_v1,FY25,484132391.96,457447929.41,4,2024,"Max Smart Super Speciality Hospital, Saket",2024-04-28,Budget
+Revenue_Fin_Scm_v1,FY25,505056435.93,477218679.62,5,2024,"Max Smart Super Speciality Hospital, Saket",2024-05-28,Budget
+Revenue_Fin_Scm_v1,FY25,479706949.79,453266409.25,6,2024,"Max Smart Super Speciality Hospital, Saket",2024-06-28,Budget
+Revenue_Fin_Scm_v1,FY25,517264259.04,488753630.59,7,2024,"Max Smart Super Speciality Hospital, Saket",2024-07-28,Budget
+Revenue_Fin_Scm_v1,FY25,563009142.84,531977142.84,8,2024,"Max Smart Super Speciality Hospital, Saket",2024-08-28,Budget
+Revenue_Fin_Scm_v1,FY25,556388155.27,525721091.59,9,2024,"Max Smart Super Speciality Hospital, Saket",2024-09-28,Budget
+Revenue_Fin_Scm_v1,FY25,511243326.15,483064560.14,10,2024,"Max Smart Super Speciality Hospital, Saket",2024-10-28,Budget
+Revenue_Fin_Scm_v1,FY25,444340317.82,419849119.2,11,2024,"Max Smart Super Speciality Hospital, Saket",2024-11-28,Budget
+Revenue_Fin_Scm_v1,FY25,445782637.13,421211940.6,12,2024,"Max Smart Super Speciality Hospital, Saket",2024-12-28,Budget
+Revenue_Fin_Scm_v1,FY25,562067711.41,531087601.33,1,2025,"Max Smart Super Speciality Hospital, Saket",2025-01-28,Budget
+Revenue_Fin_Scm_v1,FY25,501332269.19,473699781.92,2,2025,"Max Smart Super Speciality Hospital, Saket",2025-02-28,Budget
+Revenue_Fin_Scm_v1,FY25,571364844.47,539872293.98,3,2025,"Max Smart Super Speciality Hospital, Saket",2025-03-28,Budget
+Revenue_Fin_Scm_v1,FY26,458895421.82,433601973.37,4,2025,"Max Smart Super Speciality Hospital, Saket",2025-04-28,Budget
+Revenue_Fin_Scm_v1,FY26,528285855.09,499167737.1,5,2025,"Max Smart Super Speciality Hospital, Saket",2025-05-28,Budget
+Revenue_Fin_Scm_v1,FY26,523432002.47,494581419.66,6,2025,"Max Smart Super Speciality Hospital, Saket",2025-06-28,Budget
+Revenue_Fin_Scm_v1,FY26,624709183.0,590276393.39,7,2025,"Max Smart Super Speciality Hospital, Saket",2025-07-28,Budget
+Revenue_Fin_Scm_v1,FY26,518989206.0,490383501.73,8,2025,"Max Smart Super Speciality Hospital, Saket",2025-08-28,Budget
+Revenue_Fin_Scm_v1,FY26,565915829.74,534723618.65,9,2025,"Max Smart Super Speciality Hospital, Saket",2025-09-28,Budget
+Revenue_Fin_Scm_v1,FY26,546280778.26,516170814.11,10,2025,"Max Smart Super Speciality Hospital, Saket",2025-10-28,Budget
+Revenue_Fin_Scm_v1,FY26,450428311.03,425601553.73,11,2025,"Max Smart Super Speciality Hospital, Saket",2025-11-28,Budget
+Revenue_Fin_Scm_v1,FY26,411906220.26,389202727.8,12,2025,"Max Smart Super Speciality Hospital, Saket",2025-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,116640916.4,113522175.32,4,2020,"Max Super Speciality Hospital, Bathinda",2020-04-28,Actual
+Revenue_Fin_Scm_v1,FY21,125935517.8,122568257.96,5,2020,"Max Super Speciality Hospital, Bathinda",2020-05-28,Actual
+Revenue_Fin_Scm_v1,FY21,125399365.65,122046441.43,6,2020,"Max Super Speciality Hospital, Bathinda",2020-06-28,Actual
+Revenue_Fin_Scm_v1,FY21,136867980.11,133208408.45,7,2020,"Max Super Speciality Hospital, Bathinda",2020-07-28,Actual
+Revenue_Fin_Scm_v1,FY21,135347518.21,131728600.61,8,2020,"Max Super Speciality Hospital, Bathinda",2020-08-28,Actual
+Revenue_Fin_Scm_v1,FY21,126272870.15,122896590.2,9,2020,"Max Super Speciality Hospital, Bathinda",2020-09-28,Actual
+Revenue_Fin_Scm_v1,FY21,115159770.37,112080632.13,10,2020,"Max Super Speciality Hospital, Bathinda",2020-10-28,Actual
+Revenue_Fin_Scm_v1,FY21,103580959.08,100811414.72,11,2020,"Max Super Speciality Hospital, Bathinda",2020-11-28,Actual
+Revenue_Fin_Scm_v1,FY21,97694902.6,95082739.43,12,2020,"Max Super Speciality Hospital, Bathinda",2020-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,140096963.59,136351055.47,1,2021,"Max Super Speciality Hospital, Bathinda",2021-01-28,Actual
+Revenue_Fin_Scm_v1,FY21,147938936.9,143983350.35,2,2021,"Max Super Speciality Hospital, Bathinda",2021-02-28,Actual
+Revenue_Fin_Scm_v1,FY21,138248088.89,134551615.93,3,2021,"Max Super Speciality Hospital, Bathinda",2021-03-28,Actual
+Revenue_Fin_Scm_v1,FY22,131584988.45,128066673.25,4,2021,"Max Super Speciality Hospital, Bathinda",2021-04-28,Actual
+Revenue_Fin_Scm_v1,FY22,135118377.24,131505586.41,5,2021,"Max Super Speciality Hospital, Bathinda",2021-05-28,Actual
+Revenue_Fin_Scm_v1,FY22,134005110.19,130422085.85,6,2021,"Max Super Speciality Hospital, Bathinda",2021-06-28,Actual
+Revenue_Fin_Scm_v1,FY22,165894671.38,161458984.98,7,2021,"Max Super Speciality Hospital, Bathinda",2021-07-28,Actual
+Revenue_Fin_Scm_v1,FY22,149087027.78,145100743.62,8,2021,"Max Super Speciality Hospital, Bathinda",2021-08-28,Actual
+Revenue_Fin_Scm_v1,FY22,148547954.07,144576083.64,9,2021,"Max Super Speciality Hospital, Bathinda",2021-09-28,Actual
+Revenue_Fin_Scm_v1,FY22,137876076.02,134189549.92,10,2021,"Max Super Speciality Hospital, Bathinda",2021-10-28,Actual
+Revenue_Fin_Scm_v1,FY22,116655421.53,113536292.61,11,2021,"Max Super Speciality Hospital, Bathinda",2021-11-28,Actual
+Revenue_Fin_Scm_v1,FY22,125253250.06,121904232.68,12,2021,"Max Super Speciality Hospital, Bathinda",2021-12-28,Actual
+Revenue_Fin_Scm_v1,FY22,159640535.1,155372071.59,1,2022,"Max Super Speciality Hospital, Bathinda",2022-01-28,Actual
+Revenue_Fin_Scm_v1,FY22,156766007.09,152574402.63,2,2022,"Max Super Speciality Hospital, Bathinda",2022-02-28,Actual
+Revenue_Fin_Scm_v1,FY22,158033437.28,153807944.31,3,2022,"Max Super Speciality Hospital, Bathinda",2022-03-28,Actual
+Revenue_Fin_Scm_v1,FY23,144996068.03,141119167.82,4,2022,"Max Super Speciality Hospital, Bathinda",2022-04-28,Actual
+Revenue_Fin_Scm_v1,FY23,136512788.26,132862713.71,5,2022,"Max Super Speciality Hospital, Bathinda",2022-05-28,Actual
+Revenue_Fin_Scm_v1,FY23,159282081.84,155023202.65,6,2022,"Max Super Speciality Hospital, Bathinda",2022-06-28,Actual
+Revenue_Fin_Scm_v1,FY23,166872436.95,162410607.09,7,2022,"Max Super Speciality Hospital, Bathinda",2022-07-28,Actual
+Revenue_Fin_Scm_v1,FY23,149397264.72,145402685.45,8,2022,"Max Super Speciality Hospital, Bathinda",2022-08-28,Actual
+Revenue_Fin_Scm_v1,FY23,156398655.37,152216873.15,9,2022,"Max Super Speciality Hospital, Bathinda",2022-09-28,Actual
+Revenue_Fin_Scm_v1,FY23,149471552.22,145474986.65,10,2022,"Max Super Speciality Hospital, Bathinda",2022-10-28,Actual
+Revenue_Fin_Scm_v1,FY23,134090081.9,130504785.59,11,2022,"Max Super Speciality Hospital, Bathinda",2022-11-28,Actual
+Revenue_Fin_Scm_v1,FY23,132620397.13,129074397.21,12,2022,"Max Super Speciality Hospital, Bathinda",2022-12-28,Actual
+Revenue_Fin_Scm_v1,FY23,176180846.36,171470128.54,1,2023,"Max Super Speciality Hospital, Bathinda",2023-01-28,Actual
+Revenue_Fin_Scm_v1,FY23,165442617.75,161019018.34,2,2023,"Max Super Speciality Hospital, Bathinda",2023-02-28,Actual
+Revenue_Fin_Scm_v1,FY23,194212584.44,189019734.59,3,2023,"Max Super Speciality Hospital, Bathinda",2023-03-28,Actual
+Revenue_Fin_Scm_v1,FY24,161303126.27,156990208.45,4,2023,"Max Super Speciality Hospital, Bathinda",2023-04-28,Actual
+Revenue_Fin_Scm_v1,FY24,168178545.37,163681792.82,5,2023,"Max Super Speciality Hospital, Bathinda",2023-05-28,Actual
+Revenue_Fin_Scm_v1,FY24,162762699.82,158410755.98,6,2023,"Max Super Speciality Hospital, Bathinda",2023-06-28,Actual
+Revenue_Fin_Scm_v1,FY24,173626996.67,168984563.6,7,2023,"Max Super Speciality Hospital, Bathinda",2023-07-28,Actual
+Revenue_Fin_Scm_v1,FY24,170811064.68,166243923.91,8,2023,"Max Super Speciality Hospital, Bathinda",2023-08-28,Actual
+Revenue_Fin_Scm_v1,FY24,185639520.87,180675897.32,9,2023,"Max Super Speciality Hospital, Bathinda",2023-09-28,Actual
+Revenue_Fin_Scm_v1,FY24,162857130.91,158502662.17,10,2023,"Max Super Speciality Hospital, Bathinda",2023-10-28,Actual
+Revenue_Fin_Scm_v1,FY24,154696975.4,150560692.63,11,2023,"Max Super Speciality Hospital, Bathinda",2023-11-28,Actual
+Revenue_Fin_Scm_v1,FY24,136574157.32,132922441.88,12,2023,"Max Super Speciality Hospital, Bathinda",2023-12-28,Actual
+Revenue_Fin_Scm_v1,FY24,178154565.2,173391074.16,1,2024,"Max Super Speciality Hospital, Bathinda",2024-01-28,Actual
+Revenue_Fin_Scm_v1,FY24,179445313.02,174647310.0,2,2024,"Max Super Speciality Hospital, Bathinda",2024-02-28,Actual
+Revenue_Fin_Scm_v1,FY24,188802838.08,183754633.85,3,2024,"Max Super Speciality Hospital, Bathinda",2024-03-28,Actual
+Revenue_Fin_Scm_v1,FY25,160721446.27,156424081.4,4,2024,"Max Super Speciality Hospital, Bathinda",2024-04-28,Actual
+Revenue_Fin_Scm_v1,FY25,171412036.53,166828826.99,5,2024,"Max Super Speciality Hospital, Bathinda",2024-05-28,Actual
+Revenue_Fin_Scm_v1,FY25,178954397.79,174169520.84,6,2024,"Max Super Speciality Hospital, Bathinda",2024-06-28,Actual
+Revenue_Fin_Scm_v1,FY25,215345511.77,209587610.38,7,2024,"Max Super Speciality Hospital, Bathinda",2024-07-28,Actual
+Revenue_Fin_Scm_v1,FY25,202046730.01,196644411.03,8,2024,"Max Super Speciality Hospital, Bathinda",2024-08-28,Actual
+Revenue_Fin_Scm_v1,FY25,200391403.28,195033344.37,9,2024,"Max Super Speciality Hospital, Bathinda",2024-09-28,Actual
+Revenue_Fin_Scm_v1,FY25,174800449.76,170126640.94,10,2024,"Max Super Speciality Hospital, Bathinda",2024-10-28,Actual
+Revenue_Fin_Scm_v1,FY25,160323551.44,156036825.47,11,2024,"Max Super Speciality Hospital, Bathinda",2024-11-28,Actual
+Revenue_Fin_Scm_v1,FY25,147241163.58,143304234.08,12,2024,"Max Super Speciality Hospital, Bathinda",2024-12-28,Actual
+Revenue_Fin_Scm_v1,FY25,194975249.84,189762007.86,1,2025,"Max Super Speciality Hospital, Bathinda",2025-01-28,Actual
+Revenue_Fin_Scm_v1,FY25,182356435.27,177480594.76,2,2025,"Max Super Speciality Hospital, Bathinda",2025-02-28,Actual
+Revenue_Fin_Scm_v1,FY25,200909053.87,195537154.04,3,2025,"Max Super Speciality Hospital, Bathinda",2025-03-28,Actual
+Revenue_Fin_Scm_v1,FY26,204896734.7,199418212.38,4,2025,"Max Super Speciality Hospital, Bathinda",2025-04-28,Actual
+Revenue_Fin_Scm_v1,FY26,177219359.95,172480874.39,5,2025,"Max Super Speciality Hospital, Bathinda",2025-05-28,Actual
+Revenue_Fin_Scm_v1,FY26,194278344.38,189083736.24,6,2025,"Max Super Speciality Hospital, Bathinda",2025-06-28,Actual
+Revenue_Fin_Scm_v1,FY26,210439936.22,204813199.96,7,2025,"Max Super Speciality Hospital, Bathinda",2025-07-28,Actual
+Revenue_Fin_Scm_v1,FY26,192388878.65,187244790.99,8,2025,"Max Super Speciality Hospital, Bathinda",2025-08-28,Actual
+Revenue_Fin_Scm_v1,FY26,202069780.28,196666844.98,9,2025,"Max Super Speciality Hospital, Bathinda",2025-09-28,Actual
+Revenue_Fin_Scm_v1,FY26,205661339.51,200162373.21,10,2025,"Max Super Speciality Hospital, Bathinda",2025-10-28,Actual
+Revenue_Fin_Scm_v1,FY26,172355068.53,167746644.23,11,2025,"Max Super Speciality Hospital, Bathinda",2025-11-28,Actual
+Revenue_Fin_Scm_v1,FY26,166335418.81,161887947.71,12,2025,"Max Super Speciality Hospital, Bathinda",2025-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,111421556.26,110236220.56,4,2020,"Max Super Speciality Hospital, Bathinda",2020-04-28,Budget
+Revenue_Fin_Scm_v1,FY21,118716087.88,117453150.77,5,2020,"Max Super Speciality Hospital, Bathinda",2020-05-28,Budget
+Revenue_Fin_Scm_v1,FY21,126405792.63,125061050.15,6,2020,"Max Super Speciality Hospital, Bathinda",2020-06-28,Budget
+Revenue_Fin_Scm_v1,FY21,140895604.77,139396715.36,7,2020,"Max Super Speciality Hospital, Bathinda",2020-07-28,Budget
+Revenue_Fin_Scm_v1,FY21,130218559.81,128833255.98,8,2020,"Max Super Speciality Hospital, Bathinda",2020-08-28,Budget
+Revenue_Fin_Scm_v1,FY21,134106403.74,132679739.87,9,2020,"Max Super Speciality Hospital, Bathinda",2020-09-28,Budget
+Revenue_Fin_Scm_v1,FY21,118298657.75,117040161.39,10,2020,"Max Super Speciality Hospital, Bathinda",2020-10-28,Budget
+Revenue_Fin_Scm_v1,FY21,111543706.46,110357071.29,11,2020,"Max Super Speciality Hospital, Bathinda",2020-11-28,Budget
+Revenue_Fin_Scm_v1,FY21,111219556.45,110036369.68,12,2020,"Max Super Speciality Hospital, Bathinda",2020-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,146471597.84,144913389.35,1,2021,"Max Super Speciality Hospital, Bathinda",2021-01-28,Budget
+Revenue_Fin_Scm_v1,FY21,128784896.23,127414844.14,2,2021,"Max Super Speciality Hospital, Bathinda",2021-02-28,Budget
+Revenue_Fin_Scm_v1,FY21,142153482.78,140641211.68,3,2021,"Max Super Speciality Hospital, Bathinda",2021-03-28,Budget
+Revenue_Fin_Scm_v1,FY22,114064750.48,112851295.69,4,2021,"Max Super Speciality Hospital, Bathinda",2021-04-28,Budget
+Revenue_Fin_Scm_v1,FY22,134146745.73,132719652.69,5,2021,"Max Super Speciality Hospital, Bathinda",2021-05-28,Budget
+Revenue_Fin_Scm_v1,FY22,146894476.59,145331769.39,6,2021,"Max Super Speciality Hospital, Bathinda",2021-06-28,Budget
+Revenue_Fin_Scm_v1,FY22,144792692.23,143252344.44,7,2021,"Max Super Speciality Hospital, Bathinda",2021-07-28,Budget
+Revenue_Fin_Scm_v1,FY22,143522586.33,141995750.3,8,2021,"Max Super Speciality Hospital, Bathinda",2021-08-28,Budget
+Revenue_Fin_Scm_v1,FY22,155891143.18,154232726.76,9,2021,"Max Super Speciality Hospital, Bathinda",2021-09-28,Budget
+Revenue_Fin_Scm_v1,FY22,135448168.31,134007230.35,10,2021,"Max Super Speciality Hospital, Bathinda",2021-10-28,Budget
+Revenue_Fin_Scm_v1,FY22,119232774.35,117964340.58,11,2021,"Max Super Speciality Hospital, Bathinda",2021-11-28,Budget
+Revenue_Fin_Scm_v1,FY22,115556396.2,114327072.83,12,2021,"Max Super Speciality Hospital, Bathinda",2021-12-28,Budget
+Revenue_Fin_Scm_v1,FY22,176687065.92,174807416.28,1,2022,"Max Super Speciality Hospital, Bathinda",2022-01-28,Budget
+Revenue_Fin_Scm_v1,FY22,157353728.5,155679752.66,2,2022,"Max Super Speciality Hospital, Bathinda",2022-02-28,Budget
+Revenue_Fin_Scm_v1,FY22,166866733.91,165091555.89,3,2022,"Max Super Speciality Hospital, Bathinda",2022-03-28,Budget
+Revenue_Fin_Scm_v1,FY23,146040161.3,144486542.56,4,2022,"Max Super Speciality Hospital, Bathinda",2022-04-28,Budget
+Revenue_Fin_Scm_v1,FY23,147519457.97,145950102.03,5,2022,"Max Super Speciality Hospital, Bathinda",2022-05-28,Budget
+Revenue_Fin_Scm_v1,FY23,142073332.84,140561914.41,6,2022,"Max Super Speciality Hospital, Bathinda",2022-06-28,Budget
+Revenue_Fin_Scm_v1,FY23,187307395.34,185314763.47,7,2022,"Max Super Speciality Hospital, Bathinda",2022-07-28,Budget
+Revenue_Fin_Scm_v1,FY23,153917753.64,152280330.72,8,2022,"Max Super Speciality Hospital, Bathinda",2022-08-28,Budget
+Revenue_Fin_Scm_v1,FY23,157154292.49,155482438.32,9,2022,"Max Super Speciality Hospital, Bathinda",2022-09-28,Budget
+Revenue_Fin_Scm_v1,FY23,172230807.3,170398564.67,10,2022,"Max Super Speciality Hospital, Bathinda",2022-10-28,Budget
+Revenue_Fin_Scm_v1,FY23,139435135.98,137951783.47,11,2022,"Max Super Speciality Hospital, Bathinda",2022-11-28,Budget
+Revenue_Fin_Scm_v1,FY23,131831756.21,130429290.72,12,2022,"Max Super Speciality Hospital, Bathinda",2022-12-28,Budget
+Revenue_Fin_Scm_v1,FY23,179902132.14,177988279.67,1,2023,"Max Super Speciality Hospital, Bathinda",2023-01-28,Budget
+Revenue_Fin_Scm_v1,FY23,183656019.62,181702232.17,2,2023,"Max Super Speciality Hospital, Bathinda",2023-02-28,Budget
+Revenue_Fin_Scm_v1,FY23,195193137.48,193116614.74,3,2023,"Max Super Speciality Hospital, Bathinda",2023-03-28,Budget
+Revenue_Fin_Scm_v1,FY24,161477605.04,159759758.18,4,2023,"Max Super Speciality Hospital, Bathinda",2023-04-28,Budget
+Revenue_Fin_Scm_v1,FY24,180094949.74,178179046.02,5,2023,"Max Super Speciality Hospital, Bathinda",2023-05-28,Budget
+Revenue_Fin_Scm_v1,FY24,170840755.21,169023300.37,6,2023,"Max Super Speciality Hospital, Bathinda",2023-06-28,Budget
+Revenue_Fin_Scm_v1,FY24,172016862.89,170186896.26,7,2023,"Max Super Speciality Hospital, Bathinda",2023-07-28,Budget
+Revenue_Fin_Scm_v1,FY24,191874482.48,189833264.59,8,2023,"Max Super Speciality Hospital, Bathinda",2023-08-28,Budget
+Revenue_Fin_Scm_v1,FY24,181140278.82,179213254.58,9,2023,"Max Super Speciality Hospital, Bathinda",2023-09-28,Budget
+Revenue_Fin_Scm_v1,FY24,166081231.19,164314409.59,10,2023,"Max Super Speciality Hospital, Bathinda",2023-10-28,Budget
+Revenue_Fin_Scm_v1,FY24,158537724.88,156851153.34,11,2023,"Max Super Speciality Hospital, Bathinda",2023-11-28,Budget
+Revenue_Fin_Scm_v1,FY24,148155786.31,146579660.93,12,2023,"Max Super Speciality Hospital, Bathinda",2023-12-28,Budget
+Revenue_Fin_Scm_v1,FY24,195433168.46,193354092.2,1,2024,"Max Super Speciality Hospital, Bathinda",2024-01-28,Budget
+Revenue_Fin_Scm_v1,FY24,172981165.83,171140940.66,2,2024,"Max Super Speciality Hospital, Bathinda",2024-02-28,Budget
+Revenue_Fin_Scm_v1,FY24,199414434.58,197293004.42,3,2024,"Max Super Speciality Hospital, Bathinda",2024-03-28,Budget
+Revenue_Fin_Scm_v1,FY25,175890111.42,174018940.02,4,2024,"Max Super Speciality Hospital, Bathinda",2024-04-28,Budget
+Revenue_Fin_Scm_v1,FY25,168031420.44,166243852.14,5,2024,"Max Super Speciality Hospital, Bathinda",2024-05-28,Budget
+Revenue_Fin_Scm_v1,FY25,169191167.51,167391261.47,6,2024,"Max Super Speciality Hospital, Bathinda",2024-06-28,Budget
+Revenue_Fin_Scm_v1,FY25,191570785.06,189532797.98,7,2024,"Max Super Speciality Hospital, Bathinda",2024-07-28,Budget
+Revenue_Fin_Scm_v1,FY25,186728033.19,184741564.75,8,2024,"Max Super Speciality Hospital, Bathinda",2024-08-28,Budget
+Revenue_Fin_Scm_v1,FY25,196227353.26,194139828.22,9,2024,"Max Super Speciality Hospital, Bathinda",2024-09-28,Budget
+Revenue_Fin_Scm_v1,FY25,183327214.77,181376925.25,10,2024,"Max Super Speciality Hospital, Bathinda",2024-10-28,Budget
+Revenue_Fin_Scm_v1,FY25,168864952.31,167068516.65,11,2024,"Max Super Speciality Hospital, Bathinda",2024-11-28,Budget
+Revenue_Fin_Scm_v1,FY25,160351096.63,158645233.9,12,2024,"Max Super Speciality Hospital, Bathinda",2024-12-28,Budget
+Revenue_Fin_Scm_v1,FY25,194747020.28,192675243.47,1,2025,"Max Super Speciality Hospital, Bathinda",2025-01-28,Budget
+Revenue_Fin_Scm_v1,FY25,181220702.47,179292822.66,2,2025,"Max Super Speciality Hospital, Bathinda",2025-02-28,Budget
+Revenue_Fin_Scm_v1,FY25,205740551.77,203551822.49,3,2025,"Max Super Speciality Hospital, Bathinda",2025-03-28,Budget
+Revenue_Fin_Scm_v1,FY26,185677234.5,183701944.77,4,2025,"Max Super Speciality Hospital, Bathinda",2025-04-28,Budget
+Revenue_Fin_Scm_v1,FY26,201096114.63,198956794.27,5,2025,"Max Super Speciality Hospital, Bathinda",2025-05-28,Budget
+Revenue_Fin_Scm_v1,FY26,182743775.23,180799692.51,6,2025,"Max Super Speciality Hospital, Bathinda",2025-06-28,Budget
+Revenue_Fin_Scm_v1,FY26,207479594.44,205272364.71,7,2025,"Max Super Speciality Hospital, Bathinda",2025-07-28,Budget
+Revenue_Fin_Scm_v1,FY26,210723336.69,208481599.07,8,2025,"Max Super Speciality Hospital, Bathinda",2025-08-28,Budget
+Revenue_Fin_Scm_v1,FY26,206096828.01,203904308.56,9,2025,"Max Super Speciality Hospital, Bathinda",2025-09-28,Budget
+Revenue_Fin_Scm_v1,FY26,194447237.24,192378649.61,10,2025,"Max Super Speciality Hospital, Bathinda",2025-10-28,Budget
+Revenue_Fin_Scm_v1,FY26,155701486.85,154045088.05,11,2025,"Max Super Speciality Hospital, Bathinda",2025-11-28,Budget
+Revenue_Fin_Scm_v1,FY26,162844831.23,161112439.41,12,2025,"Max Super Speciality Hospital, Bathinda",2025-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,230570075.31,227454263.48,4,2020,"Max Super Speciality Hospital, Dehradun",2020-04-28,Actual
+Revenue_Fin_Scm_v1,FY21,230523062.26,227407885.74,5,2020,"Max Super Speciality Hospital, Dehradun",2020-05-28,Actual
+Revenue_Fin_Scm_v1,FY21,268467969.55,264840024.02,6,2020,"Max Super Speciality Hospital, Dehradun",2020-06-28,Actual
+Revenue_Fin_Scm_v1,FY21,283376678.78,279547264.2,7,2020,"Max Super Speciality Hospital, Dehradun",2020-07-28,Actual
+Revenue_Fin_Scm_v1,FY21,273296845.75,269603645.13,8,2020,"Max Super Speciality Hospital, Dehradun",2020-08-28,Actual
+Revenue_Fin_Scm_v1,FY21,247800728.26,244452069.77,9,2020,"Max Super Speciality Hospital, Dehradun",2020-09-28,Actual
+Revenue_Fin_Scm_v1,FY21,239309322.7,236075412.93,10,2020,"Max Super Speciality Hospital, Dehradun",2020-10-28,Actual
+Revenue_Fin_Scm_v1,FY21,223215892.35,220199461.37,11,2020,"Max Super Speciality Hospital, Dehradun",2020-11-28,Actual
+Revenue_Fin_Scm_v1,FY21,231794582.55,228662223.32,12,2020,"Max Super Speciality Hospital, Dehradun",2020-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,265548345.13,261959853.98,1,2021,"Max Super Speciality Hospital, Dehradun",2021-01-28,Actual
+Revenue_Fin_Scm_v1,FY21,271729863.97,268057838.78,2,2021,"Max Super Speciality Hospital, Dehradun",2021-02-28,Actual
+Revenue_Fin_Scm_v1,FY21,286573113.15,282700503.52,3,2021,"Max Super Speciality Hospital, Dehradun",2021-03-28,Actual
+Revenue_Fin_Scm_v1,FY22,249093101.96,245726978.96,4,2021,"Max Super Speciality Hospital, Dehradun",2021-04-28,Actual
+Revenue_Fin_Scm_v1,FY22,241819777.2,238551942.37,5,2021,"Max Super Speciality Hospital, Dehradun",2021-05-28,Actual
+Revenue_Fin_Scm_v1,FY22,246957300.04,243620039.23,6,2021,"Max Super Speciality Hospital, Dehradun",2021-06-28,Actual
+Revenue_Fin_Scm_v1,FY22,331761279.21,327278018.68,7,2021,"Max Super Speciality Hospital, Dehradun",2021-07-28,Actual
+Revenue_Fin_Scm_v1,FY22,292710615.6,288755066.74,8,2021,"Max Super Speciality Hospital, Dehradun",2021-08-28,Actual
+Revenue_Fin_Scm_v1,FY22,289733123.72,285817811.24,9,2021,"Max Super Speciality Hospital, Dehradun",2021-09-28,Actual
+Revenue_Fin_Scm_v1,FY22,268086434.6,264463644.94,10,2021,"Max Super Speciality Hospital, Dehradun",2021-10-28,Actual
+Revenue_Fin_Scm_v1,FY22,237704144.75,234491926.58,11,2021,"Max Super Speciality Hospital, Dehradun",2021-11-28,Actual
+Revenue_Fin_Scm_v1,FY22,227979818.33,224899009.98,12,2021,"Max Super Speciality Hospital, Dehradun",2021-12-28,Actual
+Revenue_Fin_Scm_v1,FY22,328519671.13,324080216.11,1,2022,"Max Super Speciality Hospital, Dehradun",2022-01-28,Actual
+Revenue_Fin_Scm_v1,FY22,289710055.21,285795054.46,2,2022,"Max Super Speciality Hospital, Dehradun",2022-02-28,Actual
+Revenue_Fin_Scm_v1,FY22,317669988.45,313377150.77,3,2022,"Max Super Speciality Hospital, Dehradun",2022-03-28,Actual
+Revenue_Fin_Scm_v1,FY23,272145573.52,268467930.63,4,2022,"Max Super Speciality Hospital, Dehradun",2022-04-28,Actual
+Revenue_Fin_Scm_v1,FY23,264229198.54,260658533.69,5,2022,"Max Super Speciality Hospital, Dehradun",2022-05-28,Actual
+Revenue_Fin_Scm_v1,FY23,288798537.61,284895854.67,6,2022,"Max Super Speciality Hospital, Dehradun",2022-06-28,Actual
+Revenue_Fin_Scm_v1,FY23,339919523.16,335326016.09,7,2022,"Max Super Speciality Hospital, Dehradun",2022-07-28,Actual
+Revenue_Fin_Scm_v1,FY23,309966251.75,305777518.61,8,2022,"Max Super Speciality Hospital, Dehradun",2022-08-28,Actual
+Revenue_Fin_Scm_v1,FY23,305067377.92,300944845.79,9,2022,"Max Super Speciality Hospital, Dehradun",2022-09-28,Actual
+Revenue_Fin_Scm_v1,FY23,292763279.3,288807018.77,10,2022,"Max Super Speciality Hospital, Dehradun",2022-10-28,Actual
+Revenue_Fin_Scm_v1,FY23,265302560.31,261717390.58,11,2022,"Max Super Speciality Hospital, Dehradun",2022-11-28,Actual
+Revenue_Fin_Scm_v1,FY23,268385178.77,264758352.03,12,2022,"Max Super Speciality Hospital, Dehradun",2022-12-28,Actual
+Revenue_Fin_Scm_v1,FY23,377526812.38,372425098.7,1,2023,"Max Super Speciality Hospital, Dehradun",2023-01-28,Actual
+Revenue_Fin_Scm_v1,FY23,351704784.2,346952016.85,2,2023,"Max Super Speciality Hospital, Dehradun",2023-02-28,Actual
+Revenue_Fin_Scm_v1,FY23,371211714.73,366195340.21,3,2023,"Max Super Speciality Hospital, Dehradun",2023-03-28,Actual
+Revenue_Fin_Scm_v1,FY24,313839204.6,309598134.27,4,2023,"Max Super Speciality Hospital, Dehradun",2023-04-28,Actual
+Revenue_Fin_Scm_v1,FY24,349294962.23,344574760.04,5,2023,"Max Super Speciality Hospital, Dehradun",2023-05-28,Actual
+Revenue_Fin_Scm_v1,FY24,309147058.82,304969395.86,6,2023,"Max Super Speciality Hospital, Dehradun",2023-06-28,Actual
+Revenue_Fin_Scm_v1,FY24,404455085.82,398989476.55,7,2023,"Max Super Speciality Hospital, Dehradun",2023-07-28,Actual
+Revenue_Fin_Scm_v1,FY24,332444085.56,327951597.92,8,2023,"Max Super Speciality Hospital, Dehradun",2023-08-28,Actual
+Revenue_Fin_Scm_v1,FY24,326447037.63,322035591.18,9,2023,"Max Super Speciality Hospital, Dehradun",2023-09-28,Actual
+Revenue_Fin_Scm_v1,FY24,320970329.1,316632892.22,10,2023,"Max Super Speciality Hospital, Dehradun",2023-10-28,Actual
+Revenue_Fin_Scm_v1,FY24,297626771.22,293604787.82,11,2023,"Max Super Speciality Hospital, Dehradun",2023-11-28,Actual
+Revenue_Fin_Scm_v1,FY24,255117365.63,251669833.66,12,2023,"Max Super Speciality Hospital, Dehradun",2023-12-28,Actual
+Revenue_Fin_Scm_v1,FY24,379901808.2,374767999.98,1,2024,"Max Super Speciality Hospital, Dehradun",2024-01-28,Actual
+Revenue_Fin_Scm_v1,FY24,359064004.57,354211788.29,2,2024,"Max Super Speciality Hospital, Dehradun",2024-02-28,Actual
+Revenue_Fin_Scm_v1,FY24,421072609.22,415382438.82,3,2024,"Max Super Speciality Hospital, Dehradun",2024-03-28,Actual
+Revenue_Fin_Scm_v1,FY25,338723502.99,334146158.35,4,2024,"Max Super Speciality Hospital, Dehradun",2024-04-28,Actual
+Revenue_Fin_Scm_v1,FY25,365812133.3,360868726.1,5,2024,"Max Super Speciality Hospital, Dehradun",2024-05-28,Actual
+Revenue_Fin_Scm_v1,FY25,349008417.74,344292087.77,6,2024,"Max Super Speciality Hospital, Dehradun",2024-06-28,Actual
+Revenue_Fin_Scm_v1,FY25,414304575.73,408705865.24,7,2024,"Max Super Speciality Hospital, Dehradun",2024-07-28,Actual
+Revenue_Fin_Scm_v1,FY25,405246235.71,399769935.23,8,2024,"Max Super Speciality Hospital, Dehradun",2024-08-28,Actual
+Revenue_Fin_Scm_v1,FY25,404865816.1,399394656.43,9,2024,"Max Super Speciality Hospital, Dehradun",2024-09-28,Actual
+Revenue_Fin_Scm_v1,FY25,346762245.65,342076269.35,10,2024,"Max Super Speciality Hospital, Dehradun",2024-10-28,Actual
+Revenue_Fin_Scm_v1,FY25,294767513.34,290784168.56,11,2024,"Max Super Speciality Hospital, Dehradun",2024-11-28,Actual
+Revenue_Fin_Scm_v1,FY25,311400863.71,307192743.93,12,2024,"Max Super Speciality Hospital, Dehradun",2024-12-28,Actual
+Revenue_Fin_Scm_v1,FY25,398238033.84,392856438.78,1,2025,"Max Super Speciality Hospital, Dehradun",2025-01-28,Actual
+Revenue_Fin_Scm_v1,FY25,373786801.26,368735628.27,2,2025,"Max Super Speciality Hospital, Dehradun",2025-02-28,Actual
+Revenue_Fin_Scm_v1,FY25,423721702.51,417995733.56,3,2025,"Max Super Speciality Hospital, Dehradun",2025-03-28,Actual
+Revenue_Fin_Scm_v1,FY26,332978196.65,328478491.29,4,2025,"Max Super Speciality Hospital, Dehradun",2025-04-28,Actual
+Revenue_Fin_Scm_v1,FY26,358121031.79,353281558.38,5,2025,"Max Super Speciality Hospital, Dehradun",2025-05-28,Actual
+Revenue_Fin_Scm_v1,FY26,385319713.78,380112690.62,6,2025,"Max Super Speciality Hospital, Dehradun",2025-06-28,Actual
+Revenue_Fin_Scm_v1,FY26,431872887.89,426036767.78,7,2025,"Max Super Speciality Hospital, Dehradun",2025-07-28,Actual
+Revenue_Fin_Scm_v1,FY26,404114171.31,398653168.99,8,2025,"Max Super Speciality Hospital, Dehradun",2025-08-28,Actual
+Revenue_Fin_Scm_v1,FY26,416128965.36,410505600.96,9,2025,"Max Super Speciality Hospital, Dehradun",2025-09-28,Actual
+Revenue_Fin_Scm_v1,FY26,398511795.01,393126500.48,10,2025,"Max Super Speciality Hospital, Dehradun",2025-10-28,Actual
+Revenue_Fin_Scm_v1,FY26,335730483.49,331193585.06,11,2025,"Max Super Speciality Hospital, Dehradun",2025-11-28,Actual
+Revenue_Fin_Scm_v1,FY26,319145910.26,314833127.69,12,2025,"Max Super Speciality Hospital, Dehradun",2025-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,223746994.88,220731536.73,4,2020,"Max Super Speciality Hospital, Dehradun",2020-04-28,Budget
+Revenue_Fin_Scm_v1,FY21,237833215.11,234627915.71,5,2020,"Max Super Speciality Hospital, Dehradun",2020-05-28,Budget
+Revenue_Fin_Scm_v1,FY21,234969681.21,231802973.92,6,2020,"Max Super Speciality Hospital, Dehradun",2020-06-28,Budget
+Revenue_Fin_Scm_v1,FY21,280472872.38,276692914.53,7,2020,"Max Super Speciality Hospital, Dehradun",2020-07-28,Budget
+Revenue_Fin_Scm_v1,FY21,272378844.59,268707970.67,8,2020,"Max Super Speciality Hospital, Dehradun",2020-08-28,Budget
+Revenue_Fin_Scm_v1,FY21,247582612.19,244245919.3,9,2020,"Max Super Speciality Hospital, Dehradun",2020-09-28,Budget
+Revenue_Fin_Scm_v1,FY21,261050080.13,257531884.98,10,2020,"Max Super Speciality Hospital, Dehradun",2020-10-28,Budget
+Revenue_Fin_Scm_v1,FY21,215454134.2,212550439.67,11,2020,"Max Super Speciality Hospital, Dehradun",2020-11-28,Budget
+Revenue_Fin_Scm_v1,FY21,224562069.21,221535626.23,12,2020,"Max Super Speciality Hospital, Dehradun",2020-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,289253505.06,285355209.84,1,2021,"Max Super Speciality Hospital, Dehradun",2021-01-28,Budget
+Revenue_Fin_Scm_v1,FY21,267712457.75,264104473.14,2,2021,"Max Super Speciality Hospital, Dehradun",2021-02-28,Budget
+Revenue_Fin_Scm_v1,FY21,287233161.43,283362094.57,3,2021,"Max Super Speciality Hospital, Dehradun",2021-03-28,Budget
+Revenue_Fin_Scm_v1,FY22,251328703.33,247941524.04,4,2021,"Max Super Speciality Hospital, Dehradun",2021-04-28,Budget
+Revenue_Fin_Scm_v1,FY22,259390560.82,255894731.16,5,2021,"Max Super Speciality Hospital, Dehradun",2021-05-28,Budget
+Revenue_Fin_Scm_v1,FY22,262725534.15,259184758.76,6,2021,"Max Super Speciality Hospital, Dehradun",2021-06-28,Budget
+Revenue_Fin_Scm_v1,FY22,300760008.74,296706639.35,7,2021,"Max Super Speciality Hospital, Dehradun",2021-07-28,Budget
+Revenue_Fin_Scm_v1,FY22,301267512.04,297207302.99,8,2021,"Max Super Speciality Hospital, Dehradun",2021-08-28,Budget
+Revenue_Fin_Scm_v1,FY22,291499188.86,287570628.36,9,2021,"Max Super Speciality Hospital, Dehradun",2021-09-28,Budget
+Revenue_Fin_Scm_v1,FY22,261949641.52,258419322.9,10,2021,"Max Super Speciality Hospital, Dehradun",2021-10-28,Budget
+Revenue_Fin_Scm_v1,FY22,232485307.36,229352082.19,11,2021,"Max Super Speciality Hospital, Dehradun",2021-11-28,Budget
+Revenue_Fin_Scm_v1,FY22,249165527.17,245807501.2,12,2021,"Max Super Speciality Hospital, Dehradun",2021-12-28,Budget
+Revenue_Fin_Scm_v1,FY22,301782412.69,297715264.27,1,2022,"Max Super Speciality Hospital, Dehradun",2022-01-28,Budget
+Revenue_Fin_Scm_v1,FY22,289735072.16,285830286.82,2,2022,"Max Super Speciality Hospital, Dehradun",2022-02-28,Budget
+Revenue_Fin_Scm_v1,FY22,311959096.14,307754795.65,3,2022,"Max Super Speciality Hospital, Dehradun",2022-03-28,Budget
+Revenue_Fin_Scm_v1,FY23,278276012.73,274525662.15,4,2022,"Max Super Speciality Hospital, Dehradun",2022-04-28,Budget
+Revenue_Fin_Scm_v1,FY23,298823129.13,294795863.24,5,2022,"Max Super Speciality Hospital, Dehradun",2022-05-28,Budget
+Revenue_Fin_Scm_v1,FY23,314805881.62,310563214.75,6,2022,"Max Super Speciality Hospital, Dehradun",2022-06-28,Budget
+Revenue_Fin_Scm_v1,FY23,357531971.05,352713480.87,7,2022,"Max Super Speciality Hospital, Dehradun",2022-07-28,Budget
+Revenue_Fin_Scm_v1,FY23,322970717.28,318618012.19,8,2022,"Max Super Speciality Hospital, Dehradun",2022-08-28,Budget
+Revenue_Fin_Scm_v1,FY23,300425274.59,296376416.44,9,2022,"Max Super Speciality Hospital, Dehradun",2022-09-28,Budget
+Revenue_Fin_Scm_v1,FY23,292432534.37,288491395.09,10,2022,"Max Super Speciality Hospital, Dehradun",2022-10-28,Budget
+Revenue_Fin_Scm_v1,FY23,287289253.67,283417430.84,11,2022,"Max Super Speciality Hospital, Dehradun",2022-11-28,Budget
+Revenue_Fin_Scm_v1,FY23,250640773.75,247262865.74,12,2022,"Max Super Speciality Hospital, Dehradun",2022-12-28,Budget
+Revenue_Fin_Scm_v1,FY23,356462908.68,351658826.36,1,2023,"Max Super Speciality Hospital, Dehradun",2023-01-28,Budget
+Revenue_Fin_Scm_v1,FY23,332828744.13,328343181.54,2,2023,"Max Super Speciality Hospital, Dehradun",2023-02-28,Budget
+Revenue_Fin_Scm_v1,FY23,329297462.59,324859491.4,3,2023,"Max Super Speciality Hospital, Dehradun",2023-03-28,Budget
+Revenue_Fin_Scm_v1,FY24,287458275.53,283584174.78,4,2023,"Max Super Speciality Hospital, Dehradun",2023-04-28,Budget
+Revenue_Fin_Scm_v1,FY24,300451241.95,296402033.84,5,2023,"Max Super Speciality Hospital, Dehradun",2023-05-28,Budget
+Revenue_Fin_Scm_v1,FY24,316011006.97,311752098.52,6,2023,"Max Super Speciality Hospital, Dehradun",2023-06-28,Budget
+Revenue_Fin_Scm_v1,FY24,389213446.31,383967982.07,7,2023,"Max Super Speciality Hospital, Dehradun",2023-07-28,Budget
+Revenue_Fin_Scm_v1,FY24,362245310.33,357363298.07,8,2023,"Max Super Speciality Hospital, Dehradun",2023-08-28,Budget
+Revenue_Fin_Scm_v1,FY24,365572384.05,360645532.51,9,2023,"Max Super Speciality Hospital, Dehradun",2023-09-28,Budget
+Revenue_Fin_Scm_v1,FY24,299464087.19,295428183.05,10,2023,"Max Super Speciality Hospital, Dehradun",2023-10-28,Budget
+Revenue_Fin_Scm_v1,FY24,334887736.28,330374424.47,11,2023,"Max Super Speciality Hospital, Dehradun",2023-11-28,Budget
+Revenue_Fin_Scm_v1,FY24,270696740.68,267048536.63,12,2023,"Max Super Speciality Hospital, Dehradun",2023-12-28,Budget
+Revenue_Fin_Scm_v1,FY24,367293877.2,362343824.94,1,2024,"Max Super Speciality Hospital, Dehradun",2024-01-28,Budget
+Revenue_Fin_Scm_v1,FY24,341171663.22,336573662.37,2,2024,"Max Super Speciality Hospital, Dehradun",2024-02-28,Budget
+Revenue_Fin_Scm_v1,FY24,369674443.69,364692308.33,3,2024,"Max Super Speciality Hospital, Dehradun",2024-03-28,Budget
+Revenue_Fin_Scm_v1,FY25,324680242.65,320304498.14,4,2024,"Max Super Speciality Hospital, Dehradun",2024-04-28,Budget
+Revenue_Fin_Scm_v1,FY25,343712203.58,339079963.64,5,2024,"Max Super Speciality Hospital, Dehradun",2024-05-28,Budget
+Revenue_Fin_Scm_v1,FY25,358832586.46,353996567.77,6,2024,"Max Super Speciality Hospital, Dehradun",2024-06-28,Budget
+Revenue_Fin_Scm_v1,FY25,399648039.52,394261947.34,7,2024,"Max Super Speciality Hospital, Dehradun",2024-07-28,Budget
+Revenue_Fin_Scm_v1,FY25,382999865.41,377838142.16,8,2024,"Max Super Speciality Hospital, Dehradun",2024-08-28,Budget
+Revenue_Fin_Scm_v1,FY25,390299878.64,385039772.46,9,2024,"Max Super Speciality Hospital, Dehradun",2024-09-28,Budget
+Revenue_Fin_Scm_v1,FY25,380266948.43,375142056.94,10,2024,"Max Super Speciality Hospital, Dehradun",2024-10-28,Budget
+Revenue_Fin_Scm_v1,FY25,312447783.84,308236897.26,11,2024,"Max Super Speciality Hospital, Dehradun",2024-11-28,Budget
+Revenue_Fin_Scm_v1,FY25,326071956.51,321677455.75,12,2024,"Max Super Speciality Hospital, Dehradun",2024-12-28,Budget
+Revenue_Fin_Scm_v1,FY25,383858184.4,378684893.5,1,2025,"Max Super Speciality Hospital, Dehradun",2025-01-28,Budget
+Revenue_Fin_Scm_v1,FY25,360077390.78,355224595.75,2,2025,"Max Super Speciality Hospital, Dehradun",2025-02-28,Budget
+Revenue_Fin_Scm_v1,FY25,411445545.31,405900457.1,3,2025,"Max Super Speciality Hospital, Dehradun",2025-03-28,Budget
+Revenue_Fin_Scm_v1,FY26,381072915.66,375937162.08,4,2025,"Max Super Speciality Hospital, Dehradun",2025-04-28,Budget
+Revenue_Fin_Scm_v1,FY26,368123286.03,363162055.76,5,2025,"Max Super Speciality Hospital, Dehradun",2025-05-28,Budget
+Revenue_Fin_Scm_v1,FY26,403553147.65,398114425.99,6,2025,"Max Super Speciality Hospital, Dehradun",2025-06-28,Budget
+Revenue_Fin_Scm_v1,FY26,430789683.65,424983892.76,7,2025,"Max Super Speciality Hospital, Dehradun",2025-07-28,Budget
+Revenue_Fin_Scm_v1,FY26,413551611.04,407978139.19,8,2025,"Max Super Speciality Hospital, Dehradun",2025-08-28,Budget
+Revenue_Fin_Scm_v1,FY26,394951625.17,389628826.99,9,2025,"Max Super Speciality Hospital, Dehradun",2025-09-28,Budget
+Revenue_Fin_Scm_v1,FY26,373316422.48,368285203.84,10,2025,"Max Super Speciality Hospital, Dehradun",2025-10-28,Budget
+Revenue_Fin_Scm_v1,FY26,346851907.12,342177353.11,11,2025,"Max Super Speciality Hospital, Dehradun",2025-11-28,Budget
+Revenue_Fin_Scm_v1,FY26,329743132.99,325299155.46,12,2025,"Max Super Speciality Hospital, Dehradun",2025-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,286379562.79,282578064.17,4,2020,"Max Super Speciality Hospital, Mohali",2020-04-28,Actual
+Revenue_Fin_Scm_v1,FY21,279449150.79,275739648.79,5,2020,"Max Super Speciality Hospital, Mohali",2020-05-28,Actual
+Revenue_Fin_Scm_v1,FY21,301038124.76,297042043.46,6,2020,"Max Super Speciality Hospital, Mohali",2020-06-28,Actual
+Revenue_Fin_Scm_v1,FY21,328528807.39,324167805.52,7,2020,"Max Super Speciality Hospital, Mohali",2020-07-28,Actual
+Revenue_Fin_Scm_v1,FY21,330026319.11,325645438.76,8,2020,"Max Super Speciality Hospital, Mohali",2020-08-28,Actual
+Revenue_Fin_Scm_v1,FY21,320915879.47,316655934.17,9,2020,"Max Super Speciality Hospital, Mohali",2020-09-28,Actual
+Revenue_Fin_Scm_v1,FY21,292043222.12,288166542.18,10,2020,"Max Super Speciality Hospital, Mohali",2020-10-28,Actual
+Revenue_Fin_Scm_v1,FY21,266834342.51,263292293.71,11,2020,"Max Super Speciality Hospital, Mohali",2020-11-28,Actual
+Revenue_Fin_Scm_v1,FY21,253662195.05,250294997.77,12,2020,"Max Super Speciality Hospital, Mohali",2020-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,329506391.32,325132412.67,1,2021,"Max Super Speciality Hospital, Mohali",2021-01-28,Actual
+Revenue_Fin_Scm_v1,FY21,339725547.58,335215916.42,2,2021,"Max Super Speciality Hospital, Mohali",2021-02-28,Actual
+Revenue_Fin_Scm_v1,FY21,361606377.42,356806292.77,3,2021,"Max Super Speciality Hospital, Mohali",2021-03-28,Actual
+Revenue_Fin_Scm_v1,FY22,293266218.83,289373304.42,4,2021,"Max Super Speciality Hospital, Mohali",2021-04-28,Actual
+Revenue_Fin_Scm_v1,FY22,345742460.75,341152959.06,5,2021,"Max Super Speciality Hospital, Mohali",2021-05-28,Actual
+Revenue_Fin_Scm_v1,FY22,289693800.31,285848307.38,6,2021,"Max Super Speciality Hospital, Mohali",2021-06-28,Actual
+Revenue_Fin_Scm_v1,FY22,379538390.25,374500270.02,7,2021,"Max Super Speciality Hospital, Mohali",2021-07-28,Actual
+Revenue_Fin_Scm_v1,FY22,349931844.47,345286731.49,8,2021,"Max Super Speciality Hospital, Mohali",2021-08-28,Actual
+Revenue_Fin_Scm_v1,FY22,341347864.58,336816698.24,9,2021,"Max Super Speciality Hospital, Mohali",2021-09-28,Actual
+Revenue_Fin_Scm_v1,FY22,321140357.61,316877432.51,10,2021,"Max Super Speciality Hospital, Mohali",2021-10-28,Actual
+Revenue_Fin_Scm_v1,FY22,312699519.03,308548640.46,11,2021,"Max Super Speciality Hospital, Mohali",2021-11-28,Actual
+Revenue_Fin_Scm_v1,FY22,274583228.86,270938318.74,12,2021,"Max Super Speciality Hospital, Mohali",2021-12-28,Actual
+Revenue_Fin_Scm_v1,FY22,363242871.28,358421063.25,1,2022,"Max Super Speciality Hospital, Mohali",2022-01-28,Actual
+Revenue_Fin_Scm_v1,FY22,369637605.2,364730911.33,2,2022,"Max Super Speciality Hospital, Mohali",2022-02-28,Actual
+Revenue_Fin_Scm_v1,FY22,369726770.56,364818893.08,3,2022,"Max Super Speciality Hospital, Mohali",2022-03-28,Actual
+Revenue_Fin_Scm_v1,FY23,328479394.51,324119048.56,4,2022,"Max Super Speciality Hospital, Mohali",2022-04-28,Actual
+Revenue_Fin_Scm_v1,FY23,357876033.9,353125467.08,5,2022,"Max Super Speciality Hospital, Mohali",2022-05-28,Actual
+Revenue_Fin_Scm_v1,FY23,360411527.49,355627303.68,6,2022,"Max Super Speciality Hospital, Mohali",2022-06-28,Actual
+Revenue_Fin_Scm_v1,FY23,419282243.88,413716550.38,7,2022,"Max Super Speciality Hospital, Mohali",2022-07-28,Actual
+Revenue_Fin_Scm_v1,FY23,392211379.5,387005033.76,8,2022,"Max Super Speciality Hospital, Mohali",2022-08-28,Actual
+Revenue_Fin_Scm_v1,FY23,400630482.17,395312378.42,9,2022,"Max Super Speciality Hospital, Mohali",2022-09-28,Actual
+Revenue_Fin_Scm_v1,FY23,356606449.79,351872735.86,10,2022,"Max Super Speciality Hospital, Mohali",2022-10-28,Actual
+Revenue_Fin_Scm_v1,FY23,316420951.4,312220673.29,11,2022,"Max Super Speciality Hospital, Mohali",2022-11-28,Actual
+Revenue_Fin_Scm_v1,FY23,343386972.85,338828738.69,12,2022,"Max Super Speciality Hospital, Mohali",2022-12-28,Actual
+Revenue_Fin_Scm_v1,FY23,440740891.96,434890349.14,1,2023,"Max Super Speciality Hospital, Mohali",2023-01-28,Actual
+Revenue_Fin_Scm_v1,FY23,439713342.25,433876439.48,2,2023,"Max Super Speciality Hospital, Mohali",2023-02-28,Actual
+Revenue_Fin_Scm_v1,FY23,450893257.82,444907949.09,3,2023,"Max Super Speciality Hospital, Mohali",2023-03-28,Actual
+Revenue_Fin_Scm_v1,FY24,373020543.17,368068943.04,4,2023,"Max Super Speciality Hospital, Mohali",2023-04-28,Actual
+Revenue_Fin_Scm_v1,FY24,361775451.06,356973122.07,5,2023,"Max Super Speciality Hospital, Mohali",2023-05-28,Actual
+Revenue_Fin_Scm_v1,FY24,389022735.01,383858716.4,6,2023,"Max Super Speciality Hospital, Mohali",2023-06-28,Actual
+Revenue_Fin_Scm_v1,FY24,426567817.71,420905413.05,7,2023,"Max Super Speciality Hospital, Mohali",2023-07-28,Actual
+Revenue_Fin_Scm_v1,FY24,475426827.51,469115851.92,8,2023,"Max Super Speciality Hospital, Mohali",2023-08-28,Actual
+Revenue_Fin_Scm_v1,FY24,436722049.53,430924854.19,9,2023,"Max Super Speciality Hospital, Mohali",2023-09-28,Actual
+Revenue_Fin_Scm_v1,FY24,399970302.41,394660962.12,10,2023,"Max Super Speciality Hospital, Mohali",2023-10-28,Actual
+Revenue_Fin_Scm_v1,FY24,372327107.73,367384712.49,11,2023,"Max Super Speciality Hospital, Mohali",2023-11-28,Actual
+Revenue_Fin_Scm_v1,FY24,374486819.27,369515755.29,12,2023,"Max Super Speciality Hospital, Mohali",2023-12-28,Actual
+Revenue_Fin_Scm_v1,FY24,422295949.17,416690250.73,1,2024,"Max Super Speciality Hospital, Mohali",2024-01-28,Actual
+Revenue_Fin_Scm_v1,FY24,413921811.96,408427274.63,2,2024,"Max Super Speciality Hospital, Mohali",2024-02-28,Actual
+Revenue_Fin_Scm_v1,FY24,436023002.34,430235086.38,3,2024,"Max Super Speciality Hospital, Mohali",2024-03-28,Actual
+Revenue_Fin_Scm_v1,FY25,369679216.65,364771970.41,4,2024,"Max Super Speciality Hospital, Mohali",2024-04-28,Actual
+Revenue_Fin_Scm_v1,FY25,412135091.46,406664271.66,5,2024,"Max Super Speciality Hospital, Mohali",2024-05-28,Actual
+Revenue_Fin_Scm_v1,FY25,426161814.32,420504799.09,6,2024,"Max Super Speciality Hospital, Mohali",2024-06-28,Actual
+Revenue_Fin_Scm_v1,FY25,483262695.22,476847703.69,7,2024,"Max Super Speciality Hospital, Mohali",2024-07-28,Actual
+Revenue_Fin_Scm_v1,FY25,488838203.74,482349201.04,8,2024,"Max Super Speciality Hospital, Mohali",2024-08-28,Actual
+Revenue_Fin_Scm_v1,FY25,458204639.41,452122276.94,9,2024,"Max Super Speciality Hospital, Mohali",2024-09-28,Actual
+Revenue_Fin_Scm_v1,FY25,408090922.22,402673786.08,10,2024,"Max Super Speciality Hospital, Mohali",2024-10-28,Actual
+Revenue_Fin_Scm_v1,FY25,392001433.96,386797875.1,11,2024,"Max Super Speciality Hospital, Mohali",2024-11-28,Actual
+Revenue_Fin_Scm_v1,FY25,408743832.36,403318029.28,12,2024,"Max Super Speciality Hospital, Mohali",2024-12-28,Actual
+Revenue_Fin_Scm_v1,FY25,455328643.76,449284458.23,1,2025,"Max Super Speciality Hospital, Mohali",2025-01-28,Actual
+Revenue_Fin_Scm_v1,FY25,465262664.36,459086611.3,2,2025,"Max Super Speciality Hospital, Mohali",2025-02-28,Actual
+Revenue_Fin_Scm_v1,FY25,544876371.08,537643498.89,3,2025,"Max Super Speciality Hospital, Mohali",2025-03-28,Actual
+Revenue_Fin_Scm_v1,FY26,463398992.09,457247678.03,4,2025,"Max Super Speciality Hospital, Mohali",2025-04-28,Actual
+Revenue_Fin_Scm_v1,FY26,435323066.17,429544441.4,5,2025,"Max Super Speciality Hospital, Mohali",2025-05-28,Actual
+Revenue_Fin_Scm_v1,FY26,505226044.48,498519504.07,6,2025,"Max Super Speciality Hospital, Mohali",2025-06-28,Actual
+Revenue_Fin_Scm_v1,FY26,539287154.03,532128474.99,7,2025,"Max Super Speciality Hospital, Mohali",2025-07-28,Actual
+Revenue_Fin_Scm_v1,FY26,509361036.45,502599606.77,8,2025,"Max Super Speciality Hospital, Mohali",2025-08-28,Actual
+Revenue_Fin_Scm_v1,FY26,479988770.87,473617238.51,9,2025,"Max Super Speciality Hospital, Mohali",2025-09-28,Actual
+Revenue_Fin_Scm_v1,FY26,436503014.59,430708726.79,10,2025,"Max Super Speciality Hospital, Mohali",2025-10-28,Actual
+Revenue_Fin_Scm_v1,FY26,393643589.37,388418231.99,11,2025,"Max Super Speciality Hospital, Mohali",2025-11-28,Actual
+Revenue_Fin_Scm_v1,FY26,385451555.37,380334941.8,12,2025,"Max Super Speciality Hospital, Mohali",2025-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,250542266.02,248269773.81,4,2020,"Max Super Speciality Hospital, Mohali",2020-04-28,Budget
+Revenue_Fin_Scm_v1,FY21,284800116.9,282216895.88,5,2020,"Max Super Speciality Hospital, Mohali",2020-05-28,Budget
+Revenue_Fin_Scm_v1,FY21,315614014.69,312751302.54,6,2020,"Max Super Speciality Hospital, Mohali",2020-06-28,Budget
+Revenue_Fin_Scm_v1,FY21,336551235.01,333498616.1,7,2020,"Max Super Speciality Hospital, Mohali",2020-07-28,Budget
+Revenue_Fin_Scm_v1,FY21,312462162.45,309628038.52,8,2020,"Max Super Speciality Hospital, Mohali",2020-08-28,Budget
+Revenue_Fin_Scm_v1,FY21,312563321.27,309728279.8,9,2020,"Max Super Speciality Hospital, Mohali",2020-09-28,Budget
+Revenue_Fin_Scm_v1,FY21,258887985.42,256539795.07,10,2020,"Max Super Speciality Hospital, Mohali",2020-10-28,Budget
+Revenue_Fin_Scm_v1,FY21,247168727.23,244926834.01,11,2020,"Max Super Speciality Hospital, Mohali",2020-11-28,Budget
+Revenue_Fin_Scm_v1,FY21,279240843.96,276708047.19,12,2020,"Max Super Speciality Hospital, Mohali",2020-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,334872744.69,331835350.18,1,2021,"Max Super Speciality Hospital, Mohali",2021-01-28,Budget
+Revenue_Fin_Scm_v1,FY21,300570877.3,297844610.84,2,2021,"Max Super Speciality Hospital, Mohali",2021-02-28,Budget
+Revenue_Fin_Scm_v1,FY21,336977850.67,333921362.23,3,2021,"Max Super Speciality Hospital, Mohali",2021-03-28,Budget
+Revenue_Fin_Scm_v1,FY22,310101809.72,307289094.89,4,2021,"Max Super Speciality Hospital, Mohali",2021-04-28,Budget
+Revenue_Fin_Scm_v1,FY22,314694846.29,311840471.27,5,2021,"Max Super Speciality Hospital, Mohali",2021-05-28,Budget
+Revenue_Fin_Scm_v1,FY22,287149948.93,284545414.25,6,2021,"Max Super Speciality Hospital, Mohali",2021-06-28,Budget
+Revenue_Fin_Scm_v1,FY22,368825845.65,365480486.5,7,2021,"Max Super Speciality Hospital, Mohali",2021-07-28,Budget
+Revenue_Fin_Scm_v1,FY22,336398550.65,333347316.63,8,2021,"Max Super Speciality Hospital, Mohali",2021-08-28,Budget
+Revenue_Fin_Scm_v1,FY22,346831846.86,343685979.77,9,2021,"Max Super Speciality Hospital, Mohali",2021-09-28,Budget
+Revenue_Fin_Scm_v1,FY22,299578417.09,296861152.54,10,2021,"Max Super Speciality Hospital, Mohali",2021-10-28,Budget
+Revenue_Fin_Scm_v1,FY22,279428277.45,276893780.6,11,2021,"Max Super Speciality Hospital, Mohali",2021-11-28,Budget
+Revenue_Fin_Scm_v1,FY22,290058393.5,287427478.36,12,2021,"Max Super Speciality Hospital, Mohali",2021-12-28,Budget
+Revenue_Fin_Scm_v1,FY22,381646856.62,378185207.13,1,2022,"Max Super Speciality Hospital, Mohali",2022-01-28,Budget
+Revenue_Fin_Scm_v1,FY22,384980474.94,381488588.55,2,2022,"Max Super Speciality Hospital, Mohali",2022-02-28,Budget
+Revenue_Fin_Scm_v1,FY22,386436165.93,382931075.99,3,2022,"Max Super Speciality Hospital, Mohali",2022-03-28,Budget
+Revenue_Fin_Scm_v1,FY23,344334813.59,341211595.33,4,2022,"Max Super Speciality Hospital, Mohali",2022-04-28,Budget
+Revenue_Fin_Scm_v1,FY23,340996689.66,337903749.16,5,2022,"Max Super Speciality Hospital, Mohali",2022-05-28,Budget
+Revenue_Fin_Scm_v1,FY23,351650676.51,348461101.22,6,2022,"Max Super Speciality Hospital, Mohali",2022-06-28,Budget
+Revenue_Fin_Scm_v1,FY23,413376838.97,409627389.19,7,2022,"Max Super Speciality Hospital, Mohali",2022-07-28,Budget
+Revenue_Fin_Scm_v1,FY23,403868117.27,400204914.39,8,2022,"Max Super Speciality Hospital, Mohali",2022-08-28,Budget
+Revenue_Fin_Scm_v1,FY23,378618612.86,375184430.43,9,2022,"Max Super Speciality Hospital, Mohali",2022-09-28,Budget
+Revenue_Fin_Scm_v1,FY23,346922148.29,343775462.14,10,2022,"Max Super Speciality Hospital, Mohali",2022-10-28,Budget
+Revenue_Fin_Scm_v1,FY23,318484200.19,315595454.61,11,2022,"Max Super Speciality Hospital, Mohali",2022-11-28,Budget
+Revenue_Fin_Scm_v1,FY23,296434457.22,293745709.31,12,2022,"Max Super Speciality Hospital, Mohali",2022-12-28,Budget
+Revenue_Fin_Scm_v1,FY23,397686849.02,394079712.07,1,2023,"Max Super Speciality Hospital, Mohali",2023-01-28,Budget
+Revenue_Fin_Scm_v1,FY23,378437286.38,375004748.63,2,2023,"Max Super Speciality Hospital, Mohali",2023-02-28,Budget
+Revenue_Fin_Scm_v1,FY23,449171175.88,445097060.91,3,2023,"Max Super Speciality Hospital, Mohali",2023-03-28,Budget
+Revenue_Fin_Scm_v1,FY24,354608743.82,351392337.98,4,2023,"Max Super Speciality Hospital, Mohali",2023-04-28,Budget
+Revenue_Fin_Scm_v1,FY24,404355842.78,400688216.09,5,2023,"Max Super Speciality Hospital, Mohali",2023-05-28,Budget
+Revenue_Fin_Scm_v1,FY24,352896989.15,349696109.43,6,2023,"Max Super Speciality Hospital, Mohali",2023-06-28,Budget
+Revenue_Fin_Scm_v1,FY24,469527336.87,465268585.51,7,2023,"Max Super Speciality Hospital, Mohali",2023-07-28,Budget
+Revenue_Fin_Scm_v1,FY24,408266165.94,404563071.47,8,2023,"Max Super Speciality Hospital, Mohali",2023-08-28,Budget
+Revenue_Fin_Scm_v1,FY24,439713337.41,435725007.82,9,2023,"Max Super Speciality Hospital, Mohali",2023-09-28,Budget
+Revenue_Fin_Scm_v1,FY24,403920302.8,400256626.58,10,2023,"Max Super Speciality Hospital, Mohali",2023-10-28,Budget
+Revenue_Fin_Scm_v1,FY24,346115734.22,342976362.49,11,2023,"Max Super Speciality Hospital, Mohali",2023-11-28,Budget
+Revenue_Fin_Scm_v1,FY24,315494231.7,312632606.01,12,2023,"Max Super Speciality Hospital, Mohali",2023-12-28,Budget
+Revenue_Fin_Scm_v1,FY24,434776411.96,430832861.74,1,2024,"Max Super Speciality Hospital, Mohali",2024-01-28,Budget
+Revenue_Fin_Scm_v1,FY24,389225185.39,385694798.22,2,2024,"Max Super Speciality Hospital, Mohali",2024-02-28,Budget
+Revenue_Fin_Scm_v1,FY24,414265477.21,410507967.21,3,2024,"Max Super Speciality Hospital, Mohali",2024-03-28,Budget
+Revenue_Fin_Scm_v1,FY25,382273080.2,378805750.67,4,2024,"Max Super Speciality Hospital, Mohali",2024-04-28,Budget
+Revenue_Fin_Scm_v1,FY25,410103365.95,406383607.53,5,2024,"Max Super Speciality Hospital, Mohali",2024-05-28,Budget
+Revenue_Fin_Scm_v1,FY25,398506388.55,394891818.13,6,2024,"Max Super Speciality Hospital, Mohali",2024-06-28,Budget
+Revenue_Fin_Scm_v1,FY25,476006653.51,471689132.85,7,2024,"Max Super Speciality Hospital, Mohali",2024-07-28,Budget
+Revenue_Fin_Scm_v1,FY25,487583003.02,483160481.45,8,2024,"Max Super Speciality Hospital, Mohali",2024-08-28,Budget
+Revenue_Fin_Scm_v1,FY25,462782826.74,458585250.08,9,2024,"Max Super Speciality Hospital, Mohali",2024-09-28,Budget
+Revenue_Fin_Scm_v1,FY25,457360664.58,453212268.52,10,2024,"Max Super Speciality Hospital, Mohali",2024-10-28,Budget
+Revenue_Fin_Scm_v1,FY25,390533488.18,386991234.32,11,2024,"Max Super Speciality Hospital, Mohali",2024-11-28,Budget
+Revenue_Fin_Scm_v1,FY25,359383399.41,356123686.04,12,2024,"Max Super Speciality Hospital, Mohali",2024-12-28,Budget
+Revenue_Fin_Scm_v1,FY25,485597936.8,481193420.37,1,2025,"Max Super Speciality Hospital, Mohali",2025-01-28,Budget
+Revenue_Fin_Scm_v1,FY25,430847100.16,426939189.95,2,2025,"Max Super Speciality Hospital, Mohali",2025-02-28,Budget
+Revenue_Fin_Scm_v1,FY25,477706847.03,473373905.11,3,2025,"Max Super Speciality Hospital, Mohali",2025-03-28,Budget
+Revenue_Fin_Scm_v1,FY26,422188141.25,418358770.35,4,2025,"Max Super Speciality Hospital, Mohali",2025-04-28,Budget
+Revenue_Fin_Scm_v1,FY26,403734691.38,400072698.72,5,2025,"Max Super Speciality Hospital, Mohali",2025-05-28,Budget
+Revenue_Fin_Scm_v1,FY26,434265740.19,430326821.91,6,2025,"Max Super Speciality Hospital, Mohali",2025-06-28,Budget
+Revenue_Fin_Scm_v1,FY26,506131846.91,501541081.86,7,2025,"Max Super Speciality Hospital, Mohali",2025-07-28,Budget
+Revenue_Fin_Scm_v1,FY26,476355376.44,472034692.75,8,2025,"Max Super Speciality Hospital, Mohali",2025-08-28,Budget
+Revenue_Fin_Scm_v1,FY26,458844216.86,454682364.55,9,2025,"Max Super Speciality Hospital, Mohali",2025-09-28,Budget
+Revenue_Fin_Scm_v1,FY26,484896238.49,480498086.67,10,2025,"Max Super Speciality Hospital, Mohali",2025-10-28,Budget
+Revenue_Fin_Scm_v1,FY26,426380489.44,422513092.71,11,2025,"Max Super Speciality Hospital, Mohali",2025-11-28,Budget
+Revenue_Fin_Scm_v1,FY26,359553365.05,356292110.04,12,2025,"Max Super Speciality Hospital, Mohali",2025-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,470492582.34,444215071.1,4,2020,"Max Super Speciality Hospital, Patparganj",2020-04-28,Actual
+Revenue_Fin_Scm_v1,FY21,506406899.32,478123535.26,5,2020,"Max Super Speciality Hospital, Patparganj",2020-05-28,Actual
+Revenue_Fin_Scm_v1,FY21,476744594.67,450117901.88,6,2020,"Max Super Speciality Hospital, Patparganj",2020-06-28,Actual
+Revenue_Fin_Scm_v1,FY21,593044981.24,559922788.14,7,2020,"Max Super Speciality Hospital, Patparganj",2020-07-28,Actual
+Revenue_Fin_Scm_v1,FY21,529175461.21,499620448.75,8,2020,"Max Super Speciality Hospital, Patparganj",2020-08-28,Actual
+Revenue_Fin_Scm_v1,FY21,542346741.34,512056098.88,9,2020,"Max Super Speciality Hospital, Patparganj",2020-09-28,Actual
+Revenue_Fin_Scm_v1,FY21,487150612.35,459942732.41,10,2020,"Max Super Speciality Hospital, Patparganj",2020-10-28,Actual
+Revenue_Fin_Scm_v1,FY21,452715354.52,427430720.35,11,2020,"Max Super Speciality Hospital, Patparganj",2020-11-28,Actual
+Revenue_Fin_Scm_v1,FY21,458162958.64,432574069.99,12,2020,"Max Super Speciality Hospital, Patparganj",2020-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,522277903.95,493108127.4,1,2021,"Max Super Speciality Hospital, Patparganj",2021-01-28,Actual
+Revenue_Fin_Scm_v1,FY21,601243531.12,567663440.29,2,2021,"Max Super Speciality Hospital, Patparganj",2021-02-28,Actual
+Revenue_Fin_Scm_v1,FY21,606294795.04,572432585.74,3,2021,"Max Super Speciality Hospital, Patparganj",2021-03-28,Actual
+Revenue_Fin_Scm_v1,FY22,490702027.38,463295797.12,4,2021,"Max Super Speciality Hospital, Patparganj",2021-04-28,Actual
+Revenue_Fin_Scm_v1,FY22,492175389.66,464686870.56,5,2021,"Max Super Speciality Hospital, Patparganj",2021-05-28,Actual
+Revenue_Fin_Scm_v1,FY22,528812952.71,499278186.74,6,2021,"Max Super Speciality Hospital, Patparganj",2021-06-28,Actual
+Revenue_Fin_Scm_v1,FY22,628404645.83,593307577.84,7,2021,"Max Super Speciality Hospital, Patparganj",2021-07-28,Actual
+Revenue_Fin_Scm_v1,FY22,555276791.83,524263992.29,8,2021,"Max Super Speciality Hospital, Patparganj",2021-08-28,Actual
+Revenue_Fin_Scm_v1,FY22,589456211.7,556534455.2,9,2021,"Max Super Speciality Hospital, Patparganj",2021-09-28,Actual
+Revenue_Fin_Scm_v1,FY22,537037578.84,507043458.74,10,2021,"Max Super Speciality Hospital, Patparganj",2021-10-28,Actual
+Revenue_Fin_Scm_v1,FY22,516211278.16,487380329.11,11,2021,"Max Super Speciality Hospital, Patparganj",2021-11-28,Actual
+Revenue_Fin_Scm_v1,FY22,497247625.71,469475816.83,12,2021,"Max Super Speciality Hospital, Patparganj",2021-12-28,Actual
+Revenue_Fin_Scm_v1,FY22,708542311.77,668969469.89,1,2022,"Max Super Speciality Hospital, Patparganj",2022-01-28,Actual
+Revenue_Fin_Scm_v1,FY22,661739292.03,624780448.6,2,2022,"Max Super Speciality Hospital, Patparganj",2022-02-28,Actual
+Revenue_Fin_Scm_v1,FY22,665199902.52,628047780.3,3,2022,"Max Super Speciality Hospital, Patparganj",2022-03-28,Actual
+Revenue_Fin_Scm_v1,FY23,562557508.85,531138073.51,4,2022,"Max Super Speciality Hospital, Patparganj",2022-04-28,Actual
+Revenue_Fin_Scm_v1,FY23,558527259.79,527332918.15,5,2022,"Max Super Speciality Hospital, Patparganj",2022-05-28,Actual
+Revenue_Fin_Scm_v1,FY23,548214327.66,517595974.25,6,2022,"Max Super Speciality Hospital, Patparganj",2022-06-28,Actual
+Revenue_Fin_Scm_v1,FY23,680048606.05,642067167.95,7,2022,"Max Super Speciality Hospital, Patparganj",2022-07-28,Actual
+Revenue_Fin_Scm_v1,FY23,658318407.8,621550624.38,8,2022,"Max Super Speciality Hospital, Patparganj",2022-08-28,Actual
+Revenue_Fin_Scm_v1,FY23,659226574.11,622408068.64,9,2022,"Max Super Speciality Hospital, Patparganj",2022-09-28,Actual
+Revenue_Fin_Scm_v1,FY23,639810314.52,604076227.8,10,2022,"Max Super Speciality Hospital, Patparganj",2022-10-28,Actual
+Revenue_Fin_Scm_v1,FY23,565779272.55,534179898.29,11,2022,"Max Super Speciality Hospital, Patparganj",2022-11-28,Actual
+Revenue_Fin_Scm_v1,FY23,567903044.09,536185054.92,12,2022,"Max Super Speciality Hospital, Patparganj",2022-12-28,Actual
+Revenue_Fin_Scm_v1,FY23,688928491.94,650451102.77,1,2023,"Max Super Speciality Hospital, Patparganj",2023-01-28,Actual
+Revenue_Fin_Scm_v1,FY23,636485556.39,600937160.95,2,2023,"Max Super Speciality Hospital, Patparganj",2023-02-28,Actual
+Revenue_Fin_Scm_v1,FY23,646313796.98,610216483.85,3,2023,"Max Super Speciality Hospital, Patparganj",2023-03-28,Actual
+Revenue_Fin_Scm_v1,FY24,592418460.83,559331259.56,4,2023,"Max Super Speciality Hospital, Patparganj",2023-04-28,Actual
+Revenue_Fin_Scm_v1,FY24,645641783.32,609582002.87,5,2023,"Max Super Speciality Hospital, Patparganj",2023-05-28,Actual
+Revenue_Fin_Scm_v1,FY24,668304808.87,630979274.34,6,2023,"Max Super Speciality Hospital, Patparganj",2023-06-28,Actual
+Revenue_Fin_Scm_v1,FY24,748615347.07,706804383.53,7,2023,"Max Super Speciality Hospital, Patparganj",2023-07-28,Actual
+Revenue_Fin_Scm_v1,FY24,689384764.57,650881892.08,8,2023,"Max Super Speciality Hospital, Patparganj",2023-08-28,Actual
+Revenue_Fin_Scm_v1,FY24,712488774.81,672695518.77,9,2023,"Max Super Speciality Hospital, Patparganj",2023-09-28,Actual
+Revenue_Fin_Scm_v1,FY24,662265121.52,625276909.95,10,2023,"Max Super Speciality Hospital, Patparganj",2023-10-28,Actual
+Revenue_Fin_Scm_v1,FY24,583435195.56,550849719.21,11,2023,"Max Super Speciality Hospital, Patparganj",2023-11-28,Actual
+Revenue_Fin_Scm_v1,FY24,599438415.59,565959142.38,12,2023,"Max Super Speciality Hospital, Patparganj",2023-12-28,Actual
+Revenue_Fin_Scm_v1,FY24,761052274.76,718546695.58,1,2024,"Max Super Speciality Hospital, Patparganj",2024-01-28,Actual
+Revenue_Fin_Scm_v1,FY24,729813551.73,689052688.47,2,2024,"Max Super Speciality Hospital, Patparganj",2024-02-28,Actual
+Revenue_Fin_Scm_v1,FY24,786574556.99,742643531.2,3,2024,"Max Super Speciality Hospital, Patparganj",2024-03-28,Actual
+Revenue_Fin_Scm_v1,FY25,673134548.78,635539268.13,4,2024,"Max Super Speciality Hospital, Patparganj",2024-04-28,Actual
+Revenue_Fin_Scm_v1,FY25,717776545.19,677687961.55,5,2024,"Max Super Speciality Hospital, Patparganj",2024-05-28,Actual
+Revenue_Fin_Scm_v1,FY25,671866495.6,634342037.07,6,2024,"Max Super Speciality Hospital, Patparganj",2024-06-28,Actual
+Revenue_Fin_Scm_v1,FY25,771326007.67,728246629.58,7,2024,"Max Super Speciality Hospital, Patparganj",2024-07-28,Actual
+Revenue_Fin_Scm_v1,FY25,780157502.03,736584875.59,8,2024,"Max Super Speciality Hospital, Patparganj",2024-08-28,Actual
+Revenue_Fin_Scm_v1,FY25,763726673.0,721071725.84,9,2024,"Max Super Speciality Hospital, Patparganj",2024-09-28,Actual
+Revenue_Fin_Scm_v1,FY25,658324791.93,621556651.96,10,2024,"Max Super Speciality Hospital, Patparganj",2024-10-28,Actual
+Revenue_Fin_Scm_v1,FY25,661427431.74,624486006.03,11,2024,"Max Super Speciality Hospital, Patparganj",2024-11-28,Actual
+Revenue_Fin_Scm_v1,FY25,642990034.81,607078357.34,12,2024,"Max Super Speciality Hospital, Patparganj",2024-12-28,Actual
+Revenue_Fin_Scm_v1,FY25,779641787.66,736097964.41,1,2025,"Max Super Speciality Hospital, Patparganj",2025-01-28,Actual
+Revenue_Fin_Scm_v1,FY25,779950072.9,736389031.6,2,2025,"Max Super Speciality Hospital, Patparganj",2025-02-28,Actual
+Revenue_Fin_Scm_v1,FY25,875180450.95,826300691.73,3,2025,"Max Super Speciality Hospital, Patparganj",2025-03-28,Actual
+Revenue_Fin_Scm_v1,FY26,763675692.48,721023592.63,4,2025,"Max Super Speciality Hospital, Patparganj",2025-04-28,Actual
+Revenue_Fin_Scm_v1,FY26,759317654.63,716908955.84,5,2025,"Max Super Speciality Hospital, Patparganj",2025-05-28,Actual
+Revenue_Fin_Scm_v1,FY26,760611075.17,718130137.46,6,2025,"Max Super Speciality Hospital, Patparganj",2025-06-28,Actual
+Revenue_Fin_Scm_v1,FY26,870464592.79,821848219.25,7,2025,"Max Super Speciality Hospital, Patparganj",2025-07-28,Actual
+Revenue_Fin_Scm_v1,FY26,789558854.89,745461152.89,8,2025,"Max Super Speciality Hospital, Patparganj",2025-08-28,Actual
+Revenue_Fin_Scm_v1,FY26,801435586.97,756674556.85,9,2025,"Max Super Speciality Hospital, Patparganj",2025-09-28,Actual
+Revenue_Fin_Scm_v1,FY26,738088537.21,696865507.2,10,2025,"Max Super Speciality Hospital, Patparganj",2025-10-28,Actual
+Revenue_Fin_Scm_v1,FY26,669503673.23,632111180.84,11,2025,"Max Super Speciality Hospital, Patparganj",2025-11-28,Actual
+Revenue_Fin_Scm_v1,FY26,620837278.95,586162856.46,12,2025,"Max Super Speciality Hospital, Patparganj",2025-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,418194302.13,395351756.21,4,2020,"Max Super Speciality Hospital, Patparganj",2020-04-28,Budget
+Revenue_Fin_Scm_v1,FY21,498679652.94,471440848.36,5,2020,"Max Super Speciality Hospital, Patparganj",2020-05-28,Budget
+Revenue_Fin_Scm_v1,FY21,458194605.63,433167169.19,6,2020,"Max Super Speciality Hospital, Patparganj",2020-06-28,Budget
+Revenue_Fin_Scm_v1,FY21,550674627.74,520595761.52,7,2020,"Max Super Speciality Hospital, Patparganj",2020-07-28,Budget
+Revenue_Fin_Scm_v1,FY21,516206229.06,488010090.5,8,2020,"Max Super Speciality Hospital, Patparganj",2020-08-28,Budget
+Revenue_Fin_Scm_v1,FY21,502581752.87,475129808.39,9,2020,"Max Super Speciality Hospital, Patparganj",2020-09-28,Budget
+Revenue_Fin_Scm_v1,FY21,447815743.17,423355219.38,10,2020,"Max Super Speciality Hospital, Patparganj",2020-10-28,Budget
+Revenue_Fin_Scm_v1,FY21,406784545.93,384565221.99,11,2020,"Max Super Speciality Hospital, Patparganj",2020-11-28,Budget
+Revenue_Fin_Scm_v1,FY21,397403834.42,375696902.29,12,2020,"Max Super Speciality Hospital, Patparganj",2020-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,571813977.07,540580440.5,1,2021,"Max Super Speciality Hospital, Patparganj",2021-01-28,Budget
+Revenue_Fin_Scm_v1,FY21,573518230.27,542191604.25,2,2021,"Max Super Speciality Hospital, Patparganj",2021-02-28,Budget
+Revenue_Fin_Scm_v1,FY21,558509698.78,528002866.49,3,2021,"Max Super Speciality Hospital, Patparganj",2021-03-28,Budget
+Revenue_Fin_Scm_v1,FY22,488991768.54,462282134.13,4,2021,"Max Super Speciality Hospital, Patparganj",2021-04-28,Budget
+Revenue_Fin_Scm_v1,FY22,473461449.75,447600110.06,5,2021,"Max Super Speciality Hospital, Patparganj",2021-05-28,Budget
+Revenue_Fin_Scm_v1,FY22,522017720.59,493504147.61,6,2021,"Max Super Speciality Hospital, Patparganj",2021-06-28,Budget
+Revenue_Fin_Scm_v1,FY22,589491840.43,557292706.29,7,2021,"Max Super Speciality Hospital, Patparganj",2021-07-28,Budget
+Revenue_Fin_Scm_v1,FY22,578897080.94,547276652.15,8,2021,"Max Super Speciality Hospital, Patparganj",2021-08-28,Budget
+Revenue_Fin_Scm_v1,FY22,590756426.85,558488218.66,9,2021,"Max Super Speciality Hospital, Patparganj",2021-09-28,Budget
+Revenue_Fin_Scm_v1,FY22,495429675.86,468368391.05,10,2021,"Max Super Speciality Hospital, Patparganj",2021-10-28,Budget
+Revenue_Fin_Scm_v1,FY22,484682230.12,458207990.66,11,2021,"Max Super Speciality Hospital, Patparganj",2021-11-28,Budget
+Revenue_Fin_Scm_v1,FY22,486417732.07,459848696.28,12,2021,"Max Super Speciality Hospital, Patparganj",2021-12-28,Budget
+Revenue_Fin_Scm_v1,FY22,589192872.68,557010068.71,1,2022,"Max Super Speciality Hospital, Patparganj",2022-01-28,Budget
+Revenue_Fin_Scm_v1,FY22,608098644.06,574883171.9,2,2022,"Max Super Speciality Hospital, Patparganj",2022-02-28,Budget
+Revenue_Fin_Scm_v1,FY22,665857953.63,629487561.2,3,2022,"Max Super Speciality Hospital, Patparganj",2022-03-28,Budget
+Revenue_Fin_Scm_v1,FY23,533665654.94,504515850.26,4,2022,"Max Super Speciality Hospital, Patparganj",2022-04-28,Budget
+Revenue_Fin_Scm_v1,FY23,579568988.67,547911859.03,5,2022,"Max Super Speciality Hospital, Patparganj",2022-05-28,Budget
+Revenue_Fin_Scm_v1,FY23,597615163.59,564972318.52,6,2022,"Max Super Speciality Hospital, Patparganj",2022-06-28,Budget
+Revenue_Fin_Scm_v1,FY23,649390883.43,613919952.82,7,2022,"Max Super Speciality Hospital, Patparganj",2022-07-28,Budget
+Revenue_Fin_Scm_v1,FY23,660905451.68,624805574.07,8,2022,"Max Super Speciality Hospital, Patparganj",2022-08-28,Budget
+Revenue_Fin_Scm_v1,FY23,641104006.66,606085720.59,9,2022,"Max Super Speciality Hospital, Patparganj",2022-09-28,Budget
+Revenue_Fin_Scm_v1,FY23,585397622.24,553422121.86,10,2022,"Max Super Speciality Hospital, Patparganj",2022-10-28,Budget
+Revenue_Fin_Scm_v1,FY23,522683084.07,494133167.71,11,2022,"Max Super Speciality Hospital, Patparganj",2022-11-28,Budget
+Revenue_Fin_Scm_v1,FY23,563094819.48,532337539.42,12,2022,"Max Super Speciality Hospital, Patparganj",2022-12-28,Budget
+Revenue_Fin_Scm_v1,FY23,650507585.24,614975658.32,1,2023,"Max Super Speciality Hospital, Patparganj",2023-01-28,Budget
+Revenue_Fin_Scm_v1,FY23,657451074.06,621539880.94,2,2023,"Max Super Speciality Hospital, Patparganj",2023-02-28,Budget
+Revenue_Fin_Scm_v1,FY23,660370519.77,624299861.13,3,2023,"Max Super Speciality Hospital, Patparganj",2023-03-28,Budget
+Revenue_Fin_Scm_v1,FY24,618456128.84,584674911.72,4,2023,"Max Super Speciality Hospital, Patparganj",2023-04-28,Budget
+Revenue_Fin_Scm_v1,FY24,670117318.04,633514271.25,5,2023,"Max Super Speciality Hospital, Patparganj",2023-05-28,Budget
+Revenue_Fin_Scm_v1,FY24,615497385.21,581877780.14,6,2023,"Max Super Speciality Hospital, Patparganj",2023-06-28,Budget
+Revenue_Fin_Scm_v1,FY24,699641424.11,661425716.07,7,2023,"Max Super Speciality Hospital, Patparganj",2023-07-28,Budget
+Revenue_Fin_Scm_v1,FY24,672263373.66,635543105.35,8,2023,"Max Super Speciality Hospital, Patparganj",2023-08-28,Budget
+Revenue_Fin_Scm_v1,FY24,666042506.59,629662033.54,9,2023,"Max Super Speciality Hospital, Patparganj",2023-09-28,Budget
+Revenue_Fin_Scm_v1,FY24,620920377.18,587004558.26,10,2023,"Max Super Speciality Hospital, Patparganj",2023-10-28,Budget
+Revenue_Fin_Scm_v1,FY24,574010862.84,542657328.31,11,2023,"Max Super Speciality Hospital, Patparganj",2023-11-28,Budget
+Revenue_Fin_Scm_v1,FY24,537368885.07,508016803.11,12,2023,"Max Super Speciality Hospital, Patparganj",2023-12-28,Budget
+Revenue_Fin_Scm_v1,FY24,664127637.71,627851758.34,1,2024,"Max Super Speciality Hospital, Patparganj",2024-01-28,Budget
+Revenue_Fin_Scm_v1,FY24,736425358.03,696200443.52,2,2024,"Max Super Speciality Hospital, Patparganj",2024-02-28,Budget
+Revenue_Fin_Scm_v1,FY24,725421194.76,685797347.98,3,2024,"Max Super Speciality Hospital, Patparganj",2024-03-28,Budget
+Revenue_Fin_Scm_v1,FY25,631073703.73,596603291.34,4,2024,"Max Super Speciality Hospital, Patparganj",2024-04-28,Budget
+Revenue_Fin_Scm_v1,FY25,677076609.8,640093433.64,5,2024,"Max Super Speciality Hospital, Patparganj",2024-05-28,Budget
+Revenue_Fin_Scm_v1,FY25,701247743.57,662944295.4,6,2024,"Max Super Speciality Hospital, Patparganj",2024-06-28,Budget
+Revenue_Fin_Scm_v1,FY25,731254691.62,691312208.46,7,2024,"Max Super Speciality Hospital, Patparganj",2024-07-28,Budget
+Revenue_Fin_Scm_v1,FY25,762571881.16,720918795.21,8,2024,"Max Super Speciality Hospital, Patparganj",2024-08-28,Budget
+Revenue_Fin_Scm_v1,FY25,793654679.71,750303793.84,9,2024,"Max Super Speciality Hospital, Patparganj",2024-09-28,Budget
+Revenue_Fin_Scm_v1,FY25,663522543.77,627279715.75,10,2024,"Max Super Speciality Hospital, Patparganj",2024-10-28,Budget
+Revenue_Fin_Scm_v1,FY25,601324200.03,568478760.54,11,2024,"Max Super Speciality Hospital, Patparganj",2024-11-28,Budget
+Revenue_Fin_Scm_v1,FY25,549230532.48,519230545.41,12,2024,"Max Super Speciality Hospital, Patparganj",2024-12-28,Budget
+Revenue_Fin_Scm_v1,FY25,768353675.8,726384777.54,1,2025,"Max Super Speciality Hospital, Patparganj",2025-01-28,Budget
+Revenue_Fin_Scm_v1,FY25,776848651.96,734415742.4,2,2025,"Max Super Speciality Hospital, Patparganj",2025-02-28,Budget
+Revenue_Fin_Scm_v1,FY25,820642087.2,775817099.24,3,2025,"Max Super Speciality Hospital, Patparganj",2025-03-28,Budget
+Revenue_Fin_Scm_v1,FY26,677505824.63,640499203.95,4,2025,"Max Super Speciality Hospital, Patparganj",2025-04-28,Budget
+Revenue_Fin_Scm_v1,FY26,690294376.33,652589221.32,5,2025,"Max Super Speciality Hospital, Patparganj",2025-05-28,Budget
+Revenue_Fin_Scm_v1,FY26,714991341.27,675937192.38,6,2025,"Max Super Speciality Hospital, Patparganj",2025-06-28,Budget
+Revenue_Fin_Scm_v1,FY26,763301137.42,721608218.14,7,2025,"Max Super Speciality Hospital, Patparganj",2025-07-28,Budget
+Revenue_Fin_Scm_v1,FY26,742500878.36,701944107.7,8,2025,"Max Super Speciality Hospital, Patparganj",2025-08-28,Budget
+Revenue_Fin_Scm_v1,FY26,714812349.22,675767977.2,9,2025,"Max Super Speciality Hospital, Patparganj",2025-09-28,Budget
+Revenue_Fin_Scm_v1,FY26,718503869.51,679257859.83,10,2025,"Max Super Speciality Hospital, Patparganj",2025-10-28,Budget
+Revenue_Fin_Scm_v1,FY26,653957533.66,618237164.17,11,2025,"Max Super Speciality Hospital, Patparganj",2025-11-28,Budget
+Revenue_Fin_Scm_v1,FY26,631230875.99,596751878.57,12,2025,"Max Super Speciality Hospital, Patparganj",2025-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,800910123.54,770796366.19,4,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-04-28,Actual
+Revenue_Fin_Scm_v1,FY21,815738295.74,785067007.68,5,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-05-28,Actual
+Revenue_Fin_Scm_v1,FY21,908144210.07,873998513.09,6,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-06-28,Actual
+Revenue_Fin_Scm_v1,FY21,1049114039.34,1009667958.32,7,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-07-28,Actual
+Revenue_Fin_Scm_v1,FY21,1129390696.16,1086926259.29,8,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-08-28,Actual
+Revenue_Fin_Scm_v1,FY21,989859827.64,952641670.7,9,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-09-28,Actual
+Revenue_Fin_Scm_v1,FY21,877333444.79,844346214.76,10,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-10-28,Actual
+Revenue_Fin_Scm_v1,FY21,826691824.64,795608690.24,11,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-11-28,Actual
+Revenue_Fin_Scm_v1,FY21,764017920.31,735291288.46,12,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,969060095.64,932623996.6,1,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-01-28,Actual
+Revenue_Fin_Scm_v1,FY21,1087617611.71,1046723818.64,2,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-02-28,Actual
+Revenue_Fin_Scm_v1,FY21,1116052234.05,1074089315.63,3,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-03-28,Actual
+Revenue_Fin_Scm_v1,FY22,933240277.15,898150982.56,4,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-04-28,Actual
+Revenue_Fin_Scm_v1,FY22,987665820.69,950530157.15,5,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-05-28,Actual
+Revenue_Fin_Scm_v1,FY22,911252871.05,876990290.22,6,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-06-28,Actual
+Revenue_Fin_Scm_v1,FY22,1183904991.07,1139390848.24,7,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-07-28,Actual
+Revenue_Fin_Scm_v1,FY22,945648946.67,910093093.29,8,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-08-28,Actual
+Revenue_Fin_Scm_v1,FY22,1025168896.01,986623138.53,9,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-09-28,Actual
+Revenue_Fin_Scm_v1,FY22,1025281099.78,986731123.51,10,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-10-28,Actual
+Revenue_Fin_Scm_v1,FY22,907717964.1,873588293.72,11,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-11-28,Actual
+Revenue_Fin_Scm_v1,FY22,875388977.89,842474858.7,12,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-12-28,Actual
+Revenue_Fin_Scm_v1,FY22,1084937439.46,1044144419.32,1,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-01-28,Actual
+Revenue_Fin_Scm_v1,FY22,1102351565.41,1060903784.21,2,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-02-28,Actual
+Revenue_Fin_Scm_v1,FY22,1105570730.59,1064001910.64,3,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-03-28,Actual
+Revenue_Fin_Scm_v1,FY23,1053192472.51,1013593044.77,4,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-04-28,Actual
+Revenue_Fin_Scm_v1,FY23,1082712357.15,1042002998.81,5,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-05-28,Actual
+Revenue_Fin_Scm_v1,FY23,1129176571.0,1086720185.11,6,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-06-28,Actual
+Revenue_Fin_Scm_v1,FY23,1321669482.33,1271975474.32,7,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-07-28,Actual
+Revenue_Fin_Scm_v1,FY23,1190939808.45,1146161160.56,8,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-08-28,Actual
+Revenue_Fin_Scm_v1,FY23,1221033724.66,1175123562.92,9,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-09-28,Actual
+Revenue_Fin_Scm_v1,FY23,1069187016.19,1028986202.85,10,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-10-28,Actual
+Revenue_Fin_Scm_v1,FY23,979735108.51,942897635.16,11,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-11-28,Actual
+Revenue_Fin_Scm_v1,FY23,978368841.68,941582739.17,12,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-12-28,Actual
+Revenue_Fin_Scm_v1,FY23,1223408971.19,1177409501.55,1,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-01-28,Actual
+Revenue_Fin_Scm_v1,FY23,1259429658.01,1212075831.39,2,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-02-28,Actual
+Revenue_Fin_Scm_v1,FY23,1300688121.34,1251783000.36,3,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-03-28,Actual
+Revenue_Fin_Scm_v1,FY24,1187822607.81,1143161164.85,4,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-04-28,Actual
+Revenue_Fin_Scm_v1,FY24,1216598954.2,1170855537.26,5,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-05-28,Actual
+Revenue_Fin_Scm_v1,FY24,1157186174.89,1113676644.09,6,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-06-28,Actual
+Revenue_Fin_Scm_v1,FY24,1340166792.22,1289777296.05,7,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-07-28,Actual
+Revenue_Fin_Scm_v1,FY24,1289442541.61,1240960247.93,8,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-08-28,Actual
+Revenue_Fin_Scm_v1,FY24,1247318563.6,1200420107.13,9,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-09-28,Actual
+Revenue_Fin_Scm_v1,FY24,1215461476.86,1169760828.42,10,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-10-28,Actual
+Revenue_Fin_Scm_v1,FY24,1153122671.93,1109765926.49,11,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-11-28,Actual
+Revenue_Fin_Scm_v1,FY24,1073062214.17,1032715695.63,12,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-12-28,Actual
+Revenue_Fin_Scm_v1,FY24,1320475286.59,1270826179.64,1,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-01-28,Actual
+Revenue_Fin_Scm_v1,FY24,1402470394.26,1349738318.7,2,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-02-28,Actual
+Revenue_Fin_Scm_v1,FY24,1387489412.13,1335320612.83,3,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-03-28,Actual
+Revenue_Fin_Scm_v1,FY25,1256352115.78,1209114002.97,4,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-04-28,Actual
+Revenue_Fin_Scm_v1,FY25,1280866692.12,1232706845.42,5,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-05-28,Actual
+Revenue_Fin_Scm_v1,FY25,1206796123.53,1161421287.36,6,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-06-28,Actual
+Revenue_Fin_Scm_v1,FY25,1490966127.03,1434906663.1,7,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-07-28,Actual
+Revenue_Fin_Scm_v1,FY25,1465256464.33,1410163668.85,8,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-08-28,Actual
+Revenue_Fin_Scm_v1,FY25,1320506495.72,1270856215.33,9,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-09-28,Actual
+Revenue_Fin_Scm_v1,FY25,1263340454.58,1215839584.27,10,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-10-28,Actual
+Revenue_Fin_Scm_v1,FY25,1170952969.68,1126925815.36,11,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-11-28,Actual
+Revenue_Fin_Scm_v1,FY25,1201725700.2,1156541509.01,12,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-12-28,Actual
+Revenue_Fin_Scm_v1,FY25,1543712363.2,1485669671.31,1,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-01-28,Actual
+Revenue_Fin_Scm_v1,FY25,1467601076.82,1412420125.27,2,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-02-28,Actual
+Revenue_Fin_Scm_v1,FY25,1382715473.33,1330726171.37,3,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-03-28,Actual
+Revenue_Fin_Scm_v1,FY26,1461670972.13,1406712989.08,4,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-04-28,Actual
+Revenue_Fin_Scm_v1,FY26,1375223876.21,1323516253.96,5,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-05-28,Actual
+Revenue_Fin_Scm_v1,FY26,1257182756.64,1209913412.21,6,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-06-28,Actual
+Revenue_Fin_Scm_v1,FY26,1469713549.28,1414453169.98,7,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-07-28,Actual
+Revenue_Fin_Scm_v1,FY26,1536710544.98,1478931117.4,8,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-08-28,Actual
+Revenue_Fin_Scm_v1,FY26,1473017071.99,1417632482.15,9,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-09-28,Actual
+Revenue_Fin_Scm_v1,FY26,1374317944.62,1322644384.88,10,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-10-28,Actual
+Revenue_Fin_Scm_v1,FY26,1323507483.82,1273744368.02,11,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-11-28,Actual
+Revenue_Fin_Scm_v1,FY26,1228504101.99,1182313058.38,12,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,774132403.16,744003342.2,4,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-04-28,Budget
+Revenue_Fin_Scm_v1,FY21,804760673.46,773439567.02,5,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-05-28,Budget
+Revenue_Fin_Scm_v1,FY21,705394473.39,677940677.37,6,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-06-28,Budget
+Revenue_Fin_Scm_v1,FY21,1000637139.02,961692564.11,7,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-07-28,Budget
+Revenue_Fin_Scm_v1,FY21,939023921.46,902477319.28,8,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-08-28,Budget
+Revenue_Fin_Scm_v1,FY21,915158615.62,879540845.83,9,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-09-28,Budget
+Revenue_Fin_Scm_v1,FY21,782029928.27,751593497.38,10,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-10-28,Budget
+Revenue_Fin_Scm_v1,FY21,744997558.05,716002418.77,11,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-11-28,Budget
+Revenue_Fin_Scm_v1,FY21,671214711.54,645091184.24,12,2020,"Max Super Speciality Hospital, Saket (East Block)",2020-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,1027958487.12,987950571.41,1,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-01-28,Budget
+Revenue_Fin_Scm_v1,FY21,922678672.92,886768224.18,2,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-02-28,Budget
+Revenue_Fin_Scm_v1,FY21,1044660110.73,1004002171.55,3,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-03-28,Budget
+Revenue_Fin_Scm_v1,FY22,810810730.35,779254157.04,4,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-04-28,Budget
+Revenue_Fin_Scm_v1,FY22,852464299.63,819286578.67,5,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-05-28,Budget
+Revenue_Fin_Scm_v1,FY22,978902583.82,940803912.97,6,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-06-28,Budget
+Revenue_Fin_Scm_v1,FY22,1040272455.79,999785283.16,7,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-07-28,Budget
+Revenue_Fin_Scm_v1,FY22,964847420.05,927295773.04,8,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-08-28,Budget
+Revenue_Fin_Scm_v1,FY22,961496306.08,924075083.69,9,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-09-28,Budget
+Revenue_Fin_Scm_v1,FY22,855337776.39,822048220.36,10,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-10-28,Budget
+Revenue_Fin_Scm_v1,FY22,834451197.77,801974542.74,11,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-11-28,Budget
+Revenue_Fin_Scm_v1,FY22,767437609.0,737569107.94,12,2021,"Max Super Speciality Hospital, Saket (East Block)",2021-12-28,Budget
+Revenue_Fin_Scm_v1,FY22,1001291470.41,962321429.07,1,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-01-28,Budget
+Revenue_Fin_Scm_v1,FY22,1045819725.14,1005116654.03,2,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-02-28,Budget
+Revenue_Fin_Scm_v1,FY22,1013006614.26,973580622.12,3,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-03-28,Budget
+Revenue_Fin_Scm_v1,FY23,937812177.2,901312735.83,4,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-04-28,Budget
+Revenue_Fin_Scm_v1,FY23,1020104589.28,980402345.53,5,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-05-28,Budget
+Revenue_Fin_Scm_v1,FY23,974935188.76,936990928.04,6,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-06-28,Budget
+Revenue_Fin_Scm_v1,FY23,1167428024.18,1121991985.11,7,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-07-28,Budget
+Revenue_Fin_Scm_v1,FY23,1171368423.24,1125779024.72,8,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-08-28,Budget
+Revenue_Fin_Scm_v1,FY23,1086248653.84,1043972097.81,9,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-09-28,Budget
+Revenue_Fin_Scm_v1,FY23,965232796.66,927666150.88,10,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-10-28,Budget
+Revenue_Fin_Scm_v1,FY23,905157102.91,869928589.77,11,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-11-28,Budget
+Revenue_Fin_Scm_v1,FY23,929468820.94,893294101.14,12,2022,"Max Super Speciality Hospital, Saket (East Block)",2022-12-28,Budget
+Revenue_Fin_Scm_v1,FY23,1140865688.2,1096463449.34,1,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-01-28,Budget
+Revenue_Fin_Scm_v1,FY23,1095078771.7,1052458549.45,2,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-02-28,Budget
+Revenue_Fin_Scm_v1,FY23,1228347726.21,1180540705.89,3,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-03-28,Budget
+Revenue_Fin_Scm_v1,FY24,1054498569.75,1013457719.93,4,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-04-28,Budget
+Revenue_Fin_Scm_v1,FY24,1137960652.76,1093671477.23,5,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-05-28,Budget
+Revenue_Fin_Scm_v1,FY24,1103762397.72,1060804210.68,6,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-06-28,Budget
+Revenue_Fin_Scm_v1,FY24,1232640668.71,1184666568.02,7,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-07-28,Budget
+Revenue_Fin_Scm_v1,FY24,1224419744.81,1176765600.65,8,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-08-28,Budget
+Revenue_Fin_Scm_v1,FY24,1224672147.81,1177008180.18,9,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-09-28,Budget
+Revenue_Fin_Scm_v1,FY24,1234000406.63,1185973385.24,10,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-10-28,Budget
+Revenue_Fin_Scm_v1,FY24,973963657.45,936057208.51,11,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-11-28,Budget
+Revenue_Fin_Scm_v1,FY24,950600257.15,913603106.55,12,2023,"Max Super Speciality Hospital, Saket (East Block)",2023-12-28,Budget
+Revenue_Fin_Scm_v1,FY24,1235866339.51,1187766696.43,1,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-01-28,Budget
+Revenue_Fin_Scm_v1,FY24,1266563081.66,1217268728.21,2,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-02-28,Budget
+Revenue_Fin_Scm_v1,FY24,1304670931.3,1253893428.81,3,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-03-28,Budget
+Revenue_Fin_Scm_v1,FY25,1168706390.1,1123220597.32,4,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-04-28,Budget
+Revenue_Fin_Scm_v1,FY25,1223722048.85,1176095058.87,5,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-05-28,Budget
+Revenue_Fin_Scm_v1,FY25,1122082593.12,1078411388.15,6,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-06-28,Budget
+Revenue_Fin_Scm_v1,FY25,1441944313.18,1385824161.2,7,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-07-28,Budget
+Revenue_Fin_Scm_v1,FY25,1146951192.09,1102312106.78,8,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-08-28,Budget
+Revenue_Fin_Scm_v1,FY25,1359047924.6,1306154081.62,9,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-09-28,Budget
+Revenue_Fin_Scm_v1,FY25,1154928142.21,1109978595.77,10,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-10-28,Budget
+Revenue_Fin_Scm_v1,FY25,1069517016.19,1027891651.78,11,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-11-28,Budget
+Revenue_Fin_Scm_v1,FY25,1131617354.29,1087575058.53,12,2024,"Max Super Speciality Hospital, Saket (East Block)",2024-12-28,Budget
+Revenue_Fin_Scm_v1,FY25,1438603457.88,1382613331.25,1,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-01-28,Budget
+Revenue_Fin_Scm_v1,FY25,1192388119.16,1145980638.75,2,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-02-28,Budget
+Revenue_Fin_Scm_v1,FY25,1308920055.79,1257977178.32,3,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-03-28,Budget
+Revenue_Fin_Scm_v1,FY26,1104633390.8,1061641304.9,4,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-04-28,Budget
+Revenue_Fin_Scm_v1,FY26,1176129284.19,1130354594.02,5,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-05-28,Budget
+Revenue_Fin_Scm_v1,FY26,1320948045.3,1269537041.16,6,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-06-28,Budget
+Revenue_Fin_Scm_v1,FY26,1348745770.14,1296252884.72,7,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-07-28,Budget
+Revenue_Fin_Scm_v1,FY26,1307878625.37,1256976280.14,8,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-08-28,Budget
+Revenue_Fin_Scm_v1,FY26,1487899659.73,1429990935.88,9,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-09-28,Budget
+Revenue_Fin_Scm_v1,FY26,1321552770.6,1270118230.68,10,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-10-28,Budget
+Revenue_Fin_Scm_v1,FY26,1165500283.49,1120139271.67,11,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-11-28,Budget
+Revenue_Fin_Scm_v1,FY26,1082044631.51,1039931695.1,12,2025,"Max Super Speciality Hospital, Saket (East Block)",2025-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,448080743.45,422810715.27,4,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-04-28,Actual
+Revenue_Fin_Scm_v1,FY21,433699284.86,409240315.57,5,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-05-28,Actual
+Revenue_Fin_Scm_v1,FY21,455516518.63,429827141.37,6,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-06-28,Actual
+Revenue_Fin_Scm_v1,FY21,518102261.19,488883289.1,7,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-07-28,Actual
+Revenue_Fin_Scm_v1,FY21,532369815.97,502346208.74,8,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-08-28,Actual
+Revenue_Fin_Scm_v1,FY21,540201067.87,509735808.2,9,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-09-28,Actual
+Revenue_Fin_Scm_v1,FY21,441419954.4,416525569.08,10,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-10-28,Actual
+Revenue_Fin_Scm_v1,FY21,423285135.92,399413484.52,11,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-11-28,Actual
+Revenue_Fin_Scm_v1,FY21,398528128.86,376052677.3,12,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,499348333.65,471187010.85,1,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-01-28,Actual
+Revenue_Fin_Scm_v1,FY21,550384171.49,519344624.0,2,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-02-28,Actual
+Revenue_Fin_Scm_v1,FY21,586183226.95,553124750.6,3,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-03-28,Actual
+Revenue_Fin_Scm_v1,FY22,465358171.05,439113762.51,4,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-04-28,Actual
+Revenue_Fin_Scm_v1,FY22,542465941.72,511872951.88,5,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-05-28,Actual
+Revenue_Fin_Scm_v1,FY22,490782006.48,463103791.53,6,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-06-28,Actual
+Revenue_Fin_Scm_v1,FY22,575614842.99,543152382.79,7,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-07-28,Actual
+Revenue_Fin_Scm_v1,FY22,601846618.34,567904787.04,8,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-08-28,Actual
+Revenue_Fin_Scm_v1,FY22,568265611.07,536217619.25,9,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-09-28,Actual
+Revenue_Fin_Scm_v1,FY22,543106827.53,512477694.21,10,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-10-28,Actual
+Revenue_Fin_Scm_v1,FY22,481307892.36,454163980.96,11,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-11-28,Actual
+Revenue_Fin_Scm_v1,FY22,464383415.68,438193979.59,12,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-12-28,Actual
+Revenue_Fin_Scm_v1,FY22,622888541.98,587760027.23,1,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-01-28,Actual
+Revenue_Fin_Scm_v1,FY22,593777153.34,560290408.79,2,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-02-28,Actual
+Revenue_Fin_Scm_v1,FY22,634161875.62,598397588.27,3,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-03-28,Actual
+Revenue_Fin_Scm_v1,FY23,539066690.38,508665405.22,4,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-04-28,Actual
+Revenue_Fin_Scm_v1,FY23,596936755.21,563271821.28,5,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-05-28,Actual
+Revenue_Fin_Scm_v1,FY23,542601683.42,512001038.27,6,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-06-28,Actual
+Revenue_Fin_Scm_v1,FY23,635354833.28,599523267.72,7,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-07-28,Actual
+Revenue_Fin_Scm_v1,FY23,677317637.62,639119531.51,8,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-08-28,Actual
+Revenue_Fin_Scm_v1,FY23,633880785.99,598132351.02,9,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-09-28,Actual
+Revenue_Fin_Scm_v1,FY23,579371457.21,546697138.44,10,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-10-28,Actual
+Revenue_Fin_Scm_v1,FY23,499245673.69,471090140.51,11,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-11-28,Actual
+Revenue_Fin_Scm_v1,FY23,509099006.95,480387783.73,12,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-12-28,Actual
+Revenue_Fin_Scm_v1,FY23,754704024.52,712141624.24,1,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-01-28,Actual
+Revenue_Fin_Scm_v1,FY23,664747985.14,627258759.01,2,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-02-28,Actual
+Revenue_Fin_Scm_v1,FY23,666522197.42,628932912.56,3,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-03-28,Actual
+Revenue_Fin_Scm_v1,FY24,619311938.0,584385129.94,4,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-04-28,Actual
+Revenue_Fin_Scm_v1,FY24,585775085.86,552739627.09,5,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-05-28,Actual
+Revenue_Fin_Scm_v1,FY24,622763202.03,587641755.97,6,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-06-28,Actual
+Revenue_Fin_Scm_v1,FY24,761971824.78,718999548.55,7,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-07-28,Actual
+Revenue_Fin_Scm_v1,FY24,670551810.06,632735270.56,8,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-08-28,Actual
+Revenue_Fin_Scm_v1,FY24,691299462.45,652312835.27,9,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-09-28,Actual
+Revenue_Fin_Scm_v1,FY24,575688851.16,543222217.19,10,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-10-28,Actual
+Revenue_Fin_Scm_v1,FY24,571794504.36,539547496.55,11,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-11-28,Actual
+Revenue_Fin_Scm_v1,FY24,550608781.52,519556566.88,12,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-12-28,Actual
+Revenue_Fin_Scm_v1,FY24,727814320.42,686768395.89,1,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-01-28,Actual
+Revenue_Fin_Scm_v1,FY24,690192710.17,651268499.56,2,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-02-28,Actual
+Revenue_Fin_Scm_v1,FY24,717742115.91,677264224.92,3,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-03-28,Actual
+Revenue_Fin_Scm_v1,FY25,629860097.58,594338413.95,4,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-04-28,Actual
+Revenue_Fin_Scm_v1,FY25,695809515.04,656568538.27,5,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-05-28,Actual
+Revenue_Fin_Scm_v1,FY25,664323761.98,626858460.41,6,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-06-28,Actual
+Revenue_Fin_Scm_v1,FY25,818520898.89,772359472.68,7,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-07-28,Actual
+Revenue_Fin_Scm_v1,FY25,743191225.94,701278103.16,8,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-08-28,Actual
+Revenue_Fin_Scm_v1,FY25,723195075.84,682409658.91,9,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-09-28,Actual
+Revenue_Fin_Scm_v1,FY25,745122555.92,703100513.56,10,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-10-28,Actual
+Revenue_Fin_Scm_v1,FY25,627228161.52,591854908.95,11,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-11-28,Actual
+Revenue_Fin_Scm_v1,FY25,592003037.68,558616346.42,12,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-12-28,Actual
+Revenue_Fin_Scm_v1,FY25,806479343.84,760997014.96,1,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-01-28,Actual
+Revenue_Fin_Scm_v1,FY25,730113914.4,688938301.62,2,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-02-28,Actual
+Revenue_Fin_Scm_v1,FY25,795714912.63,750839656.21,3,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-03-28,Actual
+Revenue_Fin_Scm_v1,FY26,703221036.66,663562078.61,4,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-04-28,Actual
+Revenue_Fin_Scm_v1,FY26,744121680.03,702156083.22,5,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-05-28,Actual
+Revenue_Fin_Scm_v1,FY26,740808735.81,699029976.29,6,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-06-28,Actual
+Revenue_Fin_Scm_v1,FY26,906506376.98,855382908.68,7,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-07-28,Actual
+Revenue_Fin_Scm_v1,FY26,811077835.56,765336169.45,8,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-08-28,Actual
+Revenue_Fin_Scm_v1,FY26,756133453.72,713490439.14,9,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-09-28,Actual
+Revenue_Fin_Scm_v1,FY26,721862728.19,681152450.53,10,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-10-28,Actual
+Revenue_Fin_Scm_v1,FY26,604708392.12,570605167.81,11,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-11-28,Actual
+Revenue_Fin_Scm_v1,FY26,659303728.61,622121537.59,12,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,368221889.39,345837580.0,4,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-04-28,Budget
+Revenue_Fin_Scm_v1,FY21,403650288.16,379112276.72,5,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-05-28,Budget
+Revenue_Fin_Scm_v1,FY21,431858090.95,405605319.46,6,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-06-28,Budget
+Revenue_Fin_Scm_v1,FY21,538739228.11,505989123.06,7,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-07-28,Budget
+Revenue_Fin_Scm_v1,FY21,450072923.85,422712867.68,8,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-08-28,Budget
+Revenue_Fin_Scm_v1,FY21,461134186.34,433101713.0,9,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-09-28,Budget
+Revenue_Fin_Scm_v1,FY21,414210345.18,389030384.98,10,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-10-28,Budget
+Revenue_Fin_Scm_v1,FY21,412281612.81,387218900.78,11,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-11-28,Budget
+Revenue_Fin_Scm_v1,FY21,369450481.41,346991485.58,12,2020,"Max Super Speciality Hospital, Shalimar Bagh",2020-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,485139391.01,455647634.72,1,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-01-28,Budget
+Revenue_Fin_Scm_v1,FY21,499370816.57,469013928.03,2,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-02-28,Budget
+Revenue_Fin_Scm_v1,FY21,539582323.24,506780966.21,3,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-03-28,Budget
+Revenue_Fin_Scm_v1,FY22,453560050.64,425988011.09,4,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-04-28,Budget
+Revenue_Fin_Scm_v1,FY22,423440548.57,397699481.79,5,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-05-28,Budget
+Revenue_Fin_Scm_v1,FY22,461765630.78,433694771.76,6,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-06-28,Budget
+Revenue_Fin_Scm_v1,FY22,561763000.75,527613274.26,7,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-07-28,Budget
+Revenue_Fin_Scm_v1,FY22,503420411.82,472817347.28,8,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-08-28,Budget
+Revenue_Fin_Scm_v1,FY22,503602069.03,472987961.49,9,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-09-28,Budget
+Revenue_Fin_Scm_v1,FY22,469977432.28,441407375.61,10,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-10-28,Budget
+Revenue_Fin_Scm_v1,FY22,467970461.93,439522409.53,11,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-11-28,Budget
+Revenue_Fin_Scm_v1,FY22,397224355.46,373076978.23,12,2021,"Max Super Speciality Hospital, Shalimar Bagh",2021-12-28,Budget
+Revenue_Fin_Scm_v1,FY22,587547862.37,551830667.09,1,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-01-28,Budget
+Revenue_Fin_Scm_v1,FY22,517346812.68,485897158.41,2,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-02-28,Budget
+Revenue_Fin_Scm_v1,FY22,581029807.35,545708846.41,3,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-03-28,Budget
+Revenue_Fin_Scm_v1,FY23,526828191.14,494802161.28,4,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-04-28,Budget
+Revenue_Fin_Scm_v1,FY23,500489767.86,470064857.96,5,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-05-28,Budget
+Revenue_Fin_Scm_v1,FY23,493771893.9,463755365.4,6,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-06-28,Budget
+Revenue_Fin_Scm_v1,FY23,590424791.93,554532707.32,7,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-07-28,Budget
+Revenue_Fin_Scm_v1,FY23,593216981.32,557155158.74,8,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-08-28,Budget
+Revenue_Fin_Scm_v1,FY23,550955740.16,517462990.0,9,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-09-28,Budget
+Revenue_Fin_Scm_v1,FY23,525312665.79,493378765.14,10,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-10-28,Budget
+Revenue_Fin_Scm_v1,FY23,517143588.49,485706288.27,11,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-11-28,Budget
+Revenue_Fin_Scm_v1,FY23,491252301.17,461388939.4,12,2022,"Max Super Speciality Hospital, Shalimar Bagh",2022-12-28,Budget
+Revenue_Fin_Scm_v1,FY23,613759452.69,576448847.67,1,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-01-28,Budget
+Revenue_Fin_Scm_v1,FY23,589108830.6,553296743.64,2,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-02-28,Budget
+Revenue_Fin_Scm_v1,FY23,577503136.31,542396562.68,3,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-03-28,Budget
+Revenue_Fin_Scm_v1,FY24,598746762.33,562348782.86,4,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-04-28,Budget
+Revenue_Fin_Scm_v1,FY24,594648265.89,558499435.14,5,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-05-28,Budget
+Revenue_Fin_Scm_v1,FY24,533417730.48,500991120.73,6,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-06-28,Budget
+Revenue_Fin_Scm_v1,FY24,694011776.38,651822610.64,7,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-07-28,Budget
+Revenue_Fin_Scm_v1,FY24,674551822.09,633545632.3,8,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-08-28,Budget
+Revenue_Fin_Scm_v1,FY24,606337957.85,569478507.52,9,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-09-28,Budget
+Revenue_Fin_Scm_v1,FY24,639370659.02,600503141.76,10,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-10-28,Budget
+Revenue_Fin_Scm_v1,FY24,556193572.32,522382412.91,11,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-11-28,Budget
+Revenue_Fin_Scm_v1,FY24,460773666.51,432763109.28,12,2023,"Max Super Speciality Hospital, Shalimar Bagh",2023-12-28,Budget
+Revenue_Fin_Scm_v1,FY24,696000527.14,653690464.7,1,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-01-28,Budget
+Revenue_Fin_Scm_v1,FY24,605068003.13,568285753.7,2,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-02-28,Budget
+Revenue_Fin_Scm_v1,FY24,760531998.09,714299049.88,3,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-03-28,Budget
+Revenue_Fin_Scm_v1,FY25,550773272.19,517291614.31,4,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-04-28,Budget
+Revenue_Fin_Scm_v1,FY25,580905182.1,545591797.17,5,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-05-28,Budget
+Revenue_Fin_Scm_v1,FY25,645749091.96,606493828.01,6,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-06-28,Budget
+Revenue_Fin_Scm_v1,FY25,721900928.78,678016373.84,7,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-07-28,Budget
+Revenue_Fin_Scm_v1,FY25,699827099.12,657284418.32,8,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-08-28,Budget
+Revenue_Fin_Scm_v1,FY25,665027493.14,624600289.91,9,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-09-28,Budget
+Revenue_Fin_Scm_v1,FY25,630169659.17,591861473.2,10,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-10-28,Budget
+Revenue_Fin_Scm_v1,FY25,584315171.0,548794491.91,11,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-11-28,Budget
+Revenue_Fin_Scm_v1,FY25,536619412.1,503998171.24,12,2024,"Max Super Speciality Hospital, Shalimar Bagh",2024-12-28,Budget
+Revenue_Fin_Scm_v1,FY25,720220113.58,676437735.85,1,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-01-28,Budget
+Revenue_Fin_Scm_v1,FY25,669791968.08,629075131.11,2,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-02-28,Budget
+Revenue_Fin_Scm_v1,FY25,743678429.36,698470014.2,3,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-03-28,Budget
+Revenue_Fin_Scm_v1,FY26,568232308.09,533689310.64,4,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-04-28,Budget
+Revenue_Fin_Scm_v1,FY26,678554275.2,637304775.19,5,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-05-28,Budget
+Revenue_Fin_Scm_v1,FY26,715973947.64,672449695.51,6,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-06-28,Budget
+Revenue_Fin_Scm_v1,FY26,787253699.85,739396332.08,7,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-07-28,Budget
+Revenue_Fin_Scm_v1,FY26,764006654.46,717562480.94,8,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-08-28,Budget
+Revenue_Fin_Scm_v1,FY26,707765167.9,664739929.73,9,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-09-28,Budget
+Revenue_Fin_Scm_v1,FY26,693507140.8,651348652.0,10,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-10-28,Budget
+Revenue_Fin_Scm_v1,FY26,605861623.96,569031130.1,11,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-11-28,Budget
+Revenue_Fin_Scm_v1,FY26,546359857.39,513146492.2,12,2025,"Max Super Speciality Hospital, Shalimar Bagh",2025-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,396901422.87,379482551.64,4,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-04-28,Actual
+Revenue_Fin_Scm_v1,FY21,407069704.05,389204575.97,5,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-05-28,Actual
+Revenue_Fin_Scm_v1,FY21,435664134.78,416544078.71,6,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-06-28,Actual
+Revenue_Fin_Scm_v1,FY21,472594991.9,451854145.86,7,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-07-28,Actual
+Revenue_Fin_Scm_v1,FY21,501115201.14,479122684.48,8,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-08-28,Actual
+Revenue_Fin_Scm_v1,FY21,443435726.79,423974597.71,9,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-09-28,Actual
+Revenue_Fin_Scm_v1,FY21,379646665.02,362985055.9,10,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-10-28,Actual
+Revenue_Fin_Scm_v1,FY21,423687203.76,405092781.03,11,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-11-28,Actual
+Revenue_Fin_Scm_v1,FY21,374689570.7,358245514.31,12,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,480754881.99,459655921.65,1,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-01-28,Actual
+Revenue_Fin_Scm_v1,FY21,461313473.99,441067741.59,2,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-02-28,Actual
+Revenue_Fin_Scm_v1,FY21,445385238.48,425838550.9,3,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-03-28,Actual
+Revenue_Fin_Scm_v1,FY22,440654297.83,421315237.74,4,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-04-28,Actual
+Revenue_Fin_Scm_v1,FY22,431768899.32,412819794.02,5,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-05-28,Actual
+Revenue_Fin_Scm_v1,FY22,451931725.03,432097730.83,6,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-06-28,Actual
+Revenue_Fin_Scm_v1,FY22,515387256.87,492768380.39,7,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-07-28,Actual
+Revenue_Fin_Scm_v1,FY22,454131153.06,434200632.23,8,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-08-28,Actual
+Revenue_Fin_Scm_v1,FY22,512821275.37,490315012.5,9,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-09-28,Actual
+Revenue_Fin_Scm_v1,FY22,449838402.34,430096278.1,10,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-10-28,Actual
+Revenue_Fin_Scm_v1,FY22,423592765.47,405002487.36,11,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-11-28,Actual
+Revenue_Fin_Scm_v1,FY22,406220656.15,388392790.36,12,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-12-28,Actual
+Revenue_Fin_Scm_v1,FY22,532301246.3,508940063.08,1,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-01-28,Actual
+Revenue_Fin_Scm_v1,FY22,540252001.99,516541882.78,2,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-02-28,Actual
+Revenue_Fin_Scm_v1,FY22,564698423.06,539915420.17,3,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-03-28,Actual
+Revenue_Fin_Scm_v1,FY23,474502916.44,453678337.04,4,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-04-28,Actual
+Revenue_Fin_Scm_v1,FY23,485706741.33,464390458.02,5,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-05-28,Actual
+Revenue_Fin_Scm_v1,FY23,500803140.88,478824319.65,6,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-06-28,Actual
+Revenue_Fin_Scm_v1,FY23,583461575.94,557855111.79,7,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-07-28,Actual
+Revenue_Fin_Scm_v1,FY23,544784988.55,520875929.5,8,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-08-28,Actual
+Revenue_Fin_Scm_v1,FY23,564470263.25,539697273.64,9,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-09-28,Actual
+Revenue_Fin_Scm_v1,FY23,517294546.73,494591964.74,10,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-10-28,Actual
+Revenue_Fin_Scm_v1,FY23,465065953.15,444655535.14,11,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-11-28,Actual
+Revenue_Fin_Scm_v1,FY23,421540546.96,403040334.87,12,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-12-28,Actual
+Revenue_Fin_Scm_v1,FY23,620711785.77,593470516.18,1,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-01-28,Actual
+Revenue_Fin_Scm_v1,FY23,572775698.71,547638207.23,2,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-02-28,Actual
+Revenue_Fin_Scm_v1,FY23,619620932.99,592427537.82,3,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-03-28,Actual
+Revenue_Fin_Scm_v1,FY24,537509115.72,513919373.97,4,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-04-28,Actual
+Revenue_Fin_Scm_v1,FY24,558652482.48,534134818.67,5,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-05-28,Actual
+Revenue_Fin_Scm_v1,FY24,555728729.68,531339381.04,6,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-06-28,Actual
+Revenue_Fin_Scm_v1,FY24,594884191.69,568776421.53,7,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-07-28,Actual
+Revenue_Fin_Scm_v1,FY24,590089190.13,564191858.9,8,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-08-28,Actual
+Revenue_Fin_Scm_v1,FY24,639719591.35,611644123.39,9,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-09-28,Actual
+Revenue_Fin_Scm_v1,FY24,553208430.67,528929690.77,10,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-10-28,Actual
+Revenue_Fin_Scm_v1,FY24,533728979.35,510305136.99,11,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-11-28,Actual
+Revenue_Fin_Scm_v1,FY24,490487256.35,468961169.86,12,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-12-28,Actual
+Revenue_Fin_Scm_v1,FY24,608770589.34,582053384.79,1,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-01-28,Actual
+Revenue_Fin_Scm_v1,FY24,574271026.16,549067909.02,2,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-02-28,Actual
+Revenue_Fin_Scm_v1,FY24,608254576.97,581560018.73,3,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-03-28,Actual
+Revenue_Fin_Scm_v1,FY25,562228801.4,537554183.16,4,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-04-28,Actual
+Revenue_Fin_Scm_v1,FY25,616828136.39,589757309.09,5,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-05-28,Actual
+Revenue_Fin_Scm_v1,FY25,614527724.28,587557855.51,6,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-06-28,Actual
+Revenue_Fin_Scm_v1,FY25,717408812.28,685923786.04,7,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-07-28,Actual
+Revenue_Fin_Scm_v1,FY25,669151890.31,639784722.71,8,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-08-28,Actual
+Revenue_Fin_Scm_v1,FY25,650396805.0,621852744.6,9,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-09-28,Actual
+Revenue_Fin_Scm_v1,FY25,644955627.48,616650364.84,10,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-10-28,Actual
+Revenue_Fin_Scm_v1,FY25,547799348.4,523757997.68,11,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-11-28,Actual
+Revenue_Fin_Scm_v1,FY25,500042894.25,478097438.08,12,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-12-28,Actual
+Revenue_Fin_Scm_v1,FY25,613662805.85,586730895.87,1,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-01-28,Actual
+Revenue_Fin_Scm_v1,FY25,640446678.88,612339301.12,2,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-02-28,Actual
+Revenue_Fin_Scm_v1,FY25,705575759.99,674610052.65,3,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-03-28,Actual
+Revenue_Fin_Scm_v1,FY26,582351765.12,556794007.4,4,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-04-28,Actual
+Revenue_Fin_Scm_v1,FY26,613762078.52,586825811.76,5,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-05-28,Actual
+Revenue_Fin_Scm_v1,FY26,599800622.27,573477083.98,6,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-06-28,Actual
+Revenue_Fin_Scm_v1,FY26,711332144.31,680113805.69,7,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-07-28,Actual
+Revenue_Fin_Scm_v1,FY26,660158963.33,631186469.64,8,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-08-28,Actual
+Revenue_Fin_Scm_v1,FY26,660343660.67,631363061.14,9,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-09-28,Actual
+Revenue_Fin_Scm_v1,FY26,609287339.45,582547456.21,10,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-10-28,Actual
+Revenue_Fin_Scm_v1,FY26,567450707.36,542546914.56,11,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-11-28,Actual
+Revenue_Fin_Scm_v1,FY26,601298068.33,574908811.42,12,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,346615135.31,330939073.92,4,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-04-28,Budget
+Revenue_Fin_Scm_v1,FY21,372613483.59,355761617.5,5,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-05-28,Budget
+Revenue_Fin_Scm_v1,FY21,399886336.74,381801025.03,6,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-06-28,Budget
+Revenue_Fin_Scm_v1,FY21,444312460.34,424217926.95,7,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-07-28,Budget
+Revenue_Fin_Scm_v1,FY21,461878797.62,440989806.78,8,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-08-28,Budget
+Revenue_Fin_Scm_v1,FY21,436628354.47,416881343.46,9,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-09-28,Budget
+Revenue_Fin_Scm_v1,FY21,363007548.09,346590121.3,10,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-10-28,Budget
+Revenue_Fin_Scm_v1,FY21,377061400.55,360008372.39,11,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-11-28,Budget
+Revenue_Fin_Scm_v1,FY21,354890016.24,338839713.99,12,2020,"Nanavati Max Super Speciality Hospital, Mumbai",2020-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,429495508.19,410071088.22,1,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-01-28,Budget
+Revenue_Fin_Scm_v1,FY21,406069367.14,387704420.89,2,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-02-28,Budget
+Revenue_Fin_Scm_v1,FY21,475229020.31,453736250.54,3,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-03-28,Budget
+Revenue_Fin_Scm_v1,FY22,415654607.82,396856158.22,4,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-04-28,Budget
+Revenue_Fin_Scm_v1,FY22,438454740.24,418625128.88,5,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-05-28,Budget
+Revenue_Fin_Scm_v1,FY22,456101898.73,435474174.66,6,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-06-28,Budget
+Revenue_Fin_Scm_v1,FY22,500802989.82,478153608.37,7,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-07-28,Budget
+Revenue_Fin_Scm_v1,FY22,457015667.06,436346616.8,8,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-08-28,Budget
+Revenue_Fin_Scm_v1,FY22,471123375.95,449816288.59,9,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-09-28,Budget
+Revenue_Fin_Scm_v1,FY22,397366899.94,379395532.6,10,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-10-28,Budget
+Revenue_Fin_Scm_v1,FY22,367258510.89,350648829.49,11,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-11-28,Budget
+Revenue_Fin_Scm_v1,FY22,366280755.4,349715294.1,12,2021,"Nanavati Max Super Speciality Hospital, Mumbai",2021-12-28,Budget
+Revenue_Fin_Scm_v1,FY22,515222842.9,491921307.29,1,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-01-28,Budget
+Revenue_Fin_Scm_v1,FY22,437063423.8,417296736.29,2,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-02-28,Budget
+Revenue_Fin_Scm_v1,FY22,533401996.89,509278288.49,3,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-03-28,Budget
+Revenue_Fin_Scm_v1,FY23,454740248.33,434174106.45,4,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-04-28,Budget
+Revenue_Fin_Scm_v1,FY23,478162691.23,456537242.88,5,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-05-28,Budget
+Revenue_Fin_Scm_v1,FY23,501725534.52,479034429.95,6,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-06-28,Budget
+Revenue_Fin_Scm_v1,FY23,529520006.05,505571865.07,7,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-07-28,Budget
+Revenue_Fin_Scm_v1,FY23,534305693.29,510141114.2,8,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-08-28,Budget
+Revenue_Fin_Scm_v1,FY23,531218713.86,507193746.9,9,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-09-28,Budget
+Revenue_Fin_Scm_v1,FY23,477334209.48,455746230.16,10,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-10-28,Budget
+Revenue_Fin_Scm_v1,FY23,456637825.02,435985863.09,11,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-11-28,Budget
+Revenue_Fin_Scm_v1,FY23,426087781.41,406817479.74,12,2022,"Nanavati Max Super Speciality Hospital, Mumbai",2022-12-28,Budget
+Revenue_Fin_Scm_v1,FY23,546783015.2,522054135.11,1,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-01-28,Budget
+Revenue_Fin_Scm_v1,FY23,486752777.48,464738832.77,2,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-02-28,Budget
+Revenue_Fin_Scm_v1,FY23,619503594.48,591485843.98,3,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-03-28,Budget
+Revenue_Fin_Scm_v1,FY24,517773110.64,494356236.29,4,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-04-28,Budget
+Revenue_Fin_Scm_v1,FY24,516866285.01,493490422.88,5,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-05-28,Budget
+Revenue_Fin_Scm_v1,FY24,506466534.69,483561013.02,6,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-06-28,Budget
+Revenue_Fin_Scm_v1,FY24,627541680.84,599160398.79,7,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-07-28,Budget
+Revenue_Fin_Scm_v1,FY24,607062722.39,579607624.39,8,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-08-28,Budget
+Revenue_Fin_Scm_v1,FY24,547270984.33,522520035.29,9,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-09-28,Budget
+Revenue_Fin_Scm_v1,FY24,490895482.53,468694179.3,10,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-10-28,Budget
+Revenue_Fin_Scm_v1,FY24,485119949.93,463179851.69,11,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-11-28,Budget
+Revenue_Fin_Scm_v1,FY24,442417271.86,422408450.52,12,2023,"Nanavati Max Super Speciality Hospital, Mumbai",2023-12-28,Budget
+Revenue_Fin_Scm_v1,FY24,596246298.57,569280385.57,1,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-01-28,Budget
+Revenue_Fin_Scm_v1,FY24,558153810.94,532910673.76,2,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-02-28,Budget
+Revenue_Fin_Scm_v1,FY24,619300912.17,591292328.2,3,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-03-28,Budget
+Revenue_Fin_Scm_v1,FY25,567440318.33,541777188.36,4,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-04-28,Budget
+Revenue_Fin_Scm_v1,FY25,556018061.55,530871516.05,5,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-05-28,Budget
+Revenue_Fin_Scm_v1,FY25,561484160.88,536090404.86,6,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-06-28,Budget
+Revenue_Fin_Scm_v1,FY25,649437182.09,620065651.24,7,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-07-28,Budget
+Revenue_Fin_Scm_v1,FY25,656363217.03,626678448.42,8,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-08-28,Budget
+Revenue_Fin_Scm_v1,FY25,647105095.38,617839035.79,9,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-09-28,Budget
+Revenue_Fin_Scm_v1,FY25,537540319.97,513229451.22,10,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-10-28,Budget
+Revenue_Fin_Scm_v1,FY25,533496586.76,509368600.42,11,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-11-28,Budget
+Revenue_Fin_Scm_v1,FY25,525315022.4,501557056.56,12,2024,"Nanavati Max Super Speciality Hospital, Mumbai",2024-12-28,Budget
+Revenue_Fin_Scm_v1,FY25,678175942.04,647504668.28,1,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-01-28,Budget
+Revenue_Fin_Scm_v1,FY25,620124148.83,592078333.05,2,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-02-28,Budget
+Revenue_Fin_Scm_v1,FY25,588201912.28,561599815.74,3,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-03-28,Budget
+Revenue_Fin_Scm_v1,FY26,601752764.91,574537815.74,4,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-04-28,Budget
+Revenue_Fin_Scm_v1,FY26,577236907.74,551130715.93,5,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-05-28,Budget
+Revenue_Fin_Scm_v1,FY26,589854270.04,563177443.76,6,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-06-28,Budget
+Revenue_Fin_Scm_v1,FY26,783511071.86,748075897.75,7,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-07-28,Budget
+Revenue_Fin_Scm_v1,FY26,701983541.51,670235542.15,8,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-08-28,Budget
+Revenue_Fin_Scm_v1,FY26,621066244.95,592977821.81,9,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-09-28,Budget
+Revenue_Fin_Scm_v1,FY26,607593669.49,580114558.81,10,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-10-28,Budget
+Revenue_Fin_Scm_v1,FY26,543742229.42,519150872.31,11,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-11-28,Budget
+Revenue_Fin_Scm_v1,FY26,540283944.37,515848992.11,12,2025,"Nanavati Max Super Speciality Hospital, Mumbai",2025-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,579490030.34,571772072.11,4,2020,"Max Super Speciality Hospital, Vaishali",2020-04-28,Budget
+Revenue_Fin_Scm_v1,FY21,611036659.24,602898546.13,5,2020,"Max Super Speciality Hospital, Vaishali",2020-05-28,Budget
+Revenue_Fin_Scm_v1,FY21,624595484.19,616276787.4,6,2020,"Max Super Speciality Hospital, Vaishali",2020-06-28,Budget
+Revenue_Fin_Scm_v1,FY21,670223152.83,661296762.34,7,2020,"Max Super Speciality Hospital, Vaishali",2020-07-28,Budget
+Revenue_Fin_Scm_v1,FY21,631688801.25,623275631.86,8,2020,"Max Super Speciality Hospital, Vaishali",2020-08-28,Budget
+Revenue_Fin_Scm_v1,FY21,618830182.35,610588270.93,9,2020,"Max Super Speciality Hospital, Vaishali",2020-09-28,Budget
+Revenue_Fin_Scm_v1,FY21,528810914.16,521767927.51,10,2020,"Max Super Speciality Hospital, Vaishali",2020-10-28,Budget
+Revenue_Fin_Scm_v1,FY21,569368196.4,561785046.17,11,2020,"Max Super Speciality Hospital, Vaishali",2020-11-28,Budget
+Revenue_Fin_Scm_v1,FY21,484522087.75,478068963.39,12,2020,"Max Super Speciality Hospital, Vaishali",2020-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,641637720.2,633092045.79,1,2021,"Max Super Speciality Hospital, Vaishali",2021-01-28,Budget
+Revenue_Fin_Scm_v1,FY21,712372501.48,702884743.41,2,2021,"Max Super Speciality Hospital, Vaishali",2021-02-28,Budget
+Revenue_Fin_Scm_v1,FY21,696189284.89,686917063.56,3,2021,"Max Super Speciality Hospital, Vaishali",2021-03-28,Budget
+Revenue_Fin_Scm_v1,FY22,585477989.28,577680280.21,4,2021,"Max Super Speciality Hospital, Vaishali",2021-04-28,Budget
+Revenue_Fin_Scm_v1,FY22,641356134.63,632814210.52,5,2021,"Max Super Speciality Hospital, Vaishali",2021-05-28,Budget
+Revenue_Fin_Scm_v1,FY22,582244788.48,574490140.9,6,2021,"Max Super Speciality Hospital, Vaishali",2021-06-28,Budget
+Revenue_Fin_Scm_v1,FY22,794774581.07,784189348.02,7,2021,"Max Super Speciality Hospital, Vaishali",2021-07-28,Budget
+Revenue_Fin_Scm_v1,FY22,766330347.51,756123949.99,8,2021,"Max Super Speciality Hospital, Vaishali",2021-08-28,Budget
+Revenue_Fin_Scm_v1,FY22,706994880.59,697578744.56,9,2021,"Max Super Speciality Hospital, Vaishali",2021-09-28,Budget
+Revenue_Fin_Scm_v1,FY22,660929868.38,652127250.82,10,2021,"Max Super Speciality Hospital, Vaishali",2021-10-28,Budget
+Revenue_Fin_Scm_v1,FY22,584462179.38,576677999.41,11,2021,"Max Super Speciality Hospital, Vaishali",2021-11-28,Budget
+Revenue_Fin_Scm_v1,FY22,552123426.95,544769951.79,12,2021,"Max Super Speciality Hospital, Vaishali",2021-12-28,Budget
+Revenue_Fin_Scm_v1,FY22,666544800.08,657667399.86,1,2022,"Max Super Speciality Hospital, Vaishali",2022-01-28,Budget
+Revenue_Fin_Scm_v1,FY22,705335764.03,695941725.0,2,2022,"Max Super Speciality Hospital, Vaishali",2022-02-28,Budget
+Revenue_Fin_Scm_v1,FY22,776239610.81,765901236.41,3,2022,"Max Super Speciality Hospital, Vaishali",2022-03-28,Budget
+Revenue_Fin_Scm_v1,FY23,698104986.64,688807250.97,4,2022,"Max Super Speciality Hospital, Vaishali",2022-04-28,Budget
+Revenue_Fin_Scm_v1,FY23,777148582.43,766798101.86,5,2022,"Max Super Speciality Hospital, Vaishali",2022-05-28,Budget
+Revenue_Fin_Scm_v1,FY23,753951865.94,743910331.66,6,2022,"Max Super Speciality Hospital, Vaishali",2022-06-28,Budget
+Revenue_Fin_Scm_v1,FY23,840741339.86,829543896.93,7,2022,"Max Super Speciality Hospital, Vaishali",2022-07-28,Budget
+Revenue_Fin_Scm_v1,FY23,766964239.65,756749399.61,8,2022,"Max Super Speciality Hospital, Vaishali",2022-08-28,Budget
+Revenue_Fin_Scm_v1,FY23,806707152.84,795962995.43,9,2022,"Max Super Speciality Hospital, Vaishali",2022-09-28,Budget
+Revenue_Fin_Scm_v1,FY23,699434581.39,690119137.46,10,2022,"Max Super Speciality Hospital, Vaishali",2022-10-28,Budget
+Revenue_Fin_Scm_v1,FY23,597807975.35,589846048.93,11,2022,"Max Super Speciality Hospital, Vaishali",2022-11-28,Budget
+Revenue_Fin_Scm_v1,FY23,653484442.27,644780986.88,12,2022,"Max Super Speciality Hospital, Vaishali",2022-12-28,Budget
+Revenue_Fin_Scm_v1,FY23,824641585.24,813658567.46,1,2023,"Max Super Speciality Hospital, Vaishali",2023-01-28,Budget
+Revenue_Fin_Scm_v1,FY23,829574330.08,818525615.37,2,2023,"Max Super Speciality Hospital, Vaishali",2023-02-28,Budget
+Revenue_Fin_Scm_v1,FY23,768564527.33,758328373.8,3,2023,"Max Super Speciality Hospital, Vaishali",2023-03-28,Budget
+Revenue_Fin_Scm_v1,FY24,731709864.06,721964560.65,4,2023,"Max Super Speciality Hospital, Vaishali",2023-04-28,Budget
+Revenue_Fin_Scm_v1,FY24,777545132.16,767189370.14,5,2023,"Max Super Speciality Hospital, Vaishali",2023-05-28,Budget
+Revenue_Fin_Scm_v1,FY24,724143989.27,714499452.23,6,2023,"Max Super Speciality Hospital, Vaishali",2023-06-28,Budget
+Revenue_Fin_Scm_v1,FY24,890413841.0,878554833.12,7,2023,"Max Super Speciality Hospital, Vaishali",2023-07-28,Budget
+Revenue_Fin_Scm_v1,FY24,914080054.1,901905846.94,8,2023,"Max Super Speciality Hospital, Vaishali",2023-08-28,Budget
+Revenue_Fin_Scm_v1,FY24,833658817.75,822555703.64,9,2023,"Max Super Speciality Hospital, Vaishali",2023-09-28,Budget
+Revenue_Fin_Scm_v1,FY24,800671191.92,790007424.66,10,2023,"Max Super Speciality Hospital, Vaishali",2023-10-28,Budget
+Revenue_Fin_Scm_v1,FY24,715549281.15,706019213.03,11,2023,"Max Super Speciality Hospital, Vaishali",2023-11-28,Budget
+Revenue_Fin_Scm_v1,FY24,677065812.9,668048288.2,12,2023,"Max Super Speciality Hospital, Vaishali",2023-12-28,Budget
+Revenue_Fin_Scm_v1,FY24,919861378.91,907610172.98,1,2024,"Max Super Speciality Hospital, Vaishali",2024-01-28,Budget
+Revenue_Fin_Scm_v1,FY24,754529329.84,744480104.58,2,2024,"Max Super Speciality Hospital, Vaishali",2024-02-28,Budget
+Revenue_Fin_Scm_v1,FY24,892864660.12,880973010.93,3,2024,"Max Super Speciality Hospital, Vaishali",2024-03-28,Budget
+Revenue_Fin_Scm_v1,FY25,785236835.19,774778630.95,4,2024,"Max Super Speciality Hospital, Vaishali",2024-04-28,Budget
+Revenue_Fin_Scm_v1,FY25,811618452.8,800808884.06,5,2024,"Max Super Speciality Hospital, Vaishali",2024-05-28,Budget
+Revenue_Fin_Scm_v1,FY25,830980787.59,819913340.92,6,2024,"Max Super Speciality Hospital, Vaishali",2024-06-28,Budget
+Revenue_Fin_Scm_v1,FY25,945770328.0,933174052.82,7,2024,"Max Super Speciality Hospital, Vaishali",2024-07-28,Budget
+Revenue_Fin_Scm_v1,FY25,960374003.03,947583228.3,8,2024,"Max Super Speciality Hospital, Vaishali",2024-08-28,Budget
+Revenue_Fin_Scm_v1,FY25,887947732.29,876121569.38,9,2024,"Max Super Speciality Hospital, Vaishali",2024-09-28,Budget
+Revenue_Fin_Scm_v1,FY25,876648684.17,864973008.02,10,2024,"Max Super Speciality Hospital, Vaishali",2024-10-28,Budget
+Revenue_Fin_Scm_v1,FY25,766525395.39,756316400.11,11,2024,"Max Super Speciality Hospital, Vaishali",2024-11-28,Budget
+Revenue_Fin_Scm_v1,FY25,753066468.36,743036726.27,12,2024,"Max Super Speciality Hospital, Vaishali",2024-12-28,Budget
+Revenue_Fin_Scm_v1,FY25,841030250.45,829828959.65,1,2025,"Max Super Speciality Hospital, Vaishali",2025-01-28,Budget
+Revenue_Fin_Scm_v1,FY25,925615043.2,913287206.89,2,2025,"Max Super Speciality Hospital, Vaishali",2025-02-28,Budget
+Revenue_Fin_Scm_v1,FY25,978186274.12,965158266.03,3,2025,"Max Super Speciality Hospital, Vaishali",2025-03-28,Budget
+Revenue_Fin_Scm_v1,FY26,821526200.28,810584674.86,4,2025,"Max Super Speciality Hospital, Vaishali",2025-04-28,Budget
+Revenue_Fin_Scm_v1,FY26,882407913.43,870655532.78,5,2025,"Max Super Speciality Hospital, Vaishali",2025-05-28,Budget
+Revenue_Fin_Scm_v1,FY26,896777346.74,884833586.29,6,2025,"Max Super Speciality Hospital, Vaishali",2025-06-28,Budget
+Revenue_Fin_Scm_v1,FY26,1025276644.88,1011621462.04,7,2025,"Max Super Speciality Hospital, Vaishali",2025-07-28,Budget
+Revenue_Fin_Scm_v1,FY26,1004214803.7,990840133.73,8,2025,"Max Super Speciality Hospital, Vaishali",2025-08-28,Budget
+Revenue_Fin_Scm_v1,FY26,997911931.08,984621206.14,9,2025,"Max Super Speciality Hospital, Vaishali",2025-09-28,Budget
+Revenue_Fin_Scm_v1,FY26,919883627.18,907632124.93,10,2025,"Max Super Speciality Hospital, Vaishali",2025-10-28,Budget
+Revenue_Fin_Scm_v1,FY26,847832661.32,836540772.38,11,2025,"Max Super Speciality Hospital, Vaishali",2025-11-28,Budget
+Revenue_Fin_Scm_v1,FY26,811685374.49,800874914.45,12,2025,"Max Super Speciality Hospital, Vaishali",2025-12-28,Budget
+Revenue_Fin_Scm_v1,FY21,472313729.21,466016212.82,4,2020,"Max Super Speciality Hospital, Vaishali",2020-04-28,Actual
+Revenue_Fin_Scm_v1,FY21,551880531.82,544522124.73,5,2020,"Max Super Speciality Hospital, Vaishali",2020-05-28,Actual
+Revenue_Fin_Scm_v1,FY21,519622683.04,512694380.6,6,2020,"Max Super Speciality Hospital, Vaishali",2020-06-28,Actual
+Revenue_Fin_Scm_v1,FY21,632670661.63,624235052.81,7,2020,"Max Super Speciality Hospital, Vaishali",2020-07-28,Actual
+Revenue_Fin_Scm_v1,FY21,579202294.19,571479596.93,8,2020,"Max Super Speciality Hospital, Vaishali",2020-08-28,Actual
+Revenue_Fin_Scm_v1,FY21,561331113.59,553846698.74,9,2020,"Max Super Speciality Hospital, Vaishali",2020-09-28,Actual
+Revenue_Fin_Scm_v1,FY21,528170739.44,521128462.91,10,2020,"Max Super Speciality Hospital, Vaishali",2020-10-28,Actual
+Revenue_Fin_Scm_v1,FY21,476887238.13,470528741.63,11,2020,"Max Super Speciality Hospital, Vaishali",2020-11-28,Actual
+Revenue_Fin_Scm_v1,FY21,485393524.02,478921610.36,12,2020,"Max Super Speciality Hospital, Vaishali",2020-12-28,Actual
+Revenue_Fin_Scm_v1,FY21,653878521.92,645160141.63,1,2021,"Max Super Speciality Hospital, Vaishali",2021-01-28,Actual
+Revenue_Fin_Scm_v1,FY21,674894228.52,665895638.81,2,2021,"Max Super Speciality Hospital, Vaishali",2021-02-28,Actual
+Revenue_Fin_Scm_v1,FY21,625028151.11,616694442.43,3,2021,"Max Super Speciality Hospital, Vaishali",2021-03-28,Actual
+Revenue_Fin_Scm_v1,FY22,602050287.23,594022950.07,4,2021,"Max Super Speciality Hospital, Vaishali",2021-04-28,Actual
+Revenue_Fin_Scm_v1,FY22,581409540.7,573657413.49,5,2021,"Max Super Speciality Hospital, Vaishali",2021-05-28,Actual
+Revenue_Fin_Scm_v1,FY22,579344141.66,571619553.1,6,2021,"Max Super Speciality Hospital, Vaishali",2021-06-28,Actual
+Revenue_Fin_Scm_v1,FY22,643370599.24,634792324.58,7,2021,"Max Super Speciality Hospital, Vaishali",2021-07-28,Actual
+Revenue_Fin_Scm_v1,FY22,701035584.1,691688442.98,8,2021,"Max Super Speciality Hospital, Vaishali",2021-08-28,Actual
+Revenue_Fin_Scm_v1,FY22,595359453.4,587421327.35,9,2021,"Max Super Speciality Hospital, Vaishali",2021-09-28,Actual
+Revenue_Fin_Scm_v1,FY22,654426676.73,645700987.71,10,2021,"Max Super Speciality Hospital, Vaishali",2021-10-28,Actual
+Revenue_Fin_Scm_v1,FY22,551537284.94,544183454.48,11,2021,"Max Super Speciality Hospital, Vaishali",2021-11-28,Actual
+Revenue_Fin_Scm_v1,FY22,510731733.05,503921976.61,12,2021,"Max Super Speciality Hospital, Vaishali",2021-12-28,Actual
+Revenue_Fin_Scm_v1,FY22,721967601.24,712341366.56,1,2022,"Max Super Speciality Hospital, Vaishali",2022-01-28,Actual
+Revenue_Fin_Scm_v1,FY22,670176904.17,661241212.11,2,2022,"Max Super Speciality Hospital, Vaishali",2022-02-28,Actual
+Revenue_Fin_Scm_v1,FY22,736067582.37,726253347.94,3,2022,"Max Super Speciality Hospital, Vaishali",2022-03-28,Actual
+Revenue_Fin_Scm_v1,FY23,634323612.25,625865964.09,4,2022,"Max Super Speciality Hospital, Vaishali",2022-04-28,Actual
+Revenue_Fin_Scm_v1,FY23,718434881.62,708855749.86,5,2022,"Max Super Speciality Hospital, Vaishali",2022-05-28,Actual
+Revenue_Fin_Scm_v1,FY23,687076322.34,677915304.71,6,2022,"Max Super Speciality Hospital, Vaishali",2022-06-28,Actual
+Revenue_Fin_Scm_v1,FY23,734161825.0,724373000.66,7,2022,"Max Super Speciality Hospital, Vaishali",2022-07-28,Actual
+Revenue_Fin_Scm_v1,FY23,742779146.12,732875424.17,8,2022,"Max Super Speciality Hospital, Vaishali",2022-08-28,Actual
+Revenue_Fin_Scm_v1,FY23,714152542.22,704630508.33,9,2022,"Max Super Speciality Hospital, Vaishali",2022-09-28,Actual
+Revenue_Fin_Scm_v1,FY23,667302822.36,658405451.39,10,2022,"Max Super Speciality Hospital, Vaishali",2022-10-28,Actual
+Revenue_Fin_Scm_v1,FY23,544372335.96,537114038.15,11,2022,"Max Super Speciality Hospital, Vaishali",2022-11-28,Actual
+Revenue_Fin_Scm_v1,FY23,528306271.52,521262187.9,12,2022,"Max Super Speciality Hospital, Vaishali",2022-12-28,Actual
+Revenue_Fin_Scm_v1,FY23,704621366.16,695226414.61,1,2023,"Max Super Speciality Hospital, Vaishali",2023-01-28,Actual
+Revenue_Fin_Scm_v1,FY23,665482636.75,656609534.92,2,2023,"Max Super Speciality Hospital, Vaishali",2023-02-28,Actual
+Revenue_Fin_Scm_v1,FY23,789471228.88,778944945.83,3,2023,"Max Super Speciality Hospital, Vaishali",2023-03-28,Actual
+Revenue_Fin_Scm_v1,FY24,693369735.29,684124805.48,4,2023,"Max Super Speciality Hospital, Vaishali",2023-04-28,Actual
+Revenue_Fin_Scm_v1,FY24,723977166.03,714324137.15,5,2023,"Max Super Speciality Hospital, Vaishali",2023-05-28,Actual
+Revenue_Fin_Scm_v1,FY24,761539689.54,751385827.02,6,2023,"Max Super Speciality Hospital, Vaishali",2023-06-28,Actual
+Revenue_Fin_Scm_v1,FY24,805485287.69,794745483.86,7,2023,"Max Super Speciality Hospital, Vaishali",2023-07-28,Actual
+Revenue_Fin_Scm_v1,FY24,863706881.45,852190789.7,8,2023,"Max Super Speciality Hospital, Vaishali",2023-08-28,Actual
+Revenue_Fin_Scm_v1,FY24,805161194.31,794425711.72,9,2023,"Max Super Speciality Hospital, Vaishali",2023-09-28,Actual
+Revenue_Fin_Scm_v1,FY24,694043047.83,684789140.52,10,2023,"Max Super Speciality Hospital, Vaishali",2023-10-28,Actual
+Revenue_Fin_Scm_v1,FY24,601387803.75,593369299.7,11,2023,"Max Super Speciality Hospital, Vaishali",2023-11-28,Actual
+Revenue_Fin_Scm_v1,FY24,676755118.38,667731716.8,12,2023,"Max Super Speciality Hospital, Vaishali",2023-12-28,Actual
+Revenue_Fin_Scm_v1,FY24,769563365.2,759302520.33,1,2024,"Max Super Speciality Hospital, Vaishali",2024-01-28,Actual
+Revenue_Fin_Scm_v1,FY24,692247566.05,683017598.5,2,2024,"Max Super Speciality Hospital, Vaishali",2024-02-28,Actual
+Revenue_Fin_Scm_v1,FY24,823506716.55,812526627.0,3,2024,"Max Super Speciality Hospital, Vaishali",2024-03-28,Actual
+Revenue_Fin_Scm_v1,FY25,697038903.06,687745051.02,4,2024,"Max Super Speciality Hospital, Vaishali",2024-04-28,Actual
+Revenue_Fin_Scm_v1,FY25,795987696.78,785374527.49,5,2024,"Max Super Speciality Hospital, Vaishali",2024-05-28,Actual
+Revenue_Fin_Scm_v1,FY25,775568760.75,765227843.94,6,2024,"Max Super Speciality Hospital, Vaishali",2024-06-28,Actual
+Revenue_Fin_Scm_v1,FY25,965599588.88,952724927.7,7,2024,"Max Super Speciality Hospital, Vaishali",2024-07-28,Actual
+Revenue_Fin_Scm_v1,FY25,959940093.27,947140892.03,8,2024,"Max Super Speciality Hospital, Vaishali",2024-08-28,Actual
+Revenue_Fin_Scm_v1,FY25,813274731.64,802431068.55,9,2024,"Max Super Speciality Hospital, Vaishali",2024-09-28,Actual
+Revenue_Fin_Scm_v1,FY25,775546146.99,765205531.69,10,2024,"Max Super Speciality Hospital, Vaishali",2024-10-28,Actual
+Revenue_Fin_Scm_v1,FY25,769148441.02,758893128.48,11,2024,"Max Super Speciality Hospital, Vaishali",2024-11-28,Actual
+Revenue_Fin_Scm_v1,FY25,696971422.81,687678470.5,12,2024,"Max Super Speciality Hospital, Vaishali",2024-12-28,Actual
+Revenue_Fin_Scm_v1,FY25,904028608.46,891974893.68,1,2025,"Max Super Speciality Hospital, Vaishali",2025-01-28,Actual
+Revenue_Fin_Scm_v1,FY25,804886851.32,794155026.63,2,2025,"Max Super Speciality Hospital, Vaishali",2025-02-28,Actual
+Revenue_Fin_Scm_v1,FY25,812775020.96,801938020.68,3,2025,"Max Super Speciality Hospital, Vaishali",2025-03-28,Actual
+Revenue_Fin_Scm_v1,FY26,815010533.56,804143726.44,4,2025,"Max Super Speciality Hospital, Vaishali",2025-04-28,Actual
+Revenue_Fin_Scm_v1,FY26,824421286.33,813429002.51,5,2025,"Max Super Speciality Hospital, Vaishali",2025-05-28,Actual
+Revenue_Fin_Scm_v1,FY26,825307380.62,814303282.21,6,2025,"Max Super Speciality Hospital, Vaishali",2025-06-28,Actual
+Revenue_Fin_Scm_v1,FY26,983896392.5,970777773.93,7,2025,"Max Super Speciality Hospital, Vaishali",2025-07-28,Actual
+Revenue_Fin_Scm_v1,FY26,917798669.77,905561354.17,8,2025,"Max Super Speciality Hospital, Vaishali",2025-08-28,Actual
+Revenue_Fin_Scm_v1,FY26,920682010.99,908406250.84,9,2025,"Max Super Speciality Hospital, Vaishali",2025-09-28,Actual
+Revenue_Fin_Scm_v1,FY26,804709030.05,793979576.32,10,2025,"Max Super Speciality Hospital, Vaishali",2025-10-28,Actual
+Revenue_Fin_Scm_v1,FY26,724950733.79,715284724.0,11,2025,"Max Super Speciality Hospital, Vaishali",2025-11-28,Actual
+Revenue_Fin_Scm_v1,FY26,727908469.24,718203022.98,12,2025,"Max Super Speciality Hospital, Vaishali",2025-12-28,Actual
